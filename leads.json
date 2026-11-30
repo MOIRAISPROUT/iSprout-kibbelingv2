@@ -1,38 +1,68 @@
 {
- "gegenereerd": "2026-11-29 06:44:43.582208",
- "vorige_scan": "2026-11-28 06:45:27.460723",
+ "gegenereerd": "2026-11-30 06:33:10.225075",
+ "vorige_scan": "2026-11-29 06:44:43.582208",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
    "naam": "De Jong & Laan Controle B.V.",
    "city": "Amsterdam",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→43 · ⬆ Optie B 30→59",
-   "gewicht": 47
+   "tekst": "⬇ Optie A 43→30 · ⬇ Optie B 59→30",
+   "gewicht": 42
+  },
+  {
+   "naam": "ESJ Audit & Assurance B.V.",
+   "city": "Etten-Leur",
+   "tekst": "🆕 3 nieuwe signaalen · ⬆ Optie A 30→66",
+   "gewicht": 42
+  },
+  {
+   "naam": "Auren Audit & Assurance Amersfoort B.V.",
+   "city": "Amersfoort",
+   "tekst": "⬇ Optie A 54→30",
+   "gewicht": 24
   },
   {
    "naam": "Auren Audit & Assurance Amsterdam B.V.",
    "city": "Amstelveen",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
-   "gewicht": 26
+   "tekst": "⬇ Optie A 54→30",
+   "gewicht": 24
+  },
+  {
+   "naam": "Masters in Audit & Assurance B.V.",
+   "city": "S-Hertogenbosch",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→46",
+   "gewicht": 18
   },
   {
    "naam": "Kaap Hoorn Audit & Assurance B.V.",
    "city": "Hoorn",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 42→58",
-   "gewicht": 18
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 58→70",
+   "gewicht": 14
   },
   {
-   "naam": "CROP accountants & adviseurs B.V.",
-   "city": "Amersfoort",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 78→90",
-   "gewicht": 14
+   "naam": "BDO Audit & Assurance B.V.",
+   "city": "Eindhoven",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
+   "gewicht": 10
+  },
+  {
+   "naam": "Maatschap Assurance & Co",
+   "city": "Herten",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
+   "gewicht": 10
   },
   {
    "naam": "Visser & Visser Audit en Assurance B.V.",
    "city": "Dordrecht",
-   "tekst": "🆕 1 nieuw signaal",
-   "gewicht": 2
+   "tekst": "⬇ Optie A 38→30",
+   "gewicht": 8
+  },
+  {
+   "naam": "Audit & Advisory B.V.",
+   "city": "Almere",
+   "tekst": "⬇ Optie A 38→30",
+   "gewicht": 8
   }
  ],
  "leads": [
@@ -172,11 +202,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 38,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": 8,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -189,7 +219,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "BDO boekt omzetgroei in jubileumjaar - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXlpZGdJUTUxdEx0bmhHbXgzX3VlcWJ1YjdMSGJoN3ROanZjcHpkMmlQMmhQZEVPdXRSU0MzSklsYzZCcTJkbm1La1dfMTF1NHc5Y1FNemFvVlFnUTRkRzBfWXZ1S3Foa3k4OVUtY0h4V1g0ZEw0dXlMYlpKRFpGU3ZhNA?oc=5",
+     "datum": "Wed, 27 May 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "Moore DRV Audit B.V.",
@@ -234,15 +274,15 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 43,
-   "score_nl": 59,
-   "delta_out": 13,
-   "delta_nl": 29,
-   "nieuwe_signalen": 1,
-   "vac_delta": 1,
+   "score_out": 30,
+   "score_nl": 30,
+   "delta_out": -13,
+   "delta_nl": -29,
+   "nieuwe_signalen": 0,
+   "vac_delta": -1,
    "site_delta": 0,
    "anomalie": null,
-   "vacatures": 1,
+   "vacatures": 0,
    "vacatures_site": 0,
    "carriere_url": "",
    "site_vac_streak": 0,
@@ -251,17 +291,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Flick gevraagd naar rol Frenkie nu concurrentie toeneemt: 'Dat weten we allemaal' - VoetbalPrimeur",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0hSOG0wTEdKRmRtcmRRdVZpNTlXendiMHlwT0R1MkxIVndJcnBMRmxyOE5fbzBaWlFjUmN3V0YwMHJOYkdXX29QX084SS1VcXJSYVJOMHhTdVlCUER4RUVyOHhVakRKVS12SnYxejkzRFNfa2c5RmlGazFnYVBFdGFaYkp4bVJFdDJHMEdUdkpSd3Q1OWt6TDB3b2tEU2RqWkxMWnBiRGlmUFM1d1lKcWVfb1B5X1lYNEdmUDUzODU?oc=5",
-     "datum": "Sat, 28 Nov 2026 15:42:00 GMT",
-     "bron": "Google News (vacatures)",
-     "a": 1,
-     "b": 3,
-     "groei": 0
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Flynth Audit B.V.",
@@ -605,9 +635,9 @@
    "internationaal": false,
    "eigenaar": "Tom",
    "website": "",
-   "score_out": 58,
+   "score_out": 70,
    "score_nl": 30,
-   "delta_out": 16,
+   "delta_out": 12,
    "delta_nl": 0,
    "nieuwe_signalen": 1,
    "vac_delta": 0,
@@ -623,6 +653,15 @@
    "email_algemeen": "",
    "tel_algemeen": "",
    "signalen": [
+    {
+     "titel": "PIA Group doet zijn zesde Noord-Hollandse overname - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVhFUkk0eVlJbFg3bjJVT2tqZWFHRlZ5QTMzZ3dndEtCb3ZRZEFjTllOWVE2dDRZQjUxLWc1YWJPbXN1clhIVmZVRXhwWHMwTVZRXzVQb2ppSVN6Qlh4MWJSQzA5Qi14cDRjNFBSUUp2bHV3Q29xeTNMREtfU0ZWeHo5TWY0RnZBcFRnNERNNTVpT2FmQkE?oc=5",
+     "datum": "Thu, 28 May 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
     {
      "titel": "PIA Group groeit verder na overname van Kaap Hoorn - Accountancy Vanmorgen ·",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFlON3NEZE9MQnVENmU0SHRIZU9LYlZCQVRDQ0h0V1ZjZWpLUzNTYTFkVk92M2FBZUNHY0plSDliaTBBSy1tTzU5UGV1cHFOVE5yMU1Hc19VN1F6djd5MC1NUk9IUFlneGVLMzJFTWlqOXVmRm5JWVROVjBjc09HcHVuSGp6Yzd6LWI4UFZGS0dqZEw5TENrYWw4QnE5RHc?oc=5",
@@ -811,11 +850,11 @@
    "internationaal": false,
    "eigenaar": "Tom",
    "website": "",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": -8,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -828,17 +867,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Ze waren lange meiden, dus kregen ze groeiremmers. En nu maken ze zich zorgen over de effecten - de Volkskrant",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1Rsd2cwZ2RrbkxzdTI5UmdvaENQT2t0VEtvaVRndGc1dFVlWEE4N0hGWFlWbVVGbjlWZ19zOVZ2MXE1NjlkeXhqc19td29fRFFXNHpOYWxINWFEbHdmSGc1ZGhBRm9SV05iUk5mRUxlMVNMalBvazRIaFlsVFBNMkpKQ1h0NFBrWkNCUXR6NXg4UFFOQXg3anFBSHplMUFZT2FheVY2TVZWVE0taHNCT0RYTkhmUVBMWWdQZlA4UWtXUWFQd1pHeFBMQWduMXE3eWpLZGxB?oc=5",
-     "datum": "Thu, 26 Nov 2026 17:00:54 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Schuiteman Audit & Assurance B.V.",
@@ -916,9 +945,9 @@
    "website": "",
    "score_out": 90,
    "score_nl": 30,
-   "delta_out": 12,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -935,6 +964,15 @@
     {
      "titel": "De Jong & Laan rondt overname af van CROP accountants & adviseurs - Accountantweek",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFRLcXkxc0Y0X1h1dVh1RUlXRHhpV3JyM1V6d0t4dmNxMUNRMGJQclpuNHlhQW9VV1VXOFc0SW11ZzBKeEdUcm05ajZOd3ROemFWeTdvcmZybGJSZEJEQVZvSmRDVld1UVhlcFdVbHUwckNnOEdBdEk2eDFVQ2tuRUMtbE9kNmNEWFR2S2ZtMjlqeUQ3Nmg4V1BJdmU?oc=5",
+     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
+    {
+     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
      "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
@@ -963,15 +1001,6 @@
      "titel": "De Jong & Laan kondigt overname aan van branchegenoot CROP - Consultancy.nl",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUG1KVERCcjgxa2dlRzJJNnFEYnlXaTh5RkZTSlFWRUphLW1qNEI5MElOTG9Rb251eHVCdzR1aVY0ZFZzTGtPM1VmRXo5d202cC1rd0NDbVZpRnExT084Q3JaRFBWNmhfdk9tR0VBSWE0bko5ZWh4ek5DYlhwV3otVWFUcS1wcGk3ay11TTRCR1RpLURjNnRQTkxxbEvSAaIBQVVfeXFMUGs4UkdYeU1GZnRHcW0zYXRQOHlEQ3BuZXU4QmlIUXY3a2tnQVZGNWRacGpNaW9aTUVYRjh2RENrYXQ3dHJRb0x2dmFqYjFDQVprczdxMWkzSWZIYS1HR1UxY01SMTJPMU5NOVhHQ3lCQVhwWWFUZjczeHNmX0pDQnFDeTRKdzJXenREYzhCTmN5WTY3N1RVVWpBU2dJRWlyakpR?oc=5",
      "datum": "Wed, 13 May 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
-     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1813,15 +1842,6 @@
    "tel_algemeen": "",
    "signalen": [
     {
-     "titel": "AV-Top 50: omzet grootste accountantskantoren groeit met 8 procent - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkttdHJTSzl6M0xUdVpoOFl5MTFEZm50T3lQMmVIRnNJQl94NFVxSlVEQm9iTUtYc0lpREpDQTczdHFYaERjV2tvQlVOaHhCYVJ0V1Y5UW9UaDdlMjI5emZqZkQ0N0l4cG1UODU0LXFKNHAyMmNDOW9uODRZamEzbUhjUm9xWjhRblJtRW1hbmJfelJjdjJjeWl3RHE4RzdpTVphM21EVEhQLTg?oc=5",
-     "datum": "Thu, 26 Nov 2026 14:34:26 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    },
-    {
      "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
      "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
@@ -1829,6 +1849,15 @@
      "a": 0,
      "b": 0,
      "groei": 2
+    },
+    {
+     "titel": "AV-Top 50: omzet grootste accountantskantoren groeit met 8 procent - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkttdHJTSzl6M0xUdVpoOFl5MTFEZm50T3lQMmVIRnNJQl94NFVxSlVEQm9iTUtYc0lpREpDQTczdHFYaERjV2tvQlVOaHhCYVJ0V1Y5UW9UaDdlMjI5emZqZkQ0N0l4cG1UODU0LXFKNHAyMmNDOW9uODRZamEzbUhjUm9xWjhRblJtRW1hbmJfelJjdjJjeWl3RHE4RzdpTVphM21EVEhQLTg?oc=5",
+     "datum": "Thu, 26 Nov 2026 14:34:26 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
     },
     {
      "titel": "AV-Top 50 | Assurance Top 30 2025: groei, focus en nieuwe auditspelers - Accountancy Vanmorgen ·",
@@ -1853,9 +1882,9 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -24,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1870,17 +1899,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -1894,11 +1913,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 24,
+   "delta_out": -24,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1911,17 +1930,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
@@ -2469,9 +2478,9 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": -8,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2486,17 +2495,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
-     "datum": "Thu, 26 Nov 2026 10:17:06 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Audit 4you B.V.",
@@ -3770,11 +3769,11 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 66,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": 36,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 3,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -3787,7 +3786,35 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "PIA Group neemt ESJ en Cooster over, flinke groeiambitie - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUWc0U1JxMkM3OHdBVWhRMmhzZ3lxMXNIWjhtM2xyc0w3UTJLbU1tRVdFZ254SnMtOGo3Z21za2dQRVVSSVZRNUdlYkZQVFdqaWhiZmpuMG5hM085R2RZVXpiM3h4Nk85YXVFdFYzOVFLcHdMQ05adDJpLWpja2Vkd2VtcjI?oc=5",
+     "datum": "Wed, 06 Sep 2023 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    },
+    {
+     "titel": "AV-Top 50 | Hoe meer autonomie, hoe sneller je groeit als adviseur - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVc3Mi04V3JBNU9mNmdUVUtFWEF1eG50UV9qM1NxZjFueXREWTdNZnZ1dkhGYXp2U29SUjlwRnZkVXo1eDhlRE8xX3hFTC1IRTVxMWhRZW9rTVRWYlV1R0FhSG1XVVdXMWxVR05jYzdDRTRIcnRwbmJCU1V4ZldFUmtNdEtHQzdZRU9Ec0J1SFBTTHVWWWJKbFBkSUwyWkh4SHZN?oc=5",
+     "datum": "Thu, 28 Nov 2024 08:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    },
+    {
+     "titel": "Belgische accountant krijgt 35 miljoen voor nieuwe overnames - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbkh5eVd1dGJjcWRtem5fVkpMZTF1U0UzbThKcjFXZ2xOX0F6V0J0MGFCWXMtT21XUHV6bTNCMUtwQk16Z0ZHenlJbm41WTNUbnQwNlFLX1E4aWpQNkVIY2UzeFpjVngxOGdyaFVpMHpfOHF5Z2h1QUNqUDM3OFp2cVVxT044TjRSY2NBc1FXV1FfRVRJcFQxV0Ntcw?oc=5",
+     "datum": "Mon, 18 Sep 2023 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    }
+   ]
   },
   {
    "name": "FACET Audit B.V.",
@@ -4855,11 +4882,11 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 38,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": 8,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -4872,7 +4899,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Simba Vegetables verhuist en zet in op verdere groei - Agf.nl",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYy1RZkVzV3RZOUxJXzRUVjFWcVg3MFh2WXE4MFFkczFaTGxacjhYZnlfNE9nRzQ5aG5kbHFMcmhlNjNXMXUxeGx4QWRVVUdSdGFodGJEOTV0b043SVUwc25yMVBVSnVUQk1XQktVZS1TR0hNeHdtLTh0ZDlTaF9VVy1ZTE1yaktFVkR5R2dpaGhudw?oc=5",
+     "datum": "Fri, 08 Dec 2023 08:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "Maatschap Blaak & Breederveld Accountants",
@@ -4948,11 +4985,11 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 46,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": 16,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -4965,7 +5002,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Femke van Krieken groeit door tot Manager Internal Audit & Risk bij Jumbo - Financieel Management",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUdzZ3JiT0J2dnBtc1lxTjJnQnVXdVdCd1o2dW0tWVpJNWFnVW5Yb0NCQV9yaWl1NkwzYkxPYjlYTUMxLUF0b0NhNTl2V0t0SzlLTGdSaFcwbkhyRnRvWGhVNzhYWTJ2Ni02Z0VLYmtPVUJfQ3BPajYwMXE0QjlBeC1oUzBMbDJMVU5kQW9pU0ppcUhpcUo2TXlKMXhqMnJ0RlFsVXJ5cWZVN3F3QlR1VmZkUQ?oc=5",
+     "datum": "Fri, 04 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    }
+   ]
   },
   {
    "name": "Metis Audit B.V.",

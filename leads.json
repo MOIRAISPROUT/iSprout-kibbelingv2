@@ -1,50 +1,32 @@
 {
- "gegenereerd": "2026-12-02 07:59:46.031896",
- "vorige_scan": "2026-12-01 08:00:44.985075",
+ "gegenereerd": "2026-12-03 08:12:37.947754",
+ "vorige_scan": "2026-12-02 07:59:46.031896",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
+   "naam": "Auren Audit & Assurance Amsterdam B.V.",
+   "city": "Amstelveen",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
+   "gewicht": 26
+  },
+  {
    "naam": "ETL Assurance & Overheidsaccountants B.V.",
    "city": "Hoofddorp",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
-   "gewicht": 26
+   "tekst": "⬇ Optie A 54→30",
+   "gewicht": 24
   },
   {
-   "naam": "Auren Audit & Assurance Amersfoort B.V.",
-   "city": "Amersfoort",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
-   "gewicht": 26
-  },
-  {
-   "naam": "Crowe Foederer Audit & Assurance B.V.",
-   "city": "Eindhoven",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→46",
-   "gewicht": 18
-  },
-  {
-   "naam": "BDO Audit & Assurance B.V.",
-   "city": "Eindhoven",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
-   "gewicht": 10
-  },
-  {
-   "naam": "Crowe Peak Audit & Assurance B.V.",
-   "city": "Rotterdam",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 74→82",
+   "naam": "Reanda Audit & Assurance B.V.",
+   "city": "Amsterdam",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 62→70",
    "gewicht": 10
   },
   {
    "naam": "Audit & Advisory B.V.",
    "city": "Almere",
-   "tekst": "⬇ Optie A 38→30",
-   "gewicht": 8
-  },
-  {
-   "naam": "Kaap Hoorn Audit & Assurance B.V.",
-   "city": "Hoorn",
-   "tekst": "🆕 1 nieuw signaal",
-   "gewicht": 2
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
+   "gewicht": 10
   }
  ],
  "leads": [
@@ -186,9 +168,9 @@
    "website": "",
    "score_out": 38,
    "score_nl": 38,
-   "delta_out": 8,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -442,11 +424,11 @@
    "internationaal": false,
    "eigenaar": "Mo",
    "website": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 30,
-   "delta_out": 24,
+   "delta_out": -24,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -459,17 +441,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Fusies en overnames | \"Er gebeurt op dit moment heel erg veel bij ETL\" - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnc0NE96bzFrQ0lPbnlXVmU1REQ0WU1aTGQ0QW9rVVlIakM3OU0xenB5eXZSd2lxR3JxcmlzdW5GQW0yajBOc21ldWEzcGRodGJmanVhN1Y0T1FINjh1WEQ5QTY2X3V6NHFUSEtxRWMyZnAwaWZBRVZxMmFodngtS3VMbWRGVThUbjh2d1dqQjJhYzdHS05CMUJZZTNwMDh4cHZBWHM4b3VkX3RtaUp4RW05OXc?oc=5",
-     "datum": "Wed, 15 May 2024 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Moore MKW Audit B.V.",
@@ -557,9 +529,9 @@
    "website": "",
    "score_out": 46,
    "score_nl": 38,
-   "delta_out": 16,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -631,7 +603,7 @@
    "score_nl": 30,
    "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1572,9 +1544,9 @@
    "website": "",
    "score_out": 82,
    "score_nl": 38,
-   "delta_out": 8,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1833,11 +1805,11 @@
    "internationaal": true,
    "eigenaar": "Mo",
    "website": "",
-   "score_out": 62,
+   "score_out": 70,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": 8,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1851,6 +1823,15 @@
    "email_algemeen": "",
    "tel_algemeen": "",
    "signalen": [
+    {
+     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
+     "datum": "Thu, 26 Nov 2026 10:17:06 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    },
     {
      "titel": "AV-Top 50: omzet grootste accountantskantoren groeit met 8 procent - Accountant.nl",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkttdHJTSzl6M0xUdVpoOFl5MTFEZm50T3lQMmVIRnNJQl94NFVxSlVEQm9iTUtYc0lpREpDQTczdHFYaERjV2tvQlVOaHhCYVJ0V1Y5UW9UaDdlMjI5emZqZkQ0N0l4cG1UODU0LXFKNHAyMmNDOW9uODRZamEzbUhjUm9xWjhRblJtRW1hbmJfelJjdjJjeWl3RHE4RzdpTVphM21EVEhQLTg?oc=5",
@@ -1894,9 +1875,9 @@
    "website": "",
    "score_out": 54,
    "score_nl": 38,
-   "delta_out": 24,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1933,11 +1914,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": 24,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1950,7 +1931,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
@@ -2498,11 +2489,11 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 38,
    "score_nl": 30,
-   "delta_out": -8,
+   "delta_out": 8,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2515,7 +2506,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
+     "datum": "Thu, 26 Nov 2026 10:17:06 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "Audit 4you B.V.",

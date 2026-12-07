@@ -1,20 +1,20 @@
 {
- "gegenereerd": "2026-12-06 06:42:52.108320",
- "vorige_scan": "2026-12-05 06:45:38.922800",
+ "gegenereerd": "2026-12-07 06:55:09.769974",
+ "vorige_scan": "2026-12-06 06:42:52.108320",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
-   "naam": "Audit & Advisory B.V.",
-   "city": "Almere",
-   "tekst": "⬇ Optie A 46→30",
-   "gewicht": 16
+   "naam": "HLB Den Hartog Accountants & Consultants",
+   "city": "Rotterdam",
+   "tekst": "⬇ Optie A 70→30",
+   "gewicht": 40
   },
   {
-   "naam": "Steens & Partners Accountants en Adviseurs B.V.",
-   "city": "Rotterdam",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
-   "gewicht": 10
+   "naam": "HLB Nannen Accountants & Belastingadviseurs",
+   "city": "Emmen",
+   "tekst": "⬇ Optie A 42→30",
+   "gewicht": 12
   }
  ],
  "leads": [
@@ -620,9 +620,9 @@
    "website": "",
    "score_out": 38,
    "score_nl": 30,
-   "delta_out": 8,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1895,9 +1895,9 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 70,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -40,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1912,35 +1912,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Van Oers groeit naar 600 medewerkers met aansluiting HLB Den Hartog - Consultancy.nl",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREdnYWJURUQxaGNSeVRMa1FUbkljcEZSYVN4Nkg5Y3pkcDNYUTltS29jZ2dScjdlaWlhY2ljRHlHdlJqSlpFOVd1V3AxYU81X19FV29TUEFWb05BcmxlTWZKd202S1NheXBfaHFWamNBS0RuSTh0UkZEc2NoWWZhM3VDbDBxbk5POFZmak5abHhpeE5HdEJaVFpCdTBsX0lreTR0VXJyVFhGMXPSAbABQVVfeXFMT05lTVdjZ3Z4eEs4MkNoWGxyeTc0VkVGbXJBVmxlNkFsdnk3RHFXZUFsWlFQZ0NtTmJ2RnpCRHQyRUpQWGYwaDZpOG80WWdVUGRZR0tjamVVSjFZRURpYUV1aGxzZWV0ZTh5N2FibW9QaV8xMHBnLUdveU9FTnJLN0JJbG5xTFZYZ1U3LVZYVlhpLUozcTlvWkJBbDZ4R0taYlNDVnE3Vm1Db19OY0psY0Q?oc=5",
-     "datum": "Mon, 04 May 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    },
-    {
-     "titel": "Van Oers groeit dankzij acquisitie door naar top 20 - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLV83OS1jdEdJOXB0YjljXzRlaExoaTgxMnJhOFhnNXJONkQzak9qVkcySUxkcjdZblpLZmdwWFpGa3dKZTBNeTNZRGMxTE90eGYtVkdRVUdwRllETmJHMkFQU3dwTHVzV3pOM3JyVWhwbUh2a004bkVpMWFENUdudzBSenA0a0xPYnREUVFpQThibWl2Wm5v?oc=5",
-     "datum": "Thu, 25 Jun 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    },
-    {
-     "titel": "Accountants­kantoor Van Oers gaat fors groeien: samenwerking met HLB Den Hartog bezegeld - ZuidWest TV",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlBibjQ3emZNWVY1aE5yMVVOcXBaMWhCSkM2d01KLXlTc29jMmFrLXl4WGpxZ2NfcW9kM0ZmNnNEdDQxS3lwWVRwdnZBT2EtV3BhcGtnQkMwVTFON0swWU5SZ19xcV91d1A2N0VQUU5GYl9meGJjZFJiR2tCS19JN195QTM3WTlLOVNybW9mVkF3aU1seWQySENaOGJsOGJfQTVxYUNWdGFVM0VFT0c1Z0JEQjVkLWlOODF3TkZENzVxUQ?oc=5",
-     "datum": "Fri, 01 May 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "HLB Nannen Accountants & Belastingadviseurs",
@@ -1954,9 +1926,9 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 42,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -12,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1971,17 +1943,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
-     "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Kreston Van Herwijnen Accountants B.V.",
@@ -2431,7 +2393,7 @@
    "website": "",
    "score_out": 30,
    "score_nl": 30,
-   "delta_out": -16,
+   "delta_out": 0,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,

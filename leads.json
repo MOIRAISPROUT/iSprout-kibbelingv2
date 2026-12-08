@@ -1,20 +1,32 @@
 {
- "gegenereerd": "2026-12-07 06:55:09.769974",
- "vorige_scan": "2026-12-06 06:42:52.108320",
+ "gegenereerd": "2026-12-08 06:42:55.885999",
+ "vorige_scan": "2026-12-07 06:55:09.769974",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
    "naam": "HLB Den Hartog Accountants & Consultants",
    "city": "Rotterdam",
-   "tekst": "⬇ Optie A 70→30",
-   "gewicht": 40
+   "tekst": "🆕 3 nieuwe signaalen · ⬆ Optie A 30→70",
+   "gewicht": 46
+  },
+  {
+   "naam": "Auren Audit & Assurance Amsterdam B.V.",
+   "city": "Amstelveen",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
+   "gewicht": 26
+  },
+  {
+   "naam": "Audit & Advisory B.V.",
+   "city": "Almere",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→46",
+   "gewicht": 18
   },
   {
    "naam": "HLB Nannen Accountants & Belastingadviseurs",
    "city": "Emmen",
-   "tekst": "⬇ Optie A 42→30",
-   "gewicht": 12
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→42",
+   "gewicht": 14
   }
  ],
  "leads": [
@@ -1784,9 +1796,9 @@
    "tel_algemeen": "",
    "signalen": [
     {
-     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
+     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
+     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1802,9 +1814,9 @@
      "groei": 4
     },
     {
-     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
-     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
+     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
+     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1864,11 +1876,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": 24,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1881,7 +1893,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
@@ -1895,11 +1917,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 70,
    "score_nl": 38,
-   "delta_out": -40,
+   "delta_out": 40,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 3,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1912,7 +1934,35 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Van Oers groeit naar 600 medewerkers met aansluiting HLB Den Hartog - Consultancy.nl",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREdnYWJURUQxaGNSeVRMa1FUbkljcEZSYVN4Nkg5Y3pkcDNYUTltS29jZ2dScjdlaWlhY2ljRHlHdlJqSlpFOVd1V3AxYU81X19FV29TUEFWb05BcmxlTWZKd202S1NheXBfaHFWamNBS0RuSTh0UkZEc2NoWWZhM3VDbDBxbk5POFZmak5abHhpeE5HdEJaVFpCdTBsX0lreTR0VXJyVFhGMXPSAbABQVVfeXFMT05lTVdjZ3Z4eEs4MkNoWGxyeTc0VkVGbXJBVmxlNkFsdnk3RHFXZUFsWlFQZ0NtTmJ2RnpCRHQyRUpQWGYwaDZpOG80WWdVUGRZR0tjamVVSjFZRURpYUV1aGxzZWV0ZTh5N2FibW9QaV8xMHBnLUdveU9FTnJLN0JJbG5xTFZYZ1U3LVZYVlhpLUozcTlvWkJBbDZ4R0taYlNDVnE3Vm1Db19OY0psY0Q?oc=5",
+     "datum": "Mon, 04 May 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    },
+    {
+     "titel": "Van Oers groeit dankzij acquisitie door naar top 20 - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLV83OS1jdEdJOXB0YjljXzRlaExoaTgxMnJhOFhnNXJONkQzak9qVkcySUxkcjdZblpLZmdwWFpGa3dKZTBNeTNZRGMxTE90eGYtVkdRVUdwRllETmJHMkFQU3dwTHVzV3pOM3JyVWhwbUh2a004bkVpMWFENUdudzBSenA0a0xPYnREUVFpQThibWl2Wm5v?oc=5",
+     "datum": "Thu, 25 Jun 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    },
+    {
+     "titel": "Accountants­kantoor Van Oers gaat fors groeien: samenwerking met HLB Den Hartog bezegeld - ZuidWest TV",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlBibjQ3emZNWVY1aE5yMVVOcXBaMWhCSkM2d01KLXlTc29jMmFrLXl4WGpxZ2NfcW9kM0ZmNnNEdDQxS3lwWVRwdnZBT2EtV3BhcGtnQkMwVTFON0swWU5SZ19xcV91d1A2N0VQUU5GYl9meGJjZFJiR2tCS19JN195QTM3WTlLOVNybW9mVkF3aU1seWQySENaOGJsOGJfQTVxYUNWdGFVM0VFT0c1Z0JEQjVkLWlOODF3TkZENzVxUQ?oc=5",
+     "datum": "Fri, 01 May 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "HLB Nannen Accountants & Belastingadviseurs",
@@ -1926,11 +1976,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 42,
    "score_nl": 38,
-   "delta_out": -12,
+   "delta_out": 12,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1943,7 +1993,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
+     "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    }
+   ]
   },
   {
    "name": "Kreston Van Herwijnen Accountants B.V.",
@@ -2391,11 +2451,11 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 30,
+   "score_out": 46,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": 16,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2408,7 +2468,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Femke van Krieken groeit door tot Manager Internal Audit & Risk bij Jumbo - Financieel Management",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUdzZ3JiT0J2dnBtc1lxTjJnQnVXdVdCd1o2dW0tWVpJNWFnVW5Yb0NCQV9yaWl1NkwzYkxPYjlYTUMxLUF0b0NhNTl2V0t0SzlLTGdSaFcwbkhyRnRvWGhVNzhYWTJ2Ni02Z0VLYmtPVUJfQ3BPajYwMXE0QjlBeC1oUzBMbDJMVU5kQW9pU0ppcUhpcUo2TXlKMXhqMnJ0RlFsVXJ5cWZVN3F3QlR1VmZkUQ?oc=5",
+     "datum": "Fri, 04 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    }
+   ]
   },
   {
    "name": "Audit 4you B.V.",

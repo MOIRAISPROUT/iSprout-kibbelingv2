@@ -1,44 +1,32 @@
 {
- "gegenereerd": "2026-12-11 07:18:05.982844",
- "vorige_scan": "2026-12-10 07:34:03.411618",
+ "gegenereerd": "2026-12-12 07:14:14.640526",
+ "vorige_scan": "2026-12-11 07:18:05.982844",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
-   "naam": "Kaap Hoorn Audit & Assurance B.V.",
-   "city": "Hoorn",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 42→70",
-   "gewicht": 30
+   "naam": "Reanda Audit & Assurance B.V.",
+   "city": "Amsterdam",
+   "tekst": "⬇ Optie A 70→30",
+   "gewicht": 40
   },
   {
    "naam": "Auren Audit & Assurance Amersfoort B.V.",
    "city": "Amersfoort",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
-   "gewicht": 26
-  },
-  {
-   "naam": "Auren Audit & Assurance Amsterdam B.V.",
-   "city": "Amstelveen",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
-   "gewicht": 26
-  },
-  {
-   "naam": "BDO Audit & Assurance B.V.",
-   "city": "Eindhoven",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
-   "gewicht": 10
+   "tekst": "⬇ Optie A 54→30",
+   "gewicht": 24
   },
   {
    "naam": "Audit & Advisory B.V.",
    "city": "Almere",
-   "tekst": "🆕 1 nieuw signaal · ⬇ Optie A 46→38",
-   "gewicht": 10
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 38→54",
+   "gewicht": 18
   },
   {
-   "naam": "Crowe Peak Audit & Assurance B.V.",
-   "city": "Rotterdam",
-   "tekst": "⬇ Optie A 82→74",
-   "gewicht": 8
+   "naam": "HLB Nannen Accountants & Belastingadviseurs",
+   "city": "Emmen",
+   "tekst": "⬇ Optie A 42→30",
+   "gewicht": 12
   }
  ],
  "leads": [
@@ -180,9 +168,9 @@
    "website": "",
    "score_out": 38,
    "score_nl": 38,
-   "delta_out": 8,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -613,9 +601,9 @@
    "website": "",
    "score_out": 70,
    "score_nl": 30,
-   "delta_out": 28,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1556,7 +1544,7 @@
    "website": "",
    "score_out": 74,
    "score_nl": 38,
-   "delta_out": -8,
+   "delta_out": 0,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1808,9 +1796,9 @@
    "internationaal": true,
    "eigenaar": "Mo",
    "website": "",
-   "score_out": 70,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -40,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1825,44 +1813,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    },
-    {
-     "titel": "AV-Top 50: omzet grootste accountantskantoren groeit met 8 procent - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkttdHJTSzl6M0xUdVpoOFl5MTFEZm50T3lQMmVIRnNJQl94NFVxSlVEQm9iTUtYc0lpREpDQTczdHFYaERjV2tvQlVOaHhCYVJ0V1Y5UW9UaDdlMjI5emZqZkQ0N0l4cG1UODU0LXFKNHAyMmNDOW9uODRZamEzbUhjUm9xWjhRblJtRW1hbmJfelJjdjJjeWl3RHE4RzdpTVphM21EVEhQLTg?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    },
-    {
-     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
-     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    },
-    {
-     "titel": "AV-Top 50 | Assurance Top 30 2025: groei, focus en nieuwe auditspelers - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFJQS3ZwNHozazZ3TkV5N2NDcURuWk5ISTdScUludU5qZFpCUFVsYWVMQ3JlZHA2UmJOeTZHOWdldGhySERGUGhnS3pYbUlYd0k4TzRrald0cFpEd1BCMGNaWDYxZUxZWU9fYzUzblhPNG1WcVhib1AzZDNiUnFZUzE5UU0wUC1qZ2NpYnBUbGZaN19JWDUzdnE5Um82YkJSRlpXak9VTEFOQjBjMzVaQVZZbU8?oc=5",
-     "datum": "Thu, 27 Nov 2025 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Auren Audit & Assurance Amersfoort B.V.",
@@ -1876,11 +1827,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 24,
+   "delta_out": -24,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1893,17 +1844,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -1919,9 +1860,9 @@
    "website": "",
    "score_out": 54,
    "score_nl": 38,
-   "delta_out": 24,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2017,9 +1958,9 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 42,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -12,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2034,17 +1975,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
-     "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Kreston Van Herwijnen Accountants B.V.",
@@ -2492,9 +2423,9 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 38,
+   "score_out": 54,
    "score_nl": 30,
-   "delta_out": -8,
+   "delta_out": 16,
    "delta_nl": 0,
    "nieuwe_signalen": 1,
    "vac_delta": 0,
@@ -2518,6 +2449,15 @@
      "a": 0,
      "b": 0,
      "groei": 2
+    },
+    {
+     "titel": "Femke van Krieken groeit door tot Manager Internal Audit & Risk bij Jumbo - Financieel Management",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUdzZ3JiT0J2dnBtc1lxTjJnQnVXdVdCd1o2dW0tWVpJNWFnVW5Yb0NCQV9yaWl1NkwzYkxPYjlYTUMxLUF0b0NhNTl2V0t0SzlLTGdSaFcwbkhyRnRvWGhVNzhYWTJ2Ni02Z0VLYmtPVUJfQ3BPajYwMXE0QjlBeC1oUzBMbDJMVU5kQW9pU0ppcUhpcUo2TXlKMXhqMnJ0RlFsVXJ5cWZVN3F3QlR1VmZkUQ?oc=5",
+     "datum": "Fri, 04 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
     }
    ]
   },

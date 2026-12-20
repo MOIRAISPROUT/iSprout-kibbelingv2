@@ -1,44 +1,32 @@
 {
- "gegenereerd": "2026-12-19 06:23:37.521690",
- "vorige_scan": "2026-12-18 06:17:44.070767",
+ "gegenereerd": "2026-12-20 06:19:40.498266",
+ "vorige_scan": "2026-12-19 06:23:37.521690",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
    "naam": "Baran Audit & Assurance Services B.V.",
    "city": "Zaandam",
-   "tekst": "🚨 OFFSHORING-SIGNAAL: 📰 Nearshoring is voor accountantskantoren 'niet de eerste keus' - Accountant.nl · 🆕 1 nieuw signaal · ⬆ Optie A 40→48",
-   "gewicht": 60
+   "tekst": "🚨 OFFSHORING-SIGNAAL: 📰 Nearshoring is voor accountantskantoren 'niet de eerste keus' - Accountant.nl",
+   "gewicht": 50
   },
   {
-   "naam": "Auren Audit & Assurance Amersfoort B.V.",
-   "city": "Amersfoort",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
-   "gewicht": 26
+   "naam": "Steens & Partners Accountants en Adviseurs B.V.",
+   "city": "Rotterdam",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
+   "gewicht": 10
   },
   {
-   "naam": "Auren Audit & Assurance Amsterdam B.V.",
-   "city": "Amstelveen",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
-   "gewicht": 26
+   "naam": "Crowe Peak Audit & Assurance B.V.",
+   "city": "Rotterdam",
+   "tekst": "🆕 1 nieuw signaal",
+   "gewicht": 2
   },
   {
    "naam": "HLB Nannen Accountants & Belastingadviseurs",
    "city": "Emmen",
-   "tekst": "🆕 2 nieuwe signaalen · ⬆ Optie A 66→78",
-   "gewicht": 16
-  },
-  {
-   "naam": "Kaap Hoorn Audit & Assurance B.V.",
-   "city": "Hoorn",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→42",
-   "gewicht": 14
-  },
-  {
-   "naam": "Schuiteman Audit & Assurance B.V.",
-   "city": "Ede",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→42",
-   "gewicht": 14
+   "tekst": "🆕 1 nieuw signaal",
+   "gewicht": 2
   }
  ],
  "leads": [
@@ -623,9 +611,9 @@
    "website": "",
    "score_out": 42,
    "score_nl": 30,
-   "delta_out": 12,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -662,11 +650,11 @@
    "internationaal": false,
    "eigenaar": "Tom",
    "website": "",
-   "score_out": 30,
+   "score_out": 38,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": 8,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -679,7 +667,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Jan Steen groeide op in een welvarend en kunstzinnig Leiden - Historiek",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zZC1GWTVlbXJLNXhnWE9VMHdJVHZmMDVtd0VuMFo4SFhiUWNOUVhmRHY5cnRnN0pLWi01dlVfTm5zaGdQX2xJT0x3eE1UcENwOG4tOFV5cFVRTUJKR0x2S1o3NHdTa19Yckx6a1gxcTNOa0k?oc=5",
+     "datum": "Mon, 06 Apr 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "Countus Audit B.V.",
@@ -850,9 +848,9 @@
    "website": "",
    "score_out": 42,
    "score_nl": 30,
-   "delta_out": 12,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -948,6 +946,15 @@
      "groei": 3
     },
     {
+     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
+     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
+    {
      "titel": "De Jong & Laan doet met CROP grootste overname tot dusver - Accountant.nl",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTFPY0NGMWVyQk4tZlZXSTJTVWgxNkpfSko2U1lwcjJ0Smt0YzVfdnlWNXBCOFNnNmliQWFReXUwZmRNckxVOEhWb0h2VkFldGxUcWpjb05uU0UwODQ0ZGM3ejVET3FSSU9uazNZNWpTRHk2aFlmNDA4T0x1SHl0U3dpTVlMZXRUSU5taGlZMHc2SjdHczZkNUIydUdMUQ?oc=5",
      "datum": "Tue, 12 May 2026 07:00:00 GMT",
@@ -969,15 +976,6 @@
      "titel": "De Jong & Laan kondigt overname aan van branchegenoot CROP - Consultancy.nl",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUG1KVERCcjgxa2dlRzJJNnFEYnlXaTh5RkZTSlFWRUphLW1qNEI5MElOTG9Rb251eHVCdzR1aVY0ZFZzTGtPM1VmRXo5d202cC1rd0NDbVZpRnExT084Q3JaRFBWNmhfdk9tR0VBSWE0bko5ZWh4ek5DYlhwV3otVWFUcS1wcGk3ay11TTRCR1RpLURjNnRQTkxxbEvSAaIBQVVfeXFMUGs4UkdYeU1GZnRHcW0zYXRQOHlEQ3BuZXU4QmlIUXY3a2tnQVZGNWRacGpNaW9aTUVYRjh2RENrYXQ3dHJRb0x2dmFqYjFDQVprczdxMWkzSWZIYS1HR1UxY01SMTJPMU5NOVhHQ3lCQVhwWWFUZjczeHNmX0pDQnFDeTRKdzJXenREYzhCTmN5WTY3N1RVVWpBU2dJRWlyakpR?oc=5",
      "datum": "Wed, 13 May 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
-     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1559,7 +1557,7 @@
    "score_nl": 38,
    "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1592,9 +1590,9 @@
      "groei": 2
     },
     {
-     "titel": "Stevige impuls groeistrategie de Jong & Laan met aansluiting Crowe Peak - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlBPZWExQjBRQTNpWGg1MjJYTXVNVnBwakRSX0MxUnQ0d0ZzSFUtcTRlc2lUN00tOUdlM1BGeHJuWTdZQ25MY3pvbWsxMkROSTNqcG5wUDc3SklXeDN0TjdGYVRvWlc3ZFlocHdOTDdGQWpFaER1bTFoWW9oeXgxQjVrT3JRZ2Rwbi1BSGVPYkxsTW5XWC00VERzb2o5RXYzMTFOTkgxcGpvbERBbk5vXzhzSUlQZHBv?oc=5",
-     "datum": "Tue, 24 Jun 2025 07:00:00 GMT",
+     "titel": "AV-Top 50 | Crowe Peak: groei gestuurd door cultuur en technologie - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmhTcFdYMkpITnFrX2g2aExGYVdKT2ZCbWVHalhFR211cWd4RmdMTFVJVU1lQTFPUURHV1lNamVOQ2dSanRVOVdQQlMyVFRUOVVsWmJ3SHBpTFZnSG14SEtIcjAwOFFwZ2hoUTFjMkkwRG1SeE02d1lYcldpX2hiSldwTk56WGVQZy1HYjJMRy1Kc3JfRWU5bG1iOUpuMm81YlZF?oc=5",
+     "datum": "Wed, 29 Nov 2023 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1870,9 +1868,9 @@
    "website": "",
    "score_out": 54,
    "score_nl": 38,
-   "delta_out": 24,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1911,9 +1909,9 @@
    "website": "",
    "score_out": 54,
    "score_nl": 38,
-   "delta_out": 24,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2011,9 +2009,9 @@
    "website": "",
    "score_out": 78,
    "score_nl": 38,
-   "delta_out": 12,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 2,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2046,9 +2044,9 @@
      "groei": 3
     },
     {
-     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - de Stentor",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWdwU1ZmNmFUSlB3MnctLWw2QzQ5Z1RpRHRYSkkyNElLd2RGdlVJc1pMMjlNTnBUVWpzZDN3Q0VLQ1NUMGo0cUM2TkMzeDhrdDJSejNabEZINGVzV0xQVUMtNVRaTC1FZlNUUWdWdnRjOVR5djREOXJjWXBmY01PZEVSRDVQZUR3V1pPaWVkVF9RUTh0QkQtdmR4anVGc2dScHppdE9CWWNkUEdsTWNWckloZmxoRFFZcERRbTM5eGM1NmVTUHdhRlZJLVYtUQ?oc=5",
-     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
+     "titel": "De Jong & Laan rondt overname af van CROP accountants & adviseurs - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFRLcXkxc0Y0X1h1dVh1RUlXRHhpV3JyM1V6d0t4dmNxMUNRMGJQclpuNHlhQW9VV1VXOFc0SW11ZzBKeEdUcm05ajZOd3ROemFWeTdvcmZybGJSZEJEQVZvSmRDVld1UVhlcFdVbHUwckNnOEdBdEk2eDFVQ2tuRUMtbE9kNmNEWFR2S2ZtMjlqeUQ3Nmg4V1BJdmU?oc=5",
+     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -2861,9 +2859,9 @@
    "website": "",
    "score_out": 48,
    "score_nl": 30,
-   "delta_out": 8,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,

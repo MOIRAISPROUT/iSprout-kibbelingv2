@@ -1,38 +1,50 @@
 {
- "gegenereerd": "2026-12-21 06:44:10.399908",
- "vorige_scan": "2026-12-20 06:19:40.498266",
+ "gegenereerd": "2026-12-22 06:27:55.364549",
+ "vorige_scan": "2026-12-21 06:44:10.399908",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
    "naam": "Baran Audit & Assurance Services B.V.",
    "city": "Zaandam",
-   "tekst": "🚨 OFFSHORING-SIGNAAL: 📰 Nearshoring is voor accountantskantoren 'niet de eerste keus' - Accountant.nl · ⬇ Optie A 48→40",
-   "gewicht": 58
+   "tekst": "🚨 OFFSHORING-SIGNAAL: 📰 Nearshoring is voor accountantskantoren 'niet de eerste keus' - Accountant.nl",
+   "gewicht": 50
   },
   {
    "naam": "ETL Assurance & Overheidsaccountants B.V.",
    "city": "Hoofddorp",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→54",
+   "gewicht": 26
+  },
+  {
+   "naam": "Auren Audit & Assurance Amersfoort B.V.",
+   "city": "Amersfoort",
    "tekst": "⬇ Optie A 54→30",
    "gewicht": 24
   },
   {
-   "naam": "Schuiteman Audit & Assurance B.V.",
-   "city": "Ede",
-   "tekst": "⬇ Optie A 42→30",
-   "gewicht": 12
+   "naam": "Auren Audit & Assurance Amsterdam B.V.",
+   "city": "Amstelveen",
+   "tekst": "⬇ Optie A 54→30",
+   "gewicht": 24
   },
   {
-   "naam": "Crowe Peak Audit & Assurance B.V.",
-   "city": "Rotterdam",
-   "tekst": "🆕 1 nieuw signaal",
-   "gewicht": 2
+   "naam": "BAKKER accountants & adviseurs",
+   "city": "Hendrik-Ido-Ambacht",
+   "tekst": "🆕 1 nieuw signaal · ⬆ Optie B 75→91",
+   "gewicht": 18
   },
   {
    "naam": "HLB Nannen Accountants & Belastingadviseurs",
    "city": "Emmen",
-   "tekst": "🆕 1 nieuw signaal",
-   "gewicht": 2
+   "tekst": "⬇ Optie A 78→66",
+   "gewicht": 12
+  },
+  {
+   "naam": "Audit & Advisory B.V.",
+   "city": "Almere",
+   "tekst": "⬇ Optie A 38→30",
+   "gewicht": 8
   }
  ],
  "leads": [
@@ -430,11 +442,11 @@
    "internationaal": false,
    "eigenaar": "Mo",
    "website": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 30,
-   "delta_out": -24,
+   "delta_out": 24,
    "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -447,7 +459,17 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames | \"Er gebeurt op dit moment heel erg veel bij ETL\" - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnc0NE96bzFrQ0lPbnlXVmU1REQ0WU1aTGQ0QW9rVVlIakM3OU0xenB5eXZSd2lxR3JxcmlzdW5GQW0yajBOc21ldWEzcGRodGJmanVhN1Y0T1FINjh1WEQ5QTY2X3V6NHFUSEtxRWMyZnAwaWZBRVZxMmFodngtS3VMbWRGVThUbjh2d1dqQjJhYzdHS05CMUJZZTNwMDh4cHZBWHM4b3VkX3RtaUp4RW05OXc?oc=5",
+     "datum": "Wed, 15 May 2024 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "Moore MKW Audit B.V.",
@@ -844,7 +866,7 @@
    "website": "",
    "score_out": 30,
    "score_nl": 30,
-   "delta_out": -12,
+   "delta_out": 0,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1543,7 +1565,7 @@
    "score_nl": 38,
    "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -1852,9 +1874,9 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -24,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1869,17 +1891,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -1893,9 +1905,9 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -24,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1910,17 +1922,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
@@ -1993,11 +1995,11 @@
    "internationaal": true,
    "eigenaar": "",
    "website": "",
-   "score_out": 78,
+   "score_out": 66,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -12,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2033,15 +2035,6 @@
      "titel": "De Jong & Laan rondt overname af van CROP accountants & adviseurs - Accountantweek",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFRLcXkxc0Y0X1h1dVh1RUlXRHhpV3JyM1V6d0t4dmNxMUNRMGJQclpuNHlhQW9VV1VXOFc0SW11ZzBKeEdUcm05ajZOd3ROemFWeTdvcmZybGJSZEJEQVZvSmRDVld1UVhlcFdVbHUwckNnOEdBdEk2eDFVQ2tuRUMtbE9kNmNEWFR2S2ZtMjlqeUQ3Nmg4V1BJdmU?oc=5",
      "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "Fusie tussen HLB Blömer en VERDER Accountants - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUZiSERvMFhXR0NRb0hTdXJOQzViaHdhR1lHYzFiQ3RYX2xHcktrUU9uc3ZMVnJfTmN3Ym83VGpZajFtS3IzTy1hTHBZRS0yMnZ1dXRwM0pXYW1MOGQzbnRTUkhuU3dZbW5UTnNlUkM4QWdnemRHd0h1QnB1RHB5b2l5R1YzNnc?oc=5",
-     "datum": "Tue, 30 Apr 2024 11:15:15 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -2495,9 +2488,9 @@
    "internationaal": false,
    "eigenaar": "",
    "website": "",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
-   "delta_out": 0,
+   "delta_out": -8,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2512,17 +2505,7 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "signalen": [
-    {
-     "titel": "Audit & assurance voeren de uitbundige wereldwijde groei van BDO aan - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaDVZamNqTnhOUVpVMm1DUkZzcm9kM1RtTHo2OWwyQkhLU08tdG1wbUplWTlhVWtxUjNFRmZLLWJiUVJ6eFRQOTlWcVRfaERlRURmQXRuUnVtUUdTMGVFb2ZNN29RR1ZSTVBmYlZST3NrQ2tubW9BTkFfTWVNMU9QVlhxczBaT2wxOHlkeERoVVRGWDVlYUdUQ1FPRFEtakpKa1dz?oc=5",
-     "datum": "Thu, 10 Dec 2026 14:37:32 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Audit 4you B.V.",
@@ -2785,10 +2768,10 @@
    "eigenaar": "",
    "website": "",
    "score_out": 55,
-   "score_nl": 75,
+   "score_nl": 91,
    "delta_out": 0,
-   "delta_nl": 0,
-   "nieuwe_signalen": 0,
+   "delta_nl": 16,
+   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2806,6 +2789,15 @@
      "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
      "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 2,
+     "groei": 0
+    },
+    {
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsblad Schaapskooi",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkkzSDdiTlNVZkZEZ1R2STFfQVBJWFRDclJ4b3BycUZHbEpIU1MyUXA4Y21tNGQ2WWFSNzFKSHRRcWVFVEJmcDhXOGVyX2VNUjFadm1JQ3dCM3B5OF9lWmNuN09tZFRZNE1idnBJd0tOWm9CRS1JTFNoNFk2d0YzTnRvMXRmamNfNnF2T185eDlTY1B2TkRibXg0U2tpTXlac2R0aXlvS1YzWFF1R1MxNkkzaC1PeGMxS1Q5SVpR?oc=5",
+     "datum": "Wed, 09 Dec 2026 12:55:36 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 2,
@@ -2845,7 +2837,7 @@
    "website": "",
    "score_out": 40,
    "score_nl": 30,
-   "delta_out": -8,
+   "delta_out": 0,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,

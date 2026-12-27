@@ -1,26 +1,20 @@
 {
- "gegenereerd": "2026-12-26 12:20:32.927999",
- "vorige_scan": "2026-12-25 12:48:07.580715",
+ "gegenereerd": "2026-12-27 12:27:15.189121",
+ "vorige_scan": "2026-12-26 12:20:32.927999",
  "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites (vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare kantoorwebsites; de gebruiker bevestigt ze in de app.",
  "wijzigingen": [
   {
    "naam": "Baran Audit & Assurance Services B.V.",
    "city": "Zaandam",
-   "tekst": "🚨 OFFSHORING-SIGNAAL: 📰 Nearshoring is voor accountantskantoren 'niet de eerste keus' - Accountant.nl | 📰 Britse toezichthouder bezorgd over inzet offshore-accountants bij big four - Accountant.nl · ⬆ Optie A 40→50",
-   "gewicht": 110
+   "tekst": "🚨 OFFSHORING-SIGNAAL: 📰 Nearshoring is voor accountantskantoren 'niet de eerste keus' - Accountant.nl | 📰 Britse toezichthouder bezorgd over inzet offshore-accountants bij big four - Accountant.nl",
+   "gewicht": 100
   },
   {
-   "naam": "HLB Nannen Accountants & Belastingadviseurs",
-   "city": "Emmen",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 66→78",
-   "gewicht": 14
-  },
-  {
-   "naam": "Audit & Advisory B.V.",
-   "city": "Almere",
-   "tekst": "🆕 1 nieuw signaal · ⬆ Optie A 30→38",
-   "gewicht": 10
+   "naam": "Reanda Audit & Assurance B.V.",
+   "city": "Amsterdam",
+   "tekst": "⬇ Optie A 70→62",
+   "gewicht": 8
   }
  ],
  "leads": [
@@ -1781,9 +1775,9 @@
    "internationaal": true,
    "eigenaar": "Mo",
    "website": "",
-   "score_out": 70,
+   "score_out": 62,
    "score_nl": 38,
-   "delta_out": 0,
+   "delta_out": -8,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -1799,15 +1793,6 @@
    "email_algemeen": "",
    "tel_algemeen": "",
    "signalen": [
-    {
-     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
-     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    },
     {
      "titel": "AV-Top 50: omzet grootste accountantskantoren groeit met 8 procent - Accountant.nl",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkttdHJTSzl6M0xUdVpoOFl5MTFEZm50T3lQMmVIRnNJQl94NFVxSlVEQm9iTUtYc0lpREpDQTczdHFYaERjV2tvQlVOaHhCYVJ0V1Y5UW9UaDdlMjI5emZqZkQ0N0l4cG1UODU0LXFKNHAyMmNDOW9uODRZamEzbUhjUm9xWjhRblJtRW1hbmJfelJjdjJjeWl3RHE4RzdpTVphM21EVEhQLTg?oc=5",
@@ -1992,9 +1977,9 @@
    "website": "",
    "score_out": 78,
    "score_nl": 38,
-   "delta_out": 12,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2494,9 +2479,9 @@
    "website": "",
    "score_out": 38,
    "score_nl": 30,
-   "delta_out": 8,
+   "delta_out": 0,
    "delta_nl": 0,
-   "nieuwe_signalen": 1,
+   "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0,
    "anomalie": null,
@@ -2793,7 +2778,7 @@
    "vacatures_site": 0,
    "carriere_url": "",
    "site_vac_streak": 0,
-   "vac_streak": 4,
+   "vac_streak": 5,
    "agent_meldingen": [],
    "suggesties": [],
    "email_algemeen": "",
@@ -2802,7 +2787,7 @@
     {
      "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Zeewolde Actueel",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVORUJKcmxnMUZETnVCSGIzZzFXZVFpU0ZVZE1CeWpLMWstYVpEaDhhUXUyRFk5RjRreURhUUtaU1RwMzlSMW9ncmlKQkFEeWRZamVLRjNwUDNadlNmdzhSdTUwdFpPQ0E4NnpHSS03Mm9CNHpfWG1Jd08wRnI0eloxZUMxbnRJc0pSbG0wQUpuVUpwVTFna2NoTlR2eTB5RnRBZXBYdFhGZWdHZmZSRDJuZnNfX2s?oc=5",
-     "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
+     "datum": "Wed, 09 Dec 2026 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 2,
@@ -2878,7 +2863,7 @@
    "website": "",
    "score_out": 50,
    "score_nl": 30,
-   "delta_out": 10,
+   "delta_out": 0,
    "delta_nl": 0,
    "nieuwe_signalen": 0,
    "vac_delta": 0,

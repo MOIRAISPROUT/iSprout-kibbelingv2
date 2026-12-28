@@ -1,258 +1,117 @@
-# scraper.py — iSprout Radar v6 (COMPLEET)
-# SIGNAAL-AGENT: zoekt per kantoor elke dag openbare sporen van offshoring-
-# interesse (nieuws + woorden op eigen website) -> 🚨 meldingen bovenaan de app.
-# VACATURE-PERSISTENTIE: telt hoeveel scans achtereen een kantoor doorlopend
-#   vacatures open heeft (nieuws en/of eigen site). 7+ scans achtereen = 🧲
-#   "staat al lang met open vacatures — open voor remote/offshore alternatief".
-# Behouden uit v4: contact-suggesties (partner/HR met e-mail/telefoon),
-#   carrièrepagina's, algemene e-mail/telefoon, deltas, anomalieen, netwerkveld.
-import feedparser, json, sys, csv, io, time, datetime, re, urllib.request, urllib.parse
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+scraper.py — iSprout Sales Radar v7
+
+Wat dit script elke dag doet:
+  1. Leest de kantorenlijst (CSV).
+  2. Scraapt per kantoor de carrierepagina's: open vacatures (JSON-LD + links).
+  3. Zoekt nieuws van de laatste NIEUWS_DAGEN dagen via Google News.
+  4. Kijkt of de homepage van een kantoor veranderd is.
+  5. Berekent per kantoor: FIT (past dit kantoor bij iSprout?) en
+     INTENTIE (is er nu een reden om te bellen?).
+  6. Schrijft leads.json (voor het dashboard) en state.json (voor morgen).
+
+Alleen het blok INSTELLINGEN hieronder hoef je aan te passen.
+"""
+
+import csv
+import io
+import json
+import os
+import re
+import sys
+import hashlib
+import datetime
+import urllib.request
+import urllib.parse
 from html import unescape
+from concurrent.futures import ThreadPoolExecutor
 
-# ---------- 1. CSV INLEZEN ----------
-BRON = "Kantorenlijst_audit_NL(Kantorenlijst).csv"
+import feedparser
 
-try:
-    ruw = open(BRON, "rb").read()
-except FileNotFoundError:
-    sys.exit(f"Bronbestand '{BRON}' niet gevonden — upload de CSV eerst naar de repo.")
+# ============================ INSTELLINGEN ============================
 
-tekst = None
-for enc in ("utf-8-sig", "cp1252", "latin-1"):
-    try:
-        tekst = ruw.decode(enc)
-        break
-    except UnicodeDecodeError:
-        continue
-if tekst is None:
-    sys.exit("Onleesbare codering in de CSV.")
+BRON = "Kantorenlijst_audit_NL(Kantorenlijst).csv"   # naam van je CSV in de repo
+LEADS_BESTAND = "leads.json"                          # output voor het dashboard
+STATE_BESTAND = "state.json"                          # onthoudt wat al gezien is
 
-def kolom(rij, i):
-    return rij[i].strip() if i < len(rij) else ""
+NIEUWS_DAGEN = 60        # nieuws ouder dan dit telt niet mee
+WERKERS = 8              # aantal parallelle taken (hoger = sneller, maar wees aardig voor websites)
+FIT_MIN_FTE = 10         # kleiner dan dit: te klein voor iSprout
+FIT_MAX_FTE = 150        # groter dan dit: vaak centraal ingekocht
+MAX_VACATURES = 40       # maximaal aantal vacatures per kantoor
+MAX_PAGINAS = 4          # maximaal aantal carrierepagina's per kantoor
 
-def naar_getal(s):
-    s = (s or "").replace(",", "").strip()
-    if not s:
-        return None
-    try:
-        return float(s)
-    except ValueError:
-        return None
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
-rijen_all = list(csv.reader(io.StringIO(tekst)))
-HEADER = rijen_all[0] if rijen_all else []
-
-def vind_kolom(woorden):
-    for i, h in enumerate(HEADER):
-        hl = (h or "").lower()
-        if any(w in hl for w in woorden):
-            return i
-    return None
-
-SITE_IDX = vind_kolom(["website", "url", "internet", "homepage"])
-print("Website-kolom: " + (f"gevonden (kolom {SITE_IDX}: '{HEADER[SITE_IDX]}')"
-                           if SITE_IDX is not None
-                           else "NIET gevonden — website-scan wordt overgeslagen"))
-
-COORD = {
-    "rotterdam": (51.92, 4.48), "amsterdam": (52.37, 4.90), "eindhoven": (51.44, 5.47),
-    "amstelveen": (52.30, 4.86), "arnhem": (51.98, 5.90), "nijkerk": (52.22, 5.49),
-    "hoofddorp": (52.30, 4.69), "zwolle": (52.51, 6.09), "alphen aan den rijn": (52.13, 4.66),
-    "breda": (51.59, 4.78), "dordrecht": (51.81, 4.67), "hoorn": (52.64, 5.06),
-    "amersfoort": (52.16, 5.39), "goes": (51.50, 3.89), "drachten": (53.11, 6.10),
-    "tilburg": (51.56, 5.09), "ede": (52.04, 5.66), "boxmeer": (51.65, 5.95),
-    "barneveld": (52.14, 5.59), "woudenberg": (52.09, 5.42), "heerhugowaard": (52.66, 4.84),
-    "den helder": (52.96, 4.76), "doetinchem": (51.97, 6.29), "alkmaar": (52.63, 4.75),
-    "hilversum": (52.23, 5.17), "purmerend": (52.50, 4.99), "lichtenvoorde": (51.98, 6.55),
-    "sliedrecht": (51.82, 4.76), "s-hertogenbosch": (51.69, 5.30), "huizen": (52.30, 5.24),
-    "gorredijk": (53.01, 6.07), "helmond": (51.48, 5.66), "nieuwegein": (52.03, 5.08),
-    "noordwijk": (52.27, 4.44), "maastricht": (50.85, 5.69), "woerden": (52.08, 4.88),
-    "genemuiden": (52.51, 6.04), "wijhe": (52.39, 6.13), "dirksland": (51.75, 4.10),
-    "tynaarlo": (53.10, 6.60), "groningen": (53.22, 6.57), "zoetermeer": (52.06, 4.63),
-    "almere": (52.37, 5.22), "delft": (52.01, 4.36), "zeddam": (51.98, 6.30),
-    "halsteren": (51.53, 4.32), "uden": (51.66, 5.62), "voorburg": (52.08, 4.61),
-    "hendrik-ido-ambacht": (51.84, 4.65), "zaandam": (52.44, 4.83), "haarlem": (52.38, 4.64),
-    "leiden": (52.16, 4.49), "velsen-zuid": (52.45, 4.67), "nijmegen": (51.84, 5.86),
-    "veldhoven": (51.42, 5.40), "bilthoven": (52.14, 5.20), "geleen": (50.96, 5.83),
-    "apeldoorn": (52.21, 5.97), "veenendaal": (52.03, 5.55), "capelle aan den ijssel": (51.93, 4.58),
-    "rijswijk": (52.05, 4.32), "voorschoten": (52.12, 4.45), "de meern": (52.07, 5.03),
-    "dokkum": (53.33, 6.00), "rijnsburg": (52.22, 4.44), "zwaag": (52.68, 4.97),
-    "s-gravenhage": (52.08, 4.31), "'s-gravenhage": (52.08, 4.31), "emmen": (52.79, 6.90),
-    "naaldwijk": (51.99, 4.21), "harderwijk": (52.34, 5.62), "dalfsen": (52.51, 6.25),
-    "diemen": (52.35, 4.96), "hoogeveen": (52.72, 6.48), "veghel": (51.62, 5.54),
-    "volendam": (52.50, 5.07), "willemstad": (51.69, 4.40), "roermond": (51.19, 6.00),
-    "roosendaal": (51.53, 4.47), "schagen": (52.79, 4.80), "middelburg": (51.50, 3.61),
-    "urk": (52.66, 5.60), "reuver": (51.26, 6.08), "lisse": (52.26, 4.56),
-    "obdam": (52.67, 4.94), "meppel": (52.70, 6.19), "bunnik": (52.06, 5.19),
-    "barendrecht": (51.86, 4.53), "oud-beijerland": (51.82, 4.43), "assendelft": (52.46, 4.76),
-    "schoonhoven": (51.95, 4.85), "sittard": (51.06, 5.87), "warmond": (52.20, 4.51),
-    "deventer": (52.25, 6.16), "katwijk": (52.20, 4.40), "spijkenisse": (51.85, 4.33),
-    "leeuwarden": (53.20, 5.79), "weert": (51.25, 5.71), "enschede": (52.22, 6.89),
-    "twello": (52.18, 6.11), "krimpen aan den ijssel": (51.91, 4.59),
-    "middelharnis": (51.76, 4.16), "simonshaven": (51.85, 4.37), "heerenveen": (52.96, 5.92),
-    "heerlen": (50.89, 5.98), "rosmalen": (51.59, 5.53), "everdingen": (51.98, 5.05),
-    "aalsmeer": (52.27, 4.76), "etten-leur": (51.57, 4.44), "waalwijk": (51.69, 5.06),
-    "vlaardingen": (51.91, 4.34), "ridderkerk": (51.87, 4.61), "zaltbommel": (51.81, 5.25),
-    "lopik": (51.99, 4.98), "druten": (51.89, 5.60), "herten": (51.05, 5.89),
-    "pijnacker": (52.01, 4.53), "utrecht": (52.09, 5.12),
-}
-
-def coordinaat(plaats):
-    key = (plaats or "").lower().strip()
-    return COORD.get(key, (52.20, 5.30))
-
-kantoren = {}
-for rij in rijen_all[1:]:
-    org      = kolom(rij, 3)
-    plaats   = kolom(rij, 4)
-    klasse   = kolom(rij, 5)
-    fte      = naar_getal(kolom(rij, 8))
-    omzet    = naar_getal(kolom(rij, 9))
-    netwerk  = kolom(rij, 15)
-    eigenaar = kolom(rij, 0)
-    website  = kolom(rij, SITE_IDX) if SITE_IDX is not None else ""
-    if website and not website.lower().startswith("http"):
-        website = "https://" + website
-    if not org or len(org) < 3:
-        continue
-    key = org.lower()
-    if key in kantoren:
-        continue
-    lat, lng = coordinaat(plaats)
-    kantoren[key] = {
-        "name": org,
-        "city": plaats.title(),
-        "lat": lat, "lng": lng,
-        "klasse": klasse or "Onbekend",
-        "fte": fte, "omzet": omzet,
-        "netwerk": netwerk if netwerk else "Onbekend",
-        "internationaal": "Onbekend" not in netwerk and bool(netwerk),
-        "eigenaar": eigenaar if eigenaar.lower() != "x" else "",
-        "website": website,
-    }
-
-print(f"{len(rijen_all)-1} rijen ingelezen -> {len(kantoren)} unieke kantoren")
-
-# ---------- 2. VORIGE SCAN (voor deltas en streaks) ----------
-vorige_gen, VORIGE = "", {}
-try:
-    oud = json.load(open("leads.json", encoding="utf-8"))
-    vorige_gen = oud.get("gegenereerd", "")
-    for l in oud.get("leads", []):
-        VORIGE[str(l.get("name") or "").lower()] = l
-    print(f"Vorige scan gevonden ({vorige_gen}) — deltas en streaks worden berekend."
-          if VORIGE else "Geen vorige scan — basis-meting.")
-except Exception:
-    print("Geen vorige scan — basis-meting.")
-
-# ---------- 3. SIGNAALWOORDEN ----------
-WOORDEN_A = {"outsourc": 5, "uitbested": 5, "backoffice": 4, "werkvoorraad": 4,
-             "werkdruk": 3, "capaciteit": 4, "capacity": 4, "remote": 3, "op afstand": 3}
-WOORDEN_B = {"vacature": 2, "werving": 3, "relocatie": 4, "expat": 4,
-             "instroom": 2, "rekruteert": 3, "internationaal talent": 4}
-WOORDEN_G = {"overname": 3, "fusie": 3, "groei": 2, "groeit": 2, "expandert": 2}
-# AGENT: offshoring-interesse (zware gewichten)
-WOORDEN_AGENT = {"offshor": 6, "nearshor": 6, "farshor": 5, "outsourc": 6, "uitbested": 6,
-                 "zuid-afrika": 8, "south africa": 8, "kaapstad": 8, "remote": 4,
-                 "remote working": 5, "remote team": 6, "op afstand werken": 5}
-PERSIST_DREMP = 7   # scans achtereen met doorlopende vacatures -> 🧲 melding
-
-DATUM_FILTER = "after:2026-05-23"
-
-def gewicht(t, wb):
-    t = t.lower()
-    return sum(w for kw, w in wb.items() if kw in t)
-
-# ---------- 4. GLOBALE FEEDS ----------
-def laad_feed(url, bron):
-    out = []
-    try:
-        for e in feedparser.parse(url).entries[:80]:
-            out.append({"titel": e.title, "link": e.link,
-                        "datum": getattr(e, "published", ""), "bron": bron})
-    except Exception as ex:
-        print(f"  (feed {bron} niet beschikbaar: {ex})")
-    return out
-
-GLOBAL_FEEDS = (
-    laad_feed("https://www.accountant.nl/rss/nieuws/", "accountant.nl")
-    + laad_feed("https://www.afm.nl/nl/nieuwsberichten/rss", "AFM")
+# Kantoren waar je niet op hoeft te jagen (grote landelijke/netwerkkantoren)
+GROTE_KANTOREN = (
+    "deloitte", "pwc", "pricewaterhouse", "kpmg", "ernst & young", "ey accountants",
+    "bdo", "grant thornton", "forvis mazars", "baker tilly",
 )
-print(f"Globale feeds opgehaald: {len(GLOBAL_FEEDS)} artikelen")
 
-def match_globale_feeds(naam):
-    token = naam.lower().split()[0]
-    if len(token) < 5:
-        return []
-    hits = []
-    for e in GLOBAL_FEEDS:
-        if token in e["titel"].lower():
-            gA, gB, gG = gewicht(e["titel"], WOORDEN_A), gewicht(e["titel"], WOORDEN_B), gewicht(e["titel"], WOORDEN_G)
-            if gA + gB + gG > 0:
-                hits.append({**e, "a": gA, "b": gB, "groei": gG})
-    return hits
+# Woorden die op een vacature-/carrierepagina wijzen
+CARRIERE_WOORDEN = ("vacature", "vacatures", "werken-bij", "werken bij",
+                    "carriere", "carrière", "jobs", "solliciteer")
 
-# ---------- 5. NIEUWSSCANS ----------
-def google_nieuws(q):
-    url = f"https://news.google.com/rss/search?q={q.replace(' ', '+')}&hl=nl&gl=NL&ceid=NL:nl"
-    try:
-        return list(feedparser.parse(url).entries[:10])
-    except Exception:
-        return []
+# Woorden die in een vacaturetitel moeten zitten om iSprout-relevant te zijn
+RELEVANTE_ROLLEN = ("assistent", "boekhoud", "salaris", "audit", "accountant",
+                    "medewerker", "administrat", "junior", "starter", "controle")
+NIET_RELEVANT = ("partner", "directeur", "vennoot", "manager", "leidinggevend",
+                 "hoofd ", "controller")
 
-def scan_nieuws(naam):
-    q = f'"{naam}" (overname OR groei OR vacature OR outsourcing OR uitbesteden OR werving) {DATUM_FILTER}'
-    sigs = []
-    for e in google_nieuws(q):
-        gA, gB, gG = gewicht(e.title, WOORDEN_A), gewicht(e.title, WOORDEN_B), gewicht(e.title, WOORDEN_G)
-        if gA + gB + gG > 0:
-            sigs.append({"titel": e.title, "link": e.link,
-                         "datum": getattr(e, "published", ""),
-                         "bron": "Google News", "a": gA, "b": gB, "groei": gG})
-    return sigs
+# Nieuws-signaalwoorden (hoe zwaar ze wegen)
+SIGNAAL_WOORDEN = {"overname": 3, "fusie": 3, "groei": 2, "groeit": 2,
+                   "vacature": 2, "werving": 3, "uitbested": 5, "outsourc": 5,
+                   "backoffice": 4, "werkdruk": 3, "capaciteit": 4}
 
-def scan_vacatures(naam):
-    q = f'"{naam}" (vacature OR "wij zoeken" OR gezocht OR aanname) {DATUM_FILTER}'
-    sigs = []
-    for e in google_nieuws(q):
-        t = e.title.lower()
-        if "vacature" in t or "zoeken" in t or "gevraagd" in t:
-            sigs.append({"titel": e.title, "link": e.link,
-                         "datum": getattr(e, "published", ""),
-                         "bron": "Google News (vacatures)", "a": 1, "b": 3, "groei": 0})
-    return sigs
+# Offshoring-signaalwoorden (extra zwaar: dit is precies waar iSprout op speelt)
+AGENT_WOORDEN = {"offshor": 6, "nearshor": 6, "farshor": 5, "outsourc": 6,
+                 "uitbested": 6, "zuid-afrika": 8, "south africa": 8,
+                 "kaapstad": 8, "remote": 4, "op afstand": 3}
 
-def scan_agent(naam):
-    """AGENT: openbare sporen van offshoring/remote/Zuid-Afrika-interesse."""
-    q = (f'"{naam}" (offshoring OR nearshoring OR "Zuid-Afrika" OR "South Africa" '
-         f'OR remote OR uitbesteden OR outsourcing) {DATUM_FILTER}')
-    hits = []
-    for e in google_nieuws(q):
-        g = gewicht(e.title, WOORDEN_AGENT)
-        if g > 0:
-            hits.append({"titel": e.title, "link": e.link,
-                         "datum": getattr(e, "published", ""), "gewicht": g})
-    return hits
+# ============================ HULPMIDDELEN ============================
 
-# ---------- 6. WEBSITE-SCAN ----------
-CARW  = ("vacature", "werken", "carriere", "carrière", "jobs", "sollicit")
-TEAMW = ("team", "partner", "directie", "over-ons", "over ons", "medewerkers",
-         "people", "contact", "onze mensen", "organisatie", "management")
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,4}")
+TEL_RE = re.compile(r"(?:\+31|0031|0)[\s\-/(]?(?:\(0\))?[\s\-/]?"
+                    r"(?:6[\s\-/]?\d{7}|\d{1,3}[\s\-/]?\d{6,8})(?!\d)")
+ROL_PAT = re.compile(r"\b(managing partner|managing director|mede[- ]directeur|regiodirecteur|"
+                     r"hr[- ]?manager|hr[- ]?adviseur|personeels[a-z]*|recruiter|wervings[a-z]*|"
+                     r"partner|directeur|vennoot|zakelijk leider|office manager)\b", re.I)
+STOP = {"accountants", "accountancy", "accountant", "adviseurs", "advies", "en", "van",
+        "de", "den", "der", "het", "the", "groep", "group", "nieuws", "contact", "home",
+        "over", "ons", "meer", "lezen", "wij", "onze", "bv", "nv", "team"}
 
-def haal_pagina(url):
+NAV_LABELS = ("vacatures", "vacature", "werken bij", "jobs", "carriere", "carrière",
+              "open vacatures", "bekijk vacatures", "alle vacatures", "vacatures bekijken")
+DETAIL_HINTS = ("/vacature", "/vacancy", "/job/", "/jobs/", "/v-", "/sollicit")
+
+
+def haal(url, timeout=12):
+    """Haal een pagina op als tekst. Geeft '' terug bij elke fout."""
+    if not url:
+        return ""
     req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "User-Agent": UA,
         "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.5",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     })
-    with urllib.request.urlopen(req, timeout=10) as r:
-        raw = r.read()
-        ct = (r.headers.get("Content-Type") or "")
-        enc = ct.split("charset=")[-1].strip("'\" ") if "charset=" in ct else "utf-8"
-        try:
-            return raw.decode(enc, "ignore")
-        except Exception:
-            return raw.decode("utf-8", "ignore")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            ct = r.headers.get("Content-Type") or "text/html"
+            if "text" not in ct.lower() and "html" not in ct.lower() and "json" not in ct.lower():
+                return ""
+            raw = r.read(800_000)
+            enc = ct.split("charset=")[-1].strip("'\" ;") if "charset=" in ct else "utf-8"
+            try:
+                return raw.decode(enc, "ignore")
+            except LookupError:
+                return raw.decode("utf-8", "ignore")
+    except Exception:
+        return ""
+
 
 def tekst_regels(html):
     html = re.sub(r"<(script|style).*?</\1>", " ", html, flags=re.S | re.I)
@@ -260,15 +119,16 @@ def tekst_regels(html):
     regels = [re.sub(r"\s+", " ", l).strip() for l in unescape(html).split("\n")]
     return [l for l in regels if l]
 
-EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,4}")
-TEL_RE   = re.compile(r"(?:\+31|0031|0)[\s\-/(]?(?:\(0\))?[\s\-/]?(?:6[\s\-/]?\d{7}|\d{1,3}[\s\-/]?\d{6,8})(?!\d)")
-ROL_PAT  = re.compile(r"\b(managing partner|managing director|mede[- ]directeur|regiodirecteur|"
-                      r"hr[- ]?manager|hr[- ]?adviseur|personeels[a-z]*|recruiter|wervings[a-z]*|"
-                      r"partner|directeur|vennoot|zakelijk leider|office manager)\b", re.I)
 
-STOP = {"accountants", "accountancy", "accountant", "adviseurs", "advies", "en", "van",
-        "de", "den", "der", "het", "the", "groep", "group", "nieuws", "contact", "home",
-        "over", "ons", "meer", "lezen", "wij", "onze", "bv", "nv", "team"}
+def schoon_tekst(t):
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", t or ""))).strip()
+
+
+def anchors(html):
+    return re.findall(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', html, re.I | re.S)
+
+
+# ---------- contacten (uit de oude versie, werkt goed) ----------
 
 def tel_schoon(t):
     t = (t or "").strip()
@@ -277,8 +137,10 @@ def tel_schoon(t):
         return t
     return ""
 
+
 def email_schoon(e):
     return "" if re.search(r"\.(png|jpe?g|gif|webp|svg)$", e or "", re.I) else e
+
 
 def naam_voor_rol(regel, pos):
     woorden = regel[:pos].rstrip(":·|—–- ").split()
@@ -295,6 +157,7 @@ def naam_voor_rol(regel, pos):
         return " ".join(reversed(cur))
     return ""
 
+
 def contacten_uit_regels(regels):
     gevonden = {}
     for idx, regel in enumerate(regels):
@@ -310,11 +173,13 @@ def contacten_uit_regels(regels):
         for bron in (regel, nxt):
             mm = EMAIL_RE.search(bron)
             if mm:
-                em = email_schoon(mm.group(0)); break
+                em = email_schoon(mm.group(0))
+                break
         for bron in (regel, nxt):
             mm = TEL_RE.search(bron)
             if mm:
-                tm = tel_schoon(mm.group(0)); break
+                tm = tel_schoon(mm.group(0))
+                break
         item = gevonden.setdefault(naam.lower(), {"naam": naam, "rol": rol, "email": em, "tel": tm})
         if em and not item["email"]:
             item["email"] = em
@@ -322,196 +187,434 @@ def contacten_uit_regels(regels):
             item["tel"] = tm
     return list(gevonden.values())
 
-def scan_website(base):
-    """Homepage -> agent-woorden, carrierepagina (vacatures), team-pagina's (contacten)."""
-    if not base:
-        return 0, "", [], "", "", 0
-    try:
-        home = haal_pagina(base)
-    except Exception:
-        return 0, "", [], "", "", 0
-    regels_home = tekst_regels(home)
-    n_home = len(re.findall(r"\bvacature", home, re.I))
-    agent_site = sum(len(re.findall(re.escape(kw), home, re.I)) for kw in WOORDEN_AGENT)
-    contacten = contacten_uit_regels(regels_home)
 
-    carriere, teamlinks = "", []
-    try:
-        for href, txt in re.findall(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>',
-                                    home, re.I | re.S):
-            hay = (href + " " + re.sub(r"<[^>]+>", " ", txt)).lower()
-            vol = urllib.parse.urljoin(base, href.strip())
-            if not vol.startswith("http"):
+# ---------- vacatures ----------
+
+def _loop_jsonld(obj, uit):
+    if isinstance(obj, list):
+        for o in obj:
+            _loop_jsonld(o, uit)
+    elif isinstance(obj, dict):
+        t = obj.get("@type")
+        typen = t if isinstance(t, list) else [t]
+        if any(str(x).lower() == "jobposting" for x in typen if x):
+            titel = obj.get("title") or obj.get("name") or ""
+            if titel:
+                uit.append((str(titel), obj.get("url") or ""))
+        for k in ("@graph", "itemListElement", "item"):
+            if k in obj:
+                _loop_jsonld(obj[k], uit)
+
+
+def jsonld_vacatures(html):
+    uit = []
+    for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S | re.I):
+        try:
+            data = json.loads(m.group(1).strip())
+        except Exception:
+            continue
+        _loop_jsonld(data, uit)
+    return uit
+
+
+def vacatures_uit_paginas(paginas):
+    """paginas = [(html, pagina_url), ...] -> lijst {'titel','url'}"""
+    uit, gezien = [], set()
+    for html, purl in paginas:
+        for titel, url in jsonld_vacatures(html):
+            vol = urllib.parse.urljoin(purl, url) if url else purl
+            if vol in gezien:
                 continue
-            if not carriere and any(w in hay for w in CARW):
-                carriere = vol
-            if (len(teamlinks) < 2 and any(w in hay for w in TEAMW)
-                    and vol not in teamlinks
-                    and vol.rstrip("/") != base.rstrip("/")):
-                teamlinks.append(vol)
+            gezien.add(vol)
+            uit.append({"titel": schoon_tekst(titel)[:160] or "vacature", "url": vol})
+        for href, txt in anchors(html):
+            titel = schoon_tekst(txt)
+            hay = (href + " " + titel).lower()
+            if not any(w in hay for w in CARRIERE_WOORDEN):
+                continue
+            vol = urllib.parse.urljoin(purl, href.strip())
+            if not vol.startswith("http") or vol in gezien:
+                continue
+            laag = titel.lower().strip(" >»-•")
+            if laag in NAV_LABELS:
+                continue
+            if not (any(d in vol.lower() for d in DETAIL_HINTS) or len(titel) > 18):
+                continue
+            gezien.add(vol)
+            uit.append({"titel": titel[:160] or "vacature", "url": vol})
+        if len(uit) >= MAX_VACATURES:
+            break
+    return uit[:MAX_VACATURES]
+
+
+def rol_relevant(titel):
+    t = (titel or "").lower()
+    if any(n in t for n in NIET_RELEVANT):
+        return False
+    return (any(r in t for r in RELEVANTE_ROLLEN)
+            or "vacature" in t or "vacancy" in t)
+
+
+def scan_site(base):
+    res = {"vacatures": [], "contacten": [], "email": "", "tel": "",
+           "carriere_url": "", "hash": "", "agent_site": 0}
+    if not base:
+        return res
+    home = haal(base)
+    if not home:
+        return res
+    res["hash"] = hashlib.md5(home.encode("utf-8", "ignore")).hexdigest()
+    regels = tekst_regels(home)
+    res["contacten"] += contacten_uit_regels(regels)
+    res["agent_site"] = sum(len(re.findall(re.escape(k), home, re.I)) for k in AGENT_WOORDEN)
+
+    carr, team = [], []
+    for href, txt in anchors(home):
+        vol = urllib.parse.urljoin(base, href.strip())
+        if not vol.startswith("http"):
+            continue
+        hay = (href + " " + schoon_tekst(txt)).lower()
+        if any(w in hay for w in CARRIERE_WOORDEN) and vol not in carr and len(carr) < MAX_PAGINAS:
+            carr.append(vol)
+        elif (any(w in hay for w in ("team", "over-ons", "over ons", "medewerkers",
+                                     "onze mensen", "contact"))
+              and vol not in team and len(team) < 2
+              and vol.rstrip("/") != base.rstrip("/")):
+            team.append(vol)
+    if carr:
+        res["carriere_url"] = carr[0]
+
+    paginas = [(home, base)]
+    for c in carr[:MAX_PAGINAS]:
+        html = haal(c)
+        if html:
+            paginas.append((html, c))
+    for t in team:
+        html = haal(t)
+        if html:
+            paginas.append((html, t))
+            res["contacten"] += contacten_uit_regels(tekst_regels(html))
+    res["vacatures"] = vacatures_uit_paginas(paginas)
+
+    for e in EMAIL_RE.findall(home):
+        e = email_schoon(e)
+        if not e:
+            continue
+        if re.match(r"^(info|contact|office|hello|welcome)@", e, re.I):
+            res["email"] = e
+            break
+        if not res["email"]:
+            res["email"] = e
+    m = TEL_RE.search("\n".join(regels))
+    res["tel"] = tel_schoon(m.group(0)) if m else ""
+
+    uniek, gezien = [], set()
+    for c in res["contacten"]:
+        k = (c["naam"].lower(), c["rol"][:12])
+        if k in gezien:
+            continue
+        gezien.add(k)
+        uniek.append(c)
+    res["contacten"] = uniek[:8]
+    return res
+
+
+# ---------- nieuws ----------
+
+def google_nieuws(query, sinds):
+    url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query)
+           + "&hl=nl&gl=NL&ceid=NL:nl")
+    try:
+        feed = feedparser.parse(url)
+    except Exception:
+        return []
+    out = []
+    for e in getattr(feed, "entries", [])[:40]:
+        titel = getattr(e, "title", "") or ""
+        datum = ""
+        pp = getattr(e, "published_parsed", None)
+        if pp:
+            d = datetime.date(pp[0], pp[1], pp[2])
+            if d < sinds:
+                continue
+            datum = d.isoformat()
+        out.append({"titel": schoon_tekst(titel), "link": getattr(e, "link", ""), "datum": datum})
+    return out
+
+
+# ---------- CSV ----------
+
+def lees_csv(pad):
+    try:
+        ruw = open(pad, "rb").read()
+    except FileNotFoundError:
+        sys.exit(f"Bronbestand '{pad}' niet gevonden — staat de CSV in de repo?")
+    tekst = None
+    for enc in ("utf-8-sig", "cp1252", "latin-1"):
+        try:
+            tekst = ruw.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    if tekst is None:
+        sys.exit("Onleesbare codering in de CSV.")
+
+    rijen = list(csv.reader(io.StringIO(tekst)))
+    kop = rijen[0] if rijen else []
+
+    def vind(woorden):
+        for i, h in enumerate(kop):
+            if any(w in (h or "").lower() for w in woorden):
+                return i
+        return None
+
+    site_i = vind(["website", "url", "internet", "homepage"])
+
+    def kolom(rij, i):
+        return rij[i].strip() if i is not None and i < len(rij) else ""
+
+    def getal(s):
+        s = (s or "").replace(",", "").strip()
+        try:
+            return float(s) if s else None
+        except ValueError:
+            return None
+
+    # coordinaten: overnemen uit de vorige leads.json (die staan er al in)
+    coord = {}
+    try:
+        for l in json.load(open(LEADS_BESTAND, encoding="utf-8")).get("leads", []):
+            coord[str(l.get("name", "")).lower()] = (l.get("lat", 52.15), l.get("lng", 5.30))
     except Exception:
         pass
 
-    n_site = n_home
-    if carriere:
-        try:
-            carr_html = haal_pagina(carriere)
-            n_site = max(len(re.findall(r"\bvacature", carr_html, re.I)), n_home)
-            agent_site += sum(len(re.findall(re.escape(kw), carr_html, re.I)) for kw in WOORDEN_AGENT)
-        except Exception:
-            pass
-        time.sleep(0.2)
-    for tl in teamlinks:
-        try:
-            contacten += contacten_uit_regels(tekst_regels(haal_pagina(tl)))
-        except Exception:
-            pass
-        time.sleep(0.2)
-
-    uniek, gezien = [], set()
-    for c in contacten:
-        key = (c["naam"].lower(), c["rol"][:12])
-        if key in gezien:
+    kantoren = {}
+    for rij in rijen[1:]:
+        org = kolom(rij, 3)
+        if not org or len(org) < 3:
             continue
-        gezien.add(key)
-        uniek.append(c)
-    uniek = uniek[:8]
+        key = org.lower()
+        if key in kantoren:
+            continue
+        website = kolom(rij, site_i)
+        if website and not website.lower().startswith("http"):
+            website = "https://" + website
+        netwerk = kolom(rij, 15)
+        lat, lng = coord.get(key, (52.15, 5.30))
+        kantoren[key] = {
+            "name": org,
+            "city": kolom(rij, 4).title(),
+            "lat": lat, "lng": lng,
+            "klasse": kolom(rij, 5) or "Onbekend",
+            "fte": getal(kolom(rij, 8)),
+            "omzet": getal(kolom(rij, 9)),
+            "netwerk": netwerk or "Onbekend",
+            "internationaal": bool(netwerk) and "onbekend" not in netwerk.lower(),
+            "eigenaar": "" if kolom(rij, 0).lower() == "x" else kolom(rij, 0),
+            "website": website,
+        }
+    print(f"{len(rijen) - 1} rijen ingelezen -> {len(kantoren)} unieke kantoren")
+    return kantoren
 
-    em_al, tm_al = "", ""
-    for e in EMAIL_RE.findall(home):
-        e = email_schoon(e)
-        if e and re.match(r"^(info|contact|welcome|office|hello)@", e, re.I):
-            em_al = e
-            break
-        if e and not em_al:
-            em_al = e
-    mm = TEL_RE.search("\n".join(regels_home))
-    tm_al = tel_schoon(mm.group(0)) if mm else ""
 
-    return n_site, carriere, uniek, em_al, tm_al, agent_site
+# ---------- SCORES ----------
 
-# ---------- 7. HOOFDLOOP ----------
-leads, wijzigingen = [], []
-tot_agent = 0
+def fit_score(k):
+    """Past dit kantoor bij iSprout? (0-100, verandert weinig per dag)"""
+    s = 50
+    fte = k.get("fte")
+    if fte:
+        if fte < FIT_MIN_FTE:
+            s -= 25
+        elif fte <= FIT_MAX_FTE:
+            s += 25
+        elif fte <= FIT_MAX_FTE * 2:
+            s += 5
+        elif fte <= FIT_MAX_FTE * 6:
+            s -= 10
+        else:
+            s -= 30
+    naam = k["name"].lower()
+    if any(g in naam for g in GROTE_KANTOREN):
+        s -= 45
+    if k.get("internationaal"):
+        s -= 10
+    s += 10 if k.get("website") else -10
+    kl = (k.get("klasse") or "").lower()
+    if "top 50" in kl and "buiten" not in kl:
+        s += 5
+    return max(0, min(100, s))
 
-for i, k in enumerate(kantoren.values()):
-    sigs = scan_nieuws(k["name"]) + scan_vacatures(k["name"]) + match_globale_feeds(k["name"])
-    n_vac = sum(1 for s in sigs if "vacature" in s["bron"].lower())
 
-    n_site, carr, sugg, em_al, tm_al, agent_site = scan_website(k["website"])
-    agent_nieuw = scan_agent(k["name"])
+def intent_score(n_rel, n_nieuw, streak, n_nieuws, n_agent, site_gewijzigd):
+    """Is er nu een reden om te bellen? (0-100, verandert elke dag)"""
+    s = 0
+    s += min(35, n_rel * 10)
+    s += min(20, n_nieuw * 10)
+    s += min(15, streak * 3)
+    s += min(15, n_nieuws * 4)
+    s += min(25, n_agent * 12)
+    if site_gewijzigd:
+        s += 5
+    return min(100, s)
 
-    agent_bronnen = ([f"📰 {a['titel'][:90]}" for a in agent_nieuw]
-                     + (["🌐 Website praat zelf over offshoring/remote/Zuid-Afrika"]
-                        if agent_site >= 2 else []))
-    n_agent = len(agent_bronnen)
-    tot_agent += n_agent
 
-    sA = min(100, 30 + sum(s["a"] for s in sigs) * 8 + sum(s["groei"] for s in sigs) * 4
-             + min(15, n_vac * 5) + min(10, n_site * 2) + min(30, n_agent * 10))
-    sB = min(100, 30 + sum(s["b"] for s in sigs) * 8 + min(20, n_vac * 5)
-             + (8 if k["internationaal"] else 0) + min(8, n_site * 2))
+# ---------- WERKER PER KANTOOR ----------
 
-    p = VORIGE.get(k["name"].lower())
-    d_out = d_nl = d_vac = d_site = n_nieuw = 0
-    anom = None
-    streak_site = streak_vac = 0
-    if p:
-        p_vac  = int(p.get("vacatures") or 0)
-        p_site = int(p.get("vacatures_site") or 0)
-        d_out  = sA - int(p.get("score_out") or 0)
-        d_nl   = sB - int(p.get("score_nl") or 0)
-        d_vac  = n_vac - p_vac
-        d_site = n_site - p_site
-        streak_site = int(p.get("site_vac_streak") or 0)
-        streak_vac  = int(p.get("vac_streak") or 0)
-        oude_titels = {str(s.get("titel", "")).lower() for s in (p.get("signalen") or [])}
-        n_nieuw = sum(1 for s in sigs if str(s.get("titel", "")).lower() not in oude_titels)
-        if d_site >= 3 and n_site >= 3:
-            anom = f"📈 site-vacatures opvallend toegenomen ({p_site} → {n_site})"
-        elif p_site >= 2 and d_site <= -2:
-            anom = f"📉 site-vacatures opvallend afgenomen ({p_site} → {n_site})"
-        elif n_site >= 5:
-            anom = f"🔥 structureel veel site-vacatures ({n_site})"
-        elif d_vac >= 3 and n_vac >= 3:
-            anom = f"📈 nieuws-vacatures opvallend toegenomen ({p_vac} → {n_vac})"
-        elif p_vac >= 2 and d_vac <= -2:
-            anom = f"📉 nieuws-vacatures opvallend afgenomen ({p_vac} → {n_vac})"
-        elif n_vac >= 5:
-            anom = f"🔥 structureel veel nieuws-vacatures ({n_vac})"
-    else:
-        if n_site >= 5:
-            anom = f"🔥 structureel veel site-vacatures ({n_site})"
-        elif n_vac >= 5:
-            anom = f"🔥 structureel veel nieuws-vacatures ({n_vac})"
+def scan_kantoor(k, key, oud_vacatures, oud_hash, oud_streak, sinds):
+    naam = k["name"]
+    q = (f'"{naam}" (overname OR fusie OR groei OR vacature OR uitbesteden OR outsourcing '
+         f'OR offshoring OR remote)')
+    sig, agent = [], []
+    for it in google_nieuws(q, sinds):
+        t = it["titel"].lower()
+        a = sum(w for ww, w in AGENT_WOORDEN.items() if ww in t)
+        g = sum(w for ww, w in SIGNAAL_WOORDEN.items() if ww in t)
+        if a:
+            agent.append({**it, "gewicht": a})
+        elif g:
+            sig.append({**it, "gewicht": g})
 
-    # streaks bijwerken
-    streak_site = streak_site + 1 if n_site >= 2 else 0
-    streak_vac  = streak_vac + 1 if n_vac >= 2 else 0
-    persist_tekst = ""
-    langste = max(streak_site, streak_vac)
-    if langste >= PERSIST_DREMP:
-        soort = "op de eigen site" if streak_site >= streak_vac else "in het nieuws"
-        persist_tekst = (f"🧲 {langste} scans achtereen doorlopende vacatures {soort} — "
-                         f"kantoor zoekt al lang en isOPEN voor een remote/offshore alternatief")
+    site = scan_site(k.get("website", ""))
+    vacts = [v for v in site["vacatures"] if rol_relevant(v["titel"])]
+    nieuw = [v for v in vacts if v["url"] not in oud_vacatures]
+    gewijzigd = bool(site["hash"]) and bool(oud_hash) and site["hash"] != oud_hash
+    streak = (oud_streak + 1) if len(vacts) >= 2 else 0
 
-    leads.append({**k, "score_out": sA, "score_nl": sB,
-                  "delta_out": d_out, "delta_nl": d_nl,
-                  "nieuwe_signalen": n_nieuw, "vac_delta": d_vac, "site_delta": d_site,
-                  "anomalie": anom, "vacatures": n_vac,
-                  "vacatures_site": n_site, "carriere_url": carr,
-                  "site_vac_streak": streak_site, "vac_streak": streak_vac,
-                  "agent_meldingen": agent_bronnen,
-                  "suggesties": sugg,
-                  "email_algemeen": em_al, "tel_algemeen": tm_al,
-                  "signalen": sigs})
+    return {"vacts": vacts, "nieuw": nieuw, "sig": sig, "agent": agent,
+            "site": site, "gewijzigd": gewijzigd, "streak": streak}
 
-    redenen = []
-    if agent_bronnen:
-        redenen.append("🚨 OFFSHORING-SIGNAAL: " + " | ".join(agent_bronnen[:2]))
-    if persist_tekst:
-        redenen.append(persist_tekst)
-    if n_nieuw:
-        redenen.append(f"🆕 {n_nieuw} nieuw{'e' if n_nieuw != 1 else ''} signaal{'en' if n_nieuw != 1 else ''}")
-    if d_out > 0:
-        redenen.append(f"⬆ Optie A {sA - d_out}→{sA}")
-    elif d_out < 0:
-        redenen.append(f"⬇ Optie A {sA - d_out}→{sA}")
-    if d_nl > 0:
-        redenen.append(f"⬆ Optie B {sB - d_nl}→{sB}")
-    elif d_nl < 0:
-        redenen.append(f"⬇ Optie B {sB - d_nl}→{sB}")
-    if abs(d_vac) >= 2:
-        redenen.append(f"💼 nieuws-vacatures {'+' if d_vac > 0 else ''}{d_vac}")
-    if abs(d_site) >= 2:
-        redenen.append(f"🌐 site-vacatures {'+' if d_site > 0 else ''}{d_site}")
-    if anom:
-        redenen.append(anom)
-    if redenen:
-        gewichtje = (n_agent * 50 + (60 if persist_tekst else 0)
-                     + n_nieuw * 2 + abs(d_out) + abs(d_nl)
-                     + max(0, d_vac) * 3 + max(0, d_site) * 3 + (5 if anom else 0))
-        wijzigingen.append({"naam": k["name"], "city": k["city"],
-                            "tekst": " · ".join(redenen), "gewicht": gewichtje})
 
-    if i % 25 == 0:
-        print(f"...{i}/{len(kantoren)} gescand", flush=True)
-    time.sleep(0.35)
+# ---------- MAIN ----------
 
-wijzigingen.sort(key=lambda w: w["gewicht"], reverse=True)
-wijzigingen = wijzigingen[:40]
+def main():
+    vandaag = datetime.date.today()
+    sinds = vandaag - datetime.timedelta(days=NIEUWS_DAGEN)
+    kantoren = lees_csv(BRON)
 
-# ---------- 8. WEGSCHRIJVEN ----------
-json.dump({
-    "gegenereerd": str(datetime.datetime.now()),
-    "vorige_scan": vorige_gen or None,
-    "bron": "Masterlijst-CSV + Google News (incl. offshoring-agent) + eigen kantoorwebsites "
-            "(vacatures, contactpersonen, e-mail, telefoon, agent-woorden) + accountant.nl + AFM",
-    "let_op": "Scores zijn keyword-based. Contactpersonen zijn SUGGESTIES van openbare "
-              "kantoorwebsites; de gebruiker bevestigt ze in de app.",
-    "wijzigingen": wijzigingen,
-    "leads": leads,
-}, open("leads.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-tot_sugg = sum(len(l.get("suggesties") or []) for l in leads)
-print(f"\nKlaar — {len(leads)} kantoren, {len(wijzigingen)} met wijzigingen, "
-      f"{tot_agent} agent-meldingen, {tot_sugg} contact-suggesties.")
+    oud_leads = {}
+    try:
+        oud_leads = json.load(open(LEADS_BESTAND, encoding="utf-8"))
+    except Exception:
+        print("Geen vorige leads.json — eerste meting.")
+    vorige = {str(l.get("name", "")).lower(): l for l in oud_leads.get("leads", [])}
+
+    state = {"vacatures": {}, "hash": {}, "streak": {}}
+    try:
+        state.update(json.load(open(STATE_BESTAND, encoding="utf-8")))
+    except Exception:
+        pass
+    nieuw_state = {"datum": vandaag.isoformat(),
+                   "vacatures": dict(state.get("vacatures", {})),
+                   "hash": dict(state.get("hash", {})),
+                   "streak": dict(state.get("streak", {}))}
+
+    def taak(item):
+        key, k = item
+        try:
+            return key, scan_kantoor(
+                k, key,
+                set(state.get("vacatures", {}).get(key, [])),
+                state.get("hash", {}).get(key, ""),
+                int(state.get("streak", {}).get(key, 0) or 0),
+                sinds,
+            )
+        except Exception as ex:
+            print(f"  fout bij {k['name']}: {ex}")
+            return key, None
+
+    with ThreadPoolExecutor(max_workers=WERKERS) as ex:
+        resultaten = dict(ex.map(taak, kantoren.items()))
+
+    leads, wijzigingen = [], []
+    tot_vac = tot_nieuw = tot_agent = 0
+
+    for key, k in kantoren.items():
+        r = resultaten.get(key)
+        if not r:
+            continue
+        vacts, nieuw, sig, agent = r["vacts"], r["nieuw"], r["sig"], r["agent"]
+        site = r["site"]
+        fit = fit_score(k)
+        intent = intent_score(len(vacts), len(nieuw), r["streak"], len(sig),
+                              len(agent), r["gewijzigd"] or site["agent_site"] >= 2)
+        score = round(0.45 * fit + 0.55 * intent)
+
+        p = vorige.get(key)
+        vorige_score = int(p.get("score_out") or 0) if p else 0
+        delta = score - vorige_score if p else 0
+
+        redenen = []
+        if vacts:
+            titels = ", ".join(v["titel"][:60] for v in vacts[:2])
+            redenen.append(f"💼 {len(vacts)} open vacature(s): {titels}")
+        if nieuw:
+            redenen.append(f"🆕 {len(nieuw)} vacature(s) nieuw sinds gisteren")
+        if r["streak"] >= 3:
+            redenen.append(f"🧲 al {r['streak']} scans vacatures open")
+        if agent:
+            redenen.append("🚨 offshoring-signaal: " + " | ".join(a["titel"][:80] for a in agent[:2]))
+        if r["gewijzigd"]:
+            redenen.append("🌐 website is veranderd")
+        if site["agent_site"] >= 2:
+            redenen.append("🌐 website noemt zelf offshoring/remote/Zuid-Afrika")
+        if sig:
+            redenen.append("📰 " + " | ".join(s["titel"][:80] for s in sig[:2]))
+
+        leads.append({
+            **k,
+            "fit": fit, "intent": intent, "score": score,
+            "score_out": score, "score_nl": fit,
+            "delta_out": delta, "delta_nl": 0,
+            "vacatures": len(vacts), "vacatures_site": len(site["vacatures"]),
+            "nieuwe_vacatures": len(nieuw), "vac_streak": r["streak"],
+            "vacatures_lijst": vacts[:20],
+            "signalen": sig, "agent_meldingen": [a["titel"] for a in agent],
+            "carriere_url": site["carriere_url"],
+            "suggesties": site["contacten"],
+            "email_algemeen": site["email"], "tel_algemeen": site["tel"],
+            "website_gewijzigd": r["gewijzigd"],
+            "anomalie": redenen[0] if redenen else None,
+            "waarom": redenen,
+            "nieuwe_signalen": len(sig), "vac_delta": 0, "site_delta": 0,
+        })
+
+        if redenen:
+            wijzigingen.append({"naam": k["name"], "city": k["city"],
+                                "tekst": " · ".join(redenen), "gewicht": score})
+
+        if vacts:
+            nieuw_state["vacatures"][key] = [v["url"] for v in vacts]
+        if site["hash"]:
+            nieuw_state["hash"][key] = site["hash"]
+        nieuw_state["streak"][key] = r["streak"]
+
+        tot_vac += len(vacts)
+        tot_nieuw += len(nieuw)
+        tot_agent += len(agent)
+
+    leads.sort(key=lambda l: l["score"], reverse=True)
+    wijzigingen.sort(key=lambda w: w["gewicht"], reverse=True)
+
+    with open(LEADS_BESTAND, "w", encoding="utf-8") as f:
+        json.dump({
+            "gegenereerd": str(datetime.datetime.now()),
+            "vorige_scan": oud_leads.get("gegenereerd"),
+            "bron": "CSV + carrierepaginas (vacatures) + Google News (laatste "
+                    f"{NIEUWS_DAGEN} dagen) + homepage-wijzigingen",
+            "let_op": "Scores zijn automatisch. 'fit' = past het kantoor bij iSprout, "
+                      "'intent' = is er nu een reden om te bellen.",
+            "wijzigingen": wijzigingen[:40],
+            "leads": leads,
+        }, f, ensure_ascii=False, indent=1)
+
+    with open(STATE_BESTAND, "w", encoding="utf-8") as f:
+        json.dump(nieuw_state, f, ensure_ascii=False, indent=1)
+
+    print(f"\nKlaar — {len(leads)} kantoren, {tot_vac} vacatures gevonden, "
+          f"{tot_nieuw} nieuw, {tot_agent} offshoring-signalen, "
+          f"{len(wijzigingen)} kantoren met een reden om te bellen.")
+
+
+if __name__ == "__main__":
+    main()

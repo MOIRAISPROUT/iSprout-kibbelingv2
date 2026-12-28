@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-scraper.py — iSprout Sales Radar v7
+scraper.py — iSprout Sales Radar v7.1
 
-Wat dit script elke dag doet:
-  1. Leest de kantorenlijst (CSV).
-  2. Scraapt per kantoor de carrierepagina's: open vacatures (JSON-LD + links).
-  3. Zoekt nieuws van de laatste NIEUWS_DAGEN dagen via Google News.
-  4. Kijkt of de homepage van een kantoor veranderd is.
-  5. Berekent per kantoor: FIT (past dit kantoor bij iSprout?) en
-     INTENTIE (is er nu een reden om te bellen?).
-  6. Schrijft leads.json (voor het dashboard) en state.json (voor morgen).
+Per dag, per kantoor:
+  1. Website bepalen: uit de CSV, anders uit state.json, anders raden
+     uit de kantoornaaam (en controleren of de pagina de naam bevat).
+  2. Carrierepagina's scrapen: open vacatures (JSON-LD + links).
+  3. Nieuws van de laatste NIEUWS_DAGEN dagen via Google News.
+  4. Homepage-hash vergelijken met gisteren.
+  5. FIT (past het kantoor bij iSprout?) en INTENTIE (reden om te bellen?).
+  6. Schrijft leads.json en state.json.
 
 Alleen het blok INSTELLINGEN hieronder hoef je aan te passen.
 """
@@ -18,7 +18,6 @@ Alleen het blok INSTELLINGEN hieronder hoef je aan te passen.
 import csv
 import io
 import json
-import os
 import re
 import sys
 import hashlib
@@ -37,37 +36,33 @@ LEADS_BESTAND = "leads.json"                          # output voor het dashboar
 STATE_BESTAND = "state.json"                          # onthoudt wat al gezien is
 
 NIEUWS_DAGEN = 60        # nieuws ouder dan dit telt niet mee
-WERKERS = 8              # aantal parallelle taken (hoger = sneller, maar wees aardig voor websites)
+WERKERS = 8              # parallelle taken (hoger = sneller)
 FIT_MIN_FTE = 10         # kleiner dan dit: te klein voor iSprout
 FIT_MAX_FTE = 150        # groter dan dit: vaak centraal ingekocht
 MAX_VACATURES = 40       # maximaal aantal vacatures per kantoor
 MAX_PAGINAS = 4          # maximaal aantal carrierepagina's per kantoor
+WEBSITE_RADEN = True     # website raden als de CSV er geen heeft
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
-# Kantoren waar je niet op hoeft te jagen (grote landelijke/netwerkkantoren)
 GROTE_KANTOREN = (
     "deloitte", "pwc", "pricewaterhouse", "kpmg", "ernst & young", "ey accountants",
     "bdo", "grant thornton", "forvis mazars", "baker tilly",
 )
 
-# Woorden die op een vacature-/carrierepagina wijzen
 CARRIERE_WOORDEN = ("vacature", "vacatures", "werken-bij", "werken bij",
                     "carriere", "carrière", "jobs", "solliciteer")
 
-# Woorden die in een vacaturetitel moeten zitten om iSprout-relevant te zijn
 RELEVANTE_ROLLEN = ("assistent", "boekhoud", "salaris", "audit", "accountant",
                     "medewerker", "administrat", "junior", "starter", "controle")
 NIET_RELEVANT = ("partner", "directeur", "vennoot", "manager", "leidinggevend",
                  "hoofd ", "controller")
 
-# Nieuws-signaalwoorden (hoe zwaar ze wegen)
 SIGNAAL_WOORDEN = {"overname": 3, "fusie": 3, "groei": 2, "groeit": 2,
                    "vacature": 2, "werving": 3, "uitbested": 5, "outsourc": 5,
                    "backoffice": 4, "werkdruk": 3, "capaciteit": 4}
 
-# Offshoring-signaalwoorden (extra zwaar: dit is precies waar iSprout op speelt)
 AGENT_WOORDEN = {"offshor": 6, "nearshor": 6, "farshor": 5, "outsourc": 6,
                  "uitbested": 6, "zuid-afrika": 8, "south africa": 8,
                  "kaapstad": 8, "remote": 4, "op afstand": 3}
@@ -128,7 +123,35 @@ def anchors(html):
     return re.findall(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', html, re.I | re.S)
 
 
-# ---------- contacten (uit de oude versie, werkt goed) ----------
+# ---------- website raden ----------
+
+def raad_website(naam):
+    """Leid domein af uit de kantoornaaam; accepteer alleen als de pagina bestaat
+    en de kantoornaam bevat."""
+    kern = (naam or "").lower()
+    kern = re.sub(r"\(.*?\)", " ", kern)
+    kern = re.sub(r"\b(b\.?v\.?|n\.?v\.?|maatschap|stichting|cooperatie|u\.?a\.?)\b", " ", kern)
+    kern = re.sub(r"\b(registeraccountants|accountantskantoor|accountants|accountancy|adviseurs|advies|"
+                  r"belastingadviseurs|belastingadviesbureau|belastingadvies|fiscalisten|audit|assurance|"
+                  r"services|controle|en|and)\b", " ", kern)
+    kern = re.sub(r"[^a-z0-9 ]", " ", kern)
+    woorden = [w for w in kern.split() if len(w) > 1]
+    if not woorden:
+        return ""
+    kandidaten = []
+    for n in (2, 1, 3):
+        if len(woorden) >= n:
+            basis = "".join(woorden[:n])
+            kandidaten += [f"https://www.{basis}.nl", f"https://{basis}.nl"]
+    sleutel = woorden[0]
+    for url in kandidaten[:6]:
+        html = haal(url, timeout=8)
+        if html and sleutel in html.lower():
+            return url
+    return ""
+
+
+# ---------- contacten ----------
 
 def tel_schoon(t):
     t = (t or "").strip()
@@ -218,7 +241,6 @@ def jsonld_vacatures(html):
 
 
 def vacatures_uit_paginas(paginas):
-    """paginas = [(html, pagina_url), ...] -> lijst {'titel','url'}"""
     uit, gezien = [], set()
     for html, purl in paginas:
         for titel, url in jsonld_vacatures(html):
@@ -325,7 +347,7 @@ def google_nieuws(query, sinds):
     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query)
            + "&hl=nl&gl=NL&ceid=NL:nl")
     try:
-        feed = feedparser.parse(url)
+        feed = feedparser.parse(url, agent=UA)
     except Exception:
         return []
     out = []
@@ -369,6 +391,9 @@ def lees_csv(pad):
         return None
 
     site_i = vind(["website", "url", "internet", "homepage"])
+    print("Website-kolom: " + (f"gevonden (kolom {site_i}: '{kop[site_i]}')"
+                               if site_i is not None
+                               else "NIET in de CSV — websites worden geraden"))
 
     def kolom(rij, i):
         return rij[i].strip() if i is not None and i < len(rij) else ""
@@ -380,7 +405,6 @@ def lees_csv(pad):
         except ValueError:
             return None
 
-    # coordinaten: overnemen uit de vorige leads.json (die staan er al in)
     coord = {}
     try:
         for l in json.load(open(LEADS_BESTAND, encoding="utf-8")).get("leads", []):
@@ -419,8 +443,7 @@ def lees_csv(pad):
 
 # ---------- SCORES ----------
 
-def fit_score(k):
-    """Past dit kantoor bij iSprout? (0-100, verandert weinig per dag)"""
+def fit_score(k, heeft_site):
     s = 50
     fte = k.get("fte")
     if fte:
@@ -439,7 +462,7 @@ def fit_score(k):
         s -= 45
     if k.get("internationaal"):
         s -= 10
-    s += 10 if k.get("website") else -10
+    s += 10 if heeft_site else -10
     kl = (k.get("klasse") or "").lower()
     if "top 50" in kl and "buiten" not in kl:
         s += 5
@@ -447,7 +470,6 @@ def fit_score(k):
 
 
 def intent_score(n_rel, n_nieuw, streak, n_nieuws, n_agent, site_gewijzigd):
-    """Is er nu een reden om te bellen? (0-100, verandert elke dag)"""
     s = 0
     s += min(35, n_rel * 10)
     s += min(20, n_nieuw * 10)
@@ -461,7 +483,7 @@ def intent_score(n_rel, n_nieuw, streak, n_nieuws, n_agent, site_gewijzigd):
 
 # ---------- WERKER PER KANTOOR ----------
 
-def scan_kantoor(k, key, oud_vacatures, oud_hash, oud_streak, sinds):
+def scan_kantoor(k, website, oud_vacatures, oud_hash, oud_streak, sinds):
     naam = k["name"]
     q = (f'"{naam}" (overname OR fusie OR groei OR vacature OR uitbesteden OR outsourcing '
          f'OR offshoring OR remote)')
@@ -475,7 +497,7 @@ def scan_kantoor(k, key, oud_vacatures, oud_hash, oud_streak, sinds):
         elif g:
             sig.append({**it, "gewicht": g})
 
-    site = scan_site(k.get("website", ""))
+    site = scan_site(website)
     vacts = [v for v in site["vacatures"] if rol_relevant(v["titel"])]
     nieuw = [v for v in vacts if v["url"] not in oud_vacatures]
     gewijzigd = bool(site["hash"]) and bool(oud_hash) and site["hash"] != oud_hash
@@ -499,7 +521,7 @@ def main():
         print("Geen vorige leads.json — eerste meting.")
     vorige = {str(l.get("name", "")).lower(): l for l in oud_leads.get("leads", [])}
 
-    state = {"vacatures": {}, "hash": {}, "streak": {}}
+    state = {"vacatures": {}, "hash": {}, "streak": {}, "websites": {}}
     try:
         state.update(json.load(open(STATE_BESTAND, encoding="utf-8")))
     except Exception:
@@ -507,13 +529,19 @@ def main():
     nieuw_state = {"datum": vandaag.isoformat(),
                    "vacatures": dict(state.get("vacatures", {})),
                    "hash": dict(state.get("hash", {})),
-                   "streak": dict(state.get("streak", {}))}
+                   "streak": dict(state.get("streak", {})),
+                   "websites": dict(state.get("websites", {}))}
 
     def taak(item):
         key, k = item
         try:
-            return key, scan_kantoor(
-                k, key,
+            site_url = k["website"] or state.get("websites", {}).get(key, "")
+            if not site_url and WEBSITE_RADEN:
+                site_url = raad_website(k["name"])
+            if site_url:
+                nieuw_state["websites"][key] = site_url
+            return key, site_url, scan_kantoor(
+                k, site_url,
                 set(state.get("vacatures", {}).get(key, [])),
                 state.get("hash", {}).get(key, ""),
                 int(state.get("streak", {}).get(key, 0) or 0),
@@ -521,21 +549,23 @@ def main():
             )
         except Exception as ex:
             print(f"  fout bij {k['name']}: {ex}")
-            return key, None
+            return key, "", None
 
     with ThreadPoolExecutor(max_workers=WERKERS) as ex:
-        resultaten = dict(ex.map(taak, kantoren.items()))
+        resultaten = {key: (url, r) for key, url, r in ex.map(taak, kantoren.items())}
 
     leads, wijzigingen = [], []
-    tot_vac = tot_nieuw = tot_agent = 0
+    tot_vac = tot_nieuw = tot_agent = tot_sites = 0
 
     for key, k in kantoren.items():
-        r = resultaten.get(key)
+        site_url, r = resultaten.get(key, ("", None))
         if not r:
             continue
+        if site_url:
+            tot_sites += 1
         vacts, nieuw, sig, agent = r["vacts"], r["nieuw"], r["sig"], r["agent"]
         site = r["site"]
-        fit = fit_score(k)
+        fit = fit_score(k, bool(site_url))
         intent = intent_score(len(vacts), len(nieuw), r["streak"], len(sig),
                               len(agent), r["gewijzigd"] or site["agent_site"] >= 2)
         score = round(0.45 * fit + 0.55 * intent)
@@ -563,6 +593,7 @@ def main():
 
         leads.append({
             **k,
+            "website": site_url,
             "fit": fit, "intent": intent, "score": score,
             "score_out": score, "score_nl": fit,
             "delta_out": delta, "delta_nl": 0,
@@ -611,9 +642,9 @@ def main():
     with open(STATE_BESTAND, "w", encoding="utf-8") as f:
         json.dump(nieuw_state, f, ensure_ascii=False, indent=1)
 
-    print(f"\nKlaar — {len(leads)} kantoren, {tot_vac} vacatures gevonden, "
-          f"{tot_nieuw} nieuw, {tot_agent} offshoring-signalen, "
-          f"{len(wijzigingen)} kantoren met een reden om te bellen.")
+    print(f"\nKlaar — {len(leads)} kantoren, {tot_sites} met een website, "
+          f"{tot_vac} vacatures gevonden, {tot_nieuw} nieuw, "
+          f"{tot_agent} offshoring-signalen, {len(wijzigingen)} kantoren met een reden om te bellen.")
 
 
 if __name__ == "__main__":

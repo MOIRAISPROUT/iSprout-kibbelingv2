@@ -1,241 +1,241 @@
 {
- "gegenereerd": "2027-01-01 13:24:24.530839",
- "vorige_scan": "2026-12-31 12:53:03.901370",
+ "gegenereerd": "2027-01-02 11:57:19.551403",
+ "vorige_scan": "2027-01-01 13:24:24.530839",
  "bron": "CSV + carrierepaginas (vacatures) + Google News (laatste 60 dagen) + homepage-wijzigingen",
  "let_op": "Scores zijn automatisch. 'fit' = past het kantoor bij iSprout, 'intent' = is er nu een reden om te bellen.",
  "wijzigingen": [
   {
-   "naam": "ECOVIS BonsenReuling Audit B.V.",
-   "city": "Lichtenvoorde",
-   "tekst": "💼 5 open vacature(s): Vacatures 24, Bekijk alle vacatures 24 · 🧲 al 5 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
-   "gewicht": 66
-  },
-  {
    "naam": "Joanknecht Assurance B.V.",
    "city": "Eindhoven",
-   "tekst": "💼 3 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures · 🧲 al 6 scans vacatures open",
-   "gewicht": 65
-  },
-  {
-   "naam": "Kreston Lentink Audit B.V.",
-   "city": "Huizen",
-   "tekst": "💼 3 open vacature(s): Gevorderd assistent accountant, Gevorderd assistent accountant · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
-   "gewicht": 64
+   "tekst": "💼 3 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
+   "gewicht": 68
   },
   {
    "naam": "Wecountancy Audit B.V.",
    "city": "Noordwijk",
-   "tekst": "💼 6 open vacature(s): Aan de slag als Relatiebeheerder/Accountant samenstelpraktij, Aan de slag als Senior salarisadministrateur · 🆕 1 vacature(s) nieuw sinds gisteren · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
-   "gewicht": 63
+   "tekst": "💼 8 open vacature(s): Aan de slag als Controleleider, Aan de slag als Relatiebeheerder/Accountant samenstelpraktij · 🆕 3 vacature(s) nieuw sinds gisteren · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
+   "gewicht": 68
+  },
+  {
+   "naam": "ECOVIS BonsenReuling Audit B.V.",
+   "city": "Lichtenvoorde",
+   "tekst": "💼 5 open vacature(s): Vacatures 24, Bekijk alle vacatures 24 · 🧲 al 6 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
+   "gewicht": 66
+  },
+  {
+   "naam": "Kreston Lentink Audit B.V.",
+   "city": "Huizen",
+   "tekst": "💼 3 open vacature(s): Gevorderd assistent accountant, Gevorderd assistent accountant · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
+   "gewicht": 64
   },
   {
    "naam": "Bentacera Registeraccountants B.V.",
    "city": "Drachten",
-   "tekst": "💼 5 open vacature(s): Vacatures 20, Salarisadministrateur Leeuwarden 32 - 40 uur €2.900 - €4.900 · 🧲 al 6 scans vacatures open · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
+   "tekst": "💼 5 open vacature(s): Vacatures 20, Salarisadministrateur Leeuwarden 32 - 40 uur €2.900 - €4.900 · 🧲 al 7 scans vacatures open · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
    "gewicht": 62
   },
   {
    "naam": "Vermetten Audit B.V.",
    "city": "Tilburg",
-   "tekst": "💼 10 open vacature(s): Audit, HR & Salaris · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 10 open vacature(s): Audit, HR & Salaris · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 62
   },
   {
    "naam": "Vallei Accountants Audit B.V.",
    "city": "Woudenberg",
-   "tekst": "💼 8 open vacature(s): Bekijk onze vacatures, Onze vacatures · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 8 open vacature(s): Bekijk onze vacatures, Onze vacatures · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 62
   },
   {
    "naam": "Omnyacc Heerhugowaard",
    "city": "Heerhugowaard",
-   "tekst": "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 62
   },
   {
    "naam": "Omnyacc In Control B.V.",
    "city": "Den Helder",
-   "tekst": "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 62
   },
   {
    "naam": "Stolwijk Kelderman Accountants Fiscalisten",
    "city": "Doetinchem",
-   "tekst": "💼 6 open vacature(s): Ass. accountant vacatures, Startersvacatures accountancy · 🧲 al 6 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
+   "tekst": "💼 6 open vacature(s): Ass. accountant vacatures, Startersvacatures accountancy · 🧲 al 7 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
    "gewicht": 62
   },
   {
    "naam": "Lansigt accountants en adviseurs B.V.",
    "city": "Alphen Aan Den Rijn",
-   "tekst": "💼 2 open vacature(s): Bekijk alle vacatures, Gevorderd Assistent Audit Barendrecht Je werkt als Gevorderd · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 2 open vacature(s): Bekijk alle vacatures, Gevorderd Assistent Audit Barendrecht Je werkt als Gevorderd · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 62
   },
   {
    "naam": "BGH Audit B.V.",
    "city": "Nijmegen",
-   "tekst": "💼 5 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 5 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Boon Registeraccountants B.V.",
    "city": "Apeldoorn",
-   "tekst": "💼 4 open vacature(s): Bekijk onze vacatures, Vacature Senior Assistent Samenstelpraktijk · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 4 open vacature(s): Bekijk onze vacatures, Vacature Senior Assistent Samenstelpraktijk · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Elysee Accountants B.V.",
    "city": "Veenendaal",
-   "tekst": "💼 4 open vacature(s): Controleleider Audit (RA), Vacature Senior Assistent Audit · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 4 open vacature(s): Controleleider Audit (RA), Vacature Senior Assistent Audit · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "ESJ Audit & Assurance B.V.",
    "city": "Etten-Leur",
-   "tekst": "💼 12 open vacature(s): Openstaande vacatures, Assistent Accountant » · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 12 open vacature(s): Openstaande vacatures, Assistent Accountant » · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Govers Accountants/Adviseurs",
    "city": "Eindhoven",
-   "tekst": "💼 7 open vacature(s): .uuid-3279e58c-dfed-49e5-8128-ef50b2af4815{stroke-width:0px;, vacature · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 7 open vacature(s): .uuid-3279e58c-dfed-49e5-8128-ef50b2af4815{stroke-width:0px;, vacature · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "GT Bunck Accountants Belastingadviseurs",
    "city": "Amstelveen",
-   "tekst": "💼 5 open vacature(s): Senior Assistent accountant Amstelveen, Breukelen Full time/, Junior Assistent-Accountant Amstelveen Duaal Bekijk deze vac · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 5 open vacature(s): Senior Assistent accountant Amstelveen, Breukelen Full time/, Junior Assistent-Accountant Amstelveen Duaal Bekijk deze vac · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Inspea Accountants & Adviseurs B.V.",
    "city": "Ede",
-   "tekst": "💼 4 open vacature(s): assistent accountant, administratief medewerker · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
-   "gewicht": 57
-  },
-  {
-   "naam": "Joore N.V.",
-   "city": "Tilburg",
-   "tekst": "💼 4 open vacature(s): HBO vacatures, MBO vacatures · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 4 open vacature(s): assistent accountant, administratief medewerker · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "KramerKuiper Accountants/Adviseurs",
    "city": "Purmerend",
-   "tekst": "💼 6 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 6 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "KSG Audit & Assurance B.V.",
    "city": "Reuver",
-   "tekst": "💼 4 open vacature(s): Bekijk onze vacatures, Lees meer over: (aankomend) Tekenend accountant · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 4 open vacature(s): Bekijk onze vacatures, Lees meer over: (aankomend) Tekenend accountant · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Rubicon Registeraccountants B.V.",
    "city": "Eindhoven",
-   "tekst": "💼 4 open vacature(s): Vacatures ter inspiratie, vacature · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 4 open vacature(s): Vacatures ter inspiratie, vacature · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
+   "gewicht": 57
+  },
+  {
+   "naam": "Swart & co Accountants",
+   "city": "Amstelveen",
+   "tekst": "💼 4 open vacature(s): vacature, vacature · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Tamek Accountants B.V.",
    "city": "Meppel",
-   "tekst": "💼 4 open vacature(s): Aangiftemedewerker VPB Kampen 32 tot 40 uur, (Gevorderd) assistent samenstelpraktijk Kampen/Meppel/Zwolle · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 4 open vacature(s): Aangiftemedewerker VPB Kampen 32 tot 40 uur, (Gevorderd) assistent samenstelpraktijk Kampen/Meppel/Zwolle · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Van Boekel accountants en adviseurs",
    "city": "Tilburg",
-   "tekst": "💼 7 open vacature(s): Onze Vacatures... Onze Vacatures..., CONTROLELEIDER · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 7 open vacature(s): Onze Vacatures... Onze Vacatures..., CONTROLELEIDER · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "WEA Audit B.V.",
    "city": "Oud-Beijerland",
-   "tekst": "💼 40 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 40 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 57
   },
   {
    "naam": "Van Oers Audit B.V.",
    "city": "Breda",
-   "tekst": "💼 4 open vacature(s): Bekijk de vacatures .css-ot1uia{background-color:var(--chakr, Senior Staff Audit · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 4 open vacature(s): Bekijk de vacatures .css-ot1uia{background-color:var(--chakr, Senior Staff Audit · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 55
   },
   {
    "naam": "Verstegen accountants en adviseurs B.V.",
    "city": "Dordrecht",
-   "tekst": "💼 10 open vacature(s): Bekijk de vacature >, Bekijk de vacature > · 🧲 al 6 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
+   "tekst": "💼 10 open vacature(s): Bekijk de vacature >, Bekijk de vacature > · 🧲 al 7 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
    "gewicht": 55
   },
   {
    "naam": "CROP accountants & adviseurs B.V.",
    "city": "Amersfoort",
-   "tekst": "💼 8 open vacature(s): Pre Audit Services (PAS) medewerker, Zelfstandig Assistent Accountant · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 8 open vacature(s): Pre Audit Services (PAS) medewerker, Zelfstandig Assistent Accountant · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 55
   },
   {
    "naam": "Eshuis Registeraccountants B.V.",
    "city": "Almelo",
-   "tekst": "💼 2 open vacature(s): Open sollicitatie Heb je jouw vacature nog niet gevonden? Bi, Bekijk alle vacatures · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 2 open vacature(s): Open sollicitatie Heb je jouw vacature nog niet gevonden? Bi, Bekijk alle vacatures · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 54
   },
   {
-   "naam": "Asina B.V.",
-   "city": "Zoetermeer",
-   "tekst": "💼 3 open vacature(s): Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als con, Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 – · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "naam": "De Beer Audit B.V.",
+   "city": "Tilburg",
+   "tekst": "💼 4 open vacature(s): junior salarisspecialist, gevorderd assistent accountant – audit · 🧲 al 3 scans vacatures open · 🌐 website is veranderd",
+   "gewicht": 54
+  },
+  {
+   "naam": "Joore N.V.",
+   "city": "Tilburg",
+   "tekst": "💼 4 open vacature(s): HBO vacatures, MBO vacatures · 🧲 al 7 scans vacatures open",
    "gewicht": 54
   },
   {
    "naam": "KRC Van Elderen Registeraccountants B.V.",
    "city": "Apeldoorn",
-   "tekst": "💼 10 open vacature(s): Urgent gezocht: Assistent-accountant, Vacatures 0 · 🧲 al 6 scans vacatures open",
+   "tekst": "💼 10 open vacature(s): Urgent gezocht: Assistent-accountant, Vacatures 0 · 🧲 al 7 scans vacatures open",
    "gewicht": 54
   },
   {
    "naam": "Maatschap Lentink de Jonge",
    "city": "Harderwijk",
-   "tekst": "💼 6 open vacature(s): Werken bij 10 (10 vacatures), Kwaliteits­medewerker Werk je nauwkeurig en heb je ervaring  · 🧲 al 6 scans vacatures open",
+   "tekst": "💼 6 open vacature(s): Werken bij 10 (10 vacatures), Kwaliteits­medewerker Werk je nauwkeurig en heb je ervaring  · 🧲 al 7 scans vacatures open",
    "gewicht": 54
   },
   {
    "naam": "Share Impact Accountants B.V.",
    "city": "S-Gravenhage",
-   "tekst": "💼 4 open vacature(s): Bekijk onze vacatures, Senior-Trainee Een accountant in opleiding. Je bent energiek · 🧲 al 6 scans vacatures open",
+   "tekst": "💼 4 open vacature(s): Bekijk onze vacatures, Senior-Trainee Een accountant in opleiding. Je bent energiek · 🧲 al 7 scans vacatures open",
    "gewicht": 54
   },
   {
    "naam": "Spek Accountants en Belastingadviseurs B.V.",
    "city": "Krimpen Aan Den Ijssel",
-   "tekst": "💼 4 open vacature(s): Controleleider Audit, Assistent-accountant samenstelpraktijk · 🧲 al 6 scans vacatures open",
-   "gewicht": 54
-  },
-  {
-   "naam": "Swart & co Accountants",
-   "city": "Amstelveen",
-   "tekst": "💼 4 open vacature(s): vacature, vacature · 🧲 al 6 scans vacatures open",
+   "tekst": "💼 4 open vacature(s): Controleleider Audit, Assistent-accountant samenstelpraktijk · 🧲 al 7 scans vacatures open",
    "gewicht": 54
   },
   {
    "naam": "Vigilate Accountants B.V.",
    "city": "Capelle Aan Den Ijssel",
-   "tekst": "💼 3 open vacature(s): Gevorderd Assistent Audit Gevorderd Assistent Audit, Vacature Accountant RA Vacature Accountant RA · 🧲 al 6 scans vacatures open · 🌐 website is veranderd",
+   "tekst": "💼 3 open vacature(s): Gevorderd Assistent Audit Gevorderd Assistent Audit, Vacature Accountant RA Vacature Accountant RA · 🧲 al 7 scans vacatures open · 🌐 website is veranderd",
    "gewicht": 54
   },
   {
    "naam": "Witlox VCS audit B.V.",
    "city": "Breda",
-   "tekst": "💼 3 open vacature(s): Vacatures 9, Bouw je eigen vacature · 🧲 al 6 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
+   "tekst": "💼 3 open vacature(s): Vacatures 9, Bouw je eigen vacature · 🧲 al 7 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
    "gewicht": 54
   },
   {
    "naam": "Auren Audit & Assurance Amersfoort B.V.",
    "city": "Amersfoort",
-   "tekst": "💼 9 open vacature(s): vacature, vacature · 🧲 al 6 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
+   "tekst": "💼 9 open vacature(s): vacature, vacature · 🧲 al 7 scans vacatures open · 🌐 website is veranderd · 🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
    "gewicht": 53
   },
   {
-   "naam": "De Beer Audit B.V.",
-   "city": "Tilburg",
-   "tekst": "💼 4 open vacature(s): junior salarisspecialist, gevorderd assistent accountant – audit · 🌐 website is veranderd",
+   "naam": "Asina B.V.",
+   "city": "Zoetermeer",
+   "tekst": "💼 3 open vacature(s): Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als con, Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 – · 🧲 al 7 scans vacatures open",
    "gewicht": 52
   },
   {
@@ -246,6 +246,135 @@
   }
  ],
  "leads": [
+  {
+   "name": "Joanknecht Assurance B.V.",
+   "city": "Eindhoven",
+   "lat": 51.44,
+   "lng": 5.47,
+   "klasse": "AV-Top 50",
+   "fte": 142.0,
+   "omzet": 18.4,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "Mo",
+   "website": "https://www.joanknecht.nl",
+   "fit": 90,
+   "intent": 50,
+   "score": 68,
+   "score_out": 68,
+   "score_nl": 90,
+   "delta_out": 3,
+   "delta_nl": 0,
+   "vacatures": 3,
+   "vacatures_site": 5,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 7,
+   "vacatures_lijst": [
+    {
+     "titel": "Bekijk alle vacatures",
+     "url": "https://werkenbijjoanknecht.nl/"
+    },
+    {
+     "titel": "Bekijk alle vacatures",
+     "url": "https://werkenbijjoanknecht.nl/vacatures"
+    },
+    {
+     "titel": "onze vacatures",
+     "url": "https://werkenbijjoanknecht.nl/vacatures/"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://werkenbijjoanknecht.nl/",
+   "suggesties": [],
+   "email_algemeen": "info@joanknecht.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": true,
+   "anomalie": "💼 3 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures",
+   "waarom": [
+    "💼 3 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures",
+    "🧲 al 7 scans vacatures open",
+    "🌐 website is veranderd"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Wecountancy Audit B.V.",
+   "city": "Noordwijk",
+   "lat": 52.27,
+   "lng": 4.44,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "Mo",
+   "website": "https://www.wecountancy.nl",
+   "fit": 60,
+   "intent": 75,
+   "score": 68,
+   "score_out": 68,
+   "score_nl": 60,
+   "delta_out": 5,
+   "delta_nl": 0,
+   "vacatures": 8,
+   "vacatures_site": 9,
+   "nieuwe_vacatures": 3,
+   "vac_streak": 7,
+   "vacatures_lijst": [
+    {
+     "titel": "Aan de slag als Controleleider",
+     "url": "https://wecountancy.com/vacatures/controleleider/"
+    },
+    {
+     "titel": "Aan de slag als Relatiebeheerder/Accountant samenstelpraktijk (AA/RA)",
+     "url": "https://wecountancy.com/vacatures/relatiebeheerder-samenstelpraktijk-aa-ra/"
+    },
+    {
+     "titel": "Aan de slag als Senior salarisadministrateur",
+     "url": "https://wecountancy.com/vacatures/senior-salarisadministrateur/"
+    },
+    {
+     "titel": "Bekijk alle vacatures",
+     "url": "https://wecountancy.com/werken-bij/"
+    },
+    {
+     "titel": "Bekijk vacature",
+     "url": "https://wecountancy.com/vacatures/accountant-manager-samenstelpraktijk/"
+    },
+    {
+     "titel": "Audit , Samenstel Werkstudent accountancy Audit , Samenstel Gouda , Hoofddorp , Noordwijk HBO - WO 8- 24 uur",
+     "url": "https://werkenbij.wecountancy.com/vacature/werkstudent-accountancy/"
+    },
+    {
+     "titel": "Audit , Samenstel Accountancy stagiair Audit , Samenstel Gouda , Hoofddorp , Noordwijk HBO - WO",
+     "url": "https://werkenbij.wecountancy.com/vacature/accountancy-stagiair/"
+    },
+    {
+     "titel": "Samenstel Ervaren boekhouder/ Assistent accountant Samenstel Hoofddorp 24- 40 uur",
+     "url": "https://werkenbij.wecountancy.com/vacature/boekhouder-assistent-accountant-hoofddorp/"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://wecountancy.com/werken-bij/",
+   "suggesties": [],
+   "email_algemeen": "mail@wecountancy.com",
+   "tel_algemeen": "",
+   "website_gewijzigd": true,
+   "anomalie": "💼 8 open vacature(s): Aan de slag als Controleleider, Aan de slag als Relatiebeheerder/Accountant samenstelpraktij",
+   "waarom": [
+    "💼 8 open vacature(s): Aan de slag als Controleleider, Aan de slag als Relatiebeheerder/Accountant samenstelpraktij",
+    "🆕 3 vacature(s) nieuw sinds gisteren",
+    "🧲 al 7 scans vacatures open",
+    "🌐 website is veranderd"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
   {
    "name": "ECOVIS BonsenReuling Audit B.V.",
    "city": "Lichtenvoorde",
@@ -263,12 +392,12 @@
    "score": 66,
    "score_out": 66,
    "score_nl": 80,
-   "delta_out": 1,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 5,
    "vacatures_site": 6,
    "nieuwe_vacatures": 0,
-   "vac_streak": 5,
+   "vac_streak": 6,
    "vacatures_lijst": [
     {
      "titel": "Vacatures 24",
@@ -308,62 +437,9 @@
    "anomalie": "💼 5 open vacature(s): Vacatures 24, Bekijk alle vacatures 24",
    "waarom": [
     "💼 5 open vacature(s): Vacatures 24, Bekijk alle vacatures 24",
-    "🧲 al 5 scans vacatures open",
+    "🧲 al 6 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Joanknecht Assurance B.V.",
-   "city": "Eindhoven",
-   "lat": 51.44,
-   "lng": 5.47,
-   "klasse": "AV-Top 50",
-   "fte": 142.0,
-   "omzet": 18.4,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "Mo",
-   "website": "https://www.joanknecht.nl",
-   "fit": 90,
-   "intent": 45,
-   "score": 65,
-   "score_out": 65,
-   "score_nl": 90,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 3,
-   "vacatures_site": 5,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 6,
-   "vacatures_lijst": [
-    {
-     "titel": "Bekijk alle vacatures",
-     "url": "https://werkenbijjoanknecht.nl/"
-    },
-    {
-     "titel": "Bekijk alle vacatures",
-     "url": "https://werkenbijjoanknecht.nl/vacatures"
-    },
-    {
-     "titel": "onze vacatures",
-     "url": "https://werkenbijjoanknecht.nl/vacatures/"
-    }
-   ],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://werkenbijjoanknecht.nl/",
-   "suggesties": [],
-   "email_algemeen": "info@joanknecht.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": false,
-   "anomalie": "💼 3 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures",
-   "waarom": [
-    "💼 3 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures",
-    "🧲 al 6 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -391,7 +467,7 @@
    "vacatures": 3,
    "vacatures_site": 7,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Gevorderd assistent accountant",
@@ -416,74 +492,7 @@
    "anomalie": "💼 3 open vacature(s): Gevorderd assistent accountant, Gevorderd assistent accountant",
    "waarom": [
     "💼 3 open vacature(s): Gevorderd assistent accountant, Gevorderd assistent accountant",
-    "🧲 al 6 scans vacatures open",
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Wecountancy Audit B.V.",
-   "city": "Noordwijk",
-   "lat": 52.27,
-   "lng": 4.44,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "Mo",
-   "website": "https://www.wecountancy.nl",
-   "fit": 60,
-   "intent": 65,
-   "score": 63,
-   "score_out": 63,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 6,
-   "vacatures_site": 9,
-   "nieuwe_vacatures": 1,
-   "vac_streak": 6,
-   "vacatures_lijst": [
-    {
-     "titel": "Aan de slag als Relatiebeheerder/Accountant samenstelpraktijk (AA/RA)",
-     "url": "https://wecountancy.com/vacatures/relatiebeheerder-samenstelpraktijk-aa-ra/"
-    },
-    {
-     "titel": "Aan de slag als Senior salarisadministrateur",
-     "url": "https://wecountancy.com/vacatures/senior-salarisadministrateur/"
-    },
-    {
-     "titel": "Aan de slag als Controleleider",
-     "url": "https://wecountancy.com/vacatures/controleleider/"
-    },
-    {
-     "titel": "Bekijk alle vacatures",
-     "url": "https://wecountancy.com/werken-bij/"
-    },
-    {
-     "titel": "Bekijk vacature",
-     "url": "https://wecountancy.com/vacatures/accountant-manager-samenstelpraktijk/"
-    },
-    {
-     "titel": "Samenstel Assistent accountant Samenstel Gouda , Hoofddorp , Noordwijk HBO - WO 24- 40 uur",
-     "url": "https://werkenbij.wecountancy.com/vacature/assistent-accountant/"
-    }
-   ],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://wecountancy.com/werken-bij/",
-   "suggesties": [],
-   "email_algemeen": "mail@wecountancy.com",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "💼 6 open vacature(s): Aan de slag als Relatiebeheerder/Accountant samenstelpraktij, Aan de slag als Senior salarisadministrateur",
-   "waarom": [
-    "💼 6 open vacature(s): Aan de slag als Relatiebeheerder/Accountant samenstelpraktij, Aan de slag als Senior salarisadministrateur",
-    "🆕 1 vacature(s) nieuw sinds gisteren",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -512,7 +521,7 @@
    "vacatures": 5,
    "vacatures_site": 40,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Vacatures 20",
@@ -545,7 +554,7 @@
    "anomalie": "💼 5 open vacature(s): Vacatures 20, Salarisadministrateur Leeuwarden 32 - 40 uur €2.900 - €4.900",
    "waarom": [
     "💼 5 open vacature(s): Vacatures 20, Salarisadministrateur Leeuwarden 32 - 40 uur €2.900 - €4.900",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
    "nieuwe_signalen": 0,
@@ -574,7 +583,7 @@
    "vacatures": 10,
    "vacatures_site": 22,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Audit",
@@ -627,7 +636,7 @@
    "anomalie": "💼 10 open vacature(s): Audit, HR & Salaris",
    "waarom": [
     "💼 10 open vacature(s): Audit, HR & Salaris",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -656,7 +665,7 @@
    "vacatures": 8,
    "vacatures_site": 9,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -701,7 +710,7 @@
    "anomalie": "💼 8 open vacature(s): Bekijk onze vacatures, Onze vacatures",
    "waarom": [
     "💼 8 open vacature(s): Bekijk onze vacatures, Onze vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -730,7 +739,7 @@
    "vacatures": 17,
    "vacatures_site": 17,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "bekijk alle vacatures",
@@ -811,7 +820,7 @@
    "anomalie": "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy",
    "waarom": [
     "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -840,7 +849,7 @@
    "vacatures": 17,
    "vacatures_site": 17,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "bekijk alle vacatures",
@@ -921,7 +930,7 @@
    "anomalie": "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy",
    "waarom": [
     "💼 17 open vacature(s): bekijk alle vacatures, 16 vacatures Accountancy",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -950,7 +959,7 @@
    "vacatures": 6,
    "vacatures_site": 11,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Ass. accountant vacatures",
@@ -987,7 +996,7 @@
    "anomalie": "💼 6 open vacature(s): Ass. accountant vacatures, Startersvacatures accountancy",
    "waarom": [
     "💼 6 open vacature(s): Ass. accountant vacatures, Startersvacatures accountancy",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
@@ -1017,7 +1026,7 @@
    "vacatures": 2,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk alle vacatures",
@@ -1038,7 +1047,7 @@
    "anomalie": "💼 2 open vacature(s): Bekijk alle vacatures, Gevorderd Assistent Audit Barendrecht Je werkt als Gevorderd",
    "waarom": [
     "💼 2 open vacature(s): Bekijk alle vacatures, Gevorderd Assistent Audit Barendrecht Je werkt als Gevorderd",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1067,7 +1076,7 @@
    "vacatures": 5,
    "vacatures_site": 6,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -1100,7 +1109,7 @@
    "anomalie": "💼 5 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures",
    "waarom": [
     "💼 5 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1129,7 +1138,7 @@
    "vacatures": 4,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -1165,7 +1174,7 @@
    "anomalie": "💼 4 open vacature(s): Bekijk onze vacatures, Vacature Senior Assistent Samenstelpraktijk",
    "waarom": [
     "💼 4 open vacature(s): Bekijk onze vacatures, Vacature Senior Assistent Samenstelpraktijk",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1194,7 +1203,7 @@
    "vacatures": 4,
    "vacatures_site": 5,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Controleleider Audit (RA)",
@@ -1223,7 +1232,7 @@
    "anomalie": "💼 4 open vacature(s): Controleleider Audit (RA), Vacature Senior Assistent Audit",
    "waarom": [
     "💼 4 open vacature(s): Controleleider Audit (RA), Vacature Senior Assistent Audit",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1252,7 +1261,7 @@
    "vacatures": 12,
    "vacatures_site": 17,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Openstaande vacatures",
@@ -1313,7 +1322,7 @@
    "anomalie": "💼 12 open vacature(s): Openstaande vacatures, Assistent Accountant »",
    "waarom": [
     "💼 12 open vacature(s): Openstaande vacatures, Assistent Accountant »",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1342,7 +1351,7 @@
    "vacatures": 7,
    "vacatures_site": 8,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": ".uuid-3279e58c-dfed-49e5-8128-ef50b2af4815{stroke-width:0px;} Bekijk hier onze vacatures",
@@ -1383,7 +1392,7 @@
    "anomalie": "💼 7 open vacature(s): .uuid-3279e58c-dfed-49e5-8128-ef50b2af4815{stroke-width:0px;, vacature",
    "waarom": [
     "💼 7 open vacature(s): .uuid-3279e58c-dfed-49e5-8128-ef50b2af4815{stroke-width:0px;, vacature",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1412,7 +1421,7 @@
    "vacatures": 5,
    "vacatures_site": 6,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Senior Assistent accountant Amstelveen, Breukelen Full time/Part time Bekijk deze vacature",
@@ -1445,7 +1454,7 @@
    "anomalie": "💼 5 open vacature(s): Senior Assistent accountant Amstelveen, Breukelen Full time/, Junior Assistent-Accountant Amstelveen Duaal Bekijk deze vac",
    "waarom": [
     "💼 5 open vacature(s): Senior Assistent accountant Amstelveen, Breukelen Full time/, Junior Assistent-Accountant Amstelveen Duaal Bekijk deze vac",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1474,7 +1483,7 @@
    "vacatures": 4,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "assistent accountant",
@@ -1503,65 +1512,7 @@
    "anomalie": "💼 4 open vacature(s): assistent accountant, administratief medewerker",
    "waarom": [
     "💼 4 open vacature(s): assistent accountant, administratief medewerker",
-    "🧲 al 6 scans vacatures open",
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Joore N.V.",
-   "city": "Tilburg",
-   "lat": 51.56,
-   "lng": 5.09,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "Mo",
-   "website": "https://www.joore.nl",
-   "fit": 60,
-   "intent": 55,
-   "score": 57,
-   "score_out": 57,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 4,
-   "vacatures_site": 5,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 6,
-   "vacatures_lijst": [
-    {
-     "titel": "HBO vacatures",
-     "url": "https://joore.nl/careers/vacatures/?education_level=14"
-    },
-    {
-     "titel": "MBO vacatures",
-     "url": "https://joore.nl/careers/vacatures/?education_level=16"
-    },
-    {
-     "titel": "WO vacatures",
-     "url": "https://joore.nl/careers/vacatures/?education_level=17"
-    },
-    {
-     "titel": "Alle 7 vacatures",
-     "url": "https://joore.nl/careers/vacatures/"
-    }
-   ],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://joore.nl/careers/",
-   "suggesties": [],
-   "email_algemeen": "info@joore.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "💼 4 open vacature(s): HBO vacatures, MBO vacatures",
-   "waarom": [
-    "💼 4 open vacature(s): HBO vacatures, MBO vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1590,7 +1541,7 @@
    "vacatures": 6,
    "vacatures_site": 7,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -1627,7 +1578,7 @@
    "anomalie": "💼 6 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures",
    "waarom": [
     "💼 6 open vacature(s): Bekijk onze vacatures, Bekijk alle vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1656,7 +1607,7 @@
    "vacatures": 4,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -1685,7 +1636,7 @@
    "anomalie": "💼 4 open vacature(s): Bekijk onze vacatures, Lees meer over: (aankomend) Tekenend accountant",
    "waarom": [
     "💼 4 open vacature(s): Bekijk onze vacatures, Lees meer over: (aankomend) Tekenend accountant",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1714,7 +1665,7 @@
    "vacatures": 4,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Vacatures ter inspiratie",
@@ -1743,7 +1694,65 @@
    "anomalie": "💼 4 open vacature(s): Vacatures ter inspiratie, vacature",
    "waarom": [
     "💼 4 open vacature(s): Vacatures ter inspiratie, vacature",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
+    "🌐 website is veranderd"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Swart & co Accountants",
+   "city": "Amstelveen",
+   "lat": 52.3,
+   "lng": 4.86,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.swart.nl",
+   "fit": 60,
+   "intent": 55,
+   "score": 57,
+   "score_out": 57,
+   "score_nl": 60,
+   "delta_out": 3,
+   "delta_nl": 0,
+   "vacatures": 4,
+   "vacatures_site": 5,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 7,
+   "vacatures_lijst": [
+    {
+     "titel": "vacature",
+     "url": "https://www.swart.nl/vacatures/leerling-monteur-buitendienst"
+    },
+    {
+     "titel": "vacature",
+     "url": "https://www.swart.nl/vacatures/storingsmonteur"
+    },
+    {
+     "titel": "vacature",
+     "url": "https://www.swart.nl/vacatures/keur-en-onderhoudsspecialist"
+    },
+    {
+     "titel": "vacature",
+     "url": "https://www.swart.nl/vacatures/technisch-monteur-buitendienst"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://www.swart.nl/nl/over-ons/vacatures/",
+   "suggesties": [],
+   "email_algemeen": "info@swart.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": true,
+   "anomalie": "💼 4 open vacature(s): vacature, vacature",
+   "waarom": [
+    "💼 4 open vacature(s): vacature, vacature",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1772,7 +1781,7 @@
    "vacatures": 4,
    "vacatures_site": 9,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Aangiftemedewerker VPB Kampen 32 tot 40 uur",
@@ -1801,7 +1810,7 @@
    "anomalie": "💼 4 open vacature(s): Aangiftemedewerker VPB Kampen 32 tot 40 uur, (Gevorderd) assistent samenstelpraktijk Kampen/Meppel/Zwolle",
    "waarom": [
     "💼 4 open vacature(s): Aangiftemedewerker VPB Kampen 32 tot 40 uur, (Gevorderd) assistent samenstelpraktijk Kampen/Meppel/Zwolle",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1830,7 +1839,7 @@
    "vacatures": 7,
    "vacatures_site": 11,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Onze Vacatures... Onze Vacatures...",
@@ -1871,7 +1880,7 @@
    "anomalie": "💼 7 open vacature(s): Onze Vacatures... Onze Vacatures..., CONTROLELEIDER",
    "waarom": [
     "💼 7 open vacature(s): Onze Vacatures... Onze Vacatures..., CONTROLELEIDER",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -1900,7 +1909,7 @@
    "vacatures": 40,
    "vacatures_site": 40,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk alle vacatures",
@@ -1993,7 +2002,7 @@
    "anomalie": "💼 40 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures",
    "waarom": [
     "💼 40 open vacature(s): Bekijk alle vacatures, Bekijk alle vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -2022,7 +2031,7 @@
    "vacatures": 4,
    "vacatures_site": 10,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk de vacatures .css-ot1uia{background-color:var(--chakra-colors-primaryAccent-700);padding-top:var(--chakra-space-1);padding-bottom:var(--chakra-space-1);-",
@@ -2058,7 +2067,7 @@
    "anomalie": "💼 4 open vacature(s): Bekijk de vacatures .css-ot1uia{background-color:var(--chakr, Senior Staff Audit",
    "waarom": [
     "💼 4 open vacature(s): Bekijk de vacatures .css-ot1uia{background-color:var(--chakr, Senior Staff Audit",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -2087,7 +2096,7 @@
    "vacatures": 10,
    "vacatures_site": 12,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk de vacature >",
@@ -2140,7 +2149,7 @@
    "anomalie": "💼 10 open vacature(s): Bekijk de vacature >, Bekijk de vacature >",
    "waarom": [
     "💼 10 open vacature(s): Bekijk de vacature >, Bekijk de vacature >",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
@@ -2170,7 +2179,7 @@
    "vacatures": 8,
    "vacatures_site": 11,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Pre Audit Services (PAS) medewerker",
@@ -2215,7 +2224,7 @@
    "anomalie": "💼 8 open vacature(s): Pre Audit Services (PAS) medewerker, Zelfstandig Assistent Accountant",
    "waarom": [
     "💼 8 open vacature(s): Pre Audit Services (PAS) medewerker, Zelfstandig Assistent Accountant",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -2244,7 +2253,7 @@
    "vacatures": 2,
    "vacatures_site": 8,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Open sollicitatie Heb je jouw vacature nog niet gevonden? Bij Eshuis zijn we altijd op zoek naar nieuwe talenten. Doe direct een open sollicitatie zodat we kunn",
@@ -2265,7 +2274,7 @@
    "anomalie": "💼 2 open vacature(s): Open sollicitatie Heb je jouw vacature nog niet gevonden? Bi, Bekijk alle vacatures",
    "waarom": [
     "💼 2 open vacature(s): Open sollicitatie Heb je jouw vacature nog niet gevonden? Bi, Bekijk alle vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -2273,54 +2282,115 @@
    "site_delta": 0
   },
   {
-   "name": "Asina B.V.",
-   "city": "Zoetermeer",
-   "lat": 52.06,
-   "lng": 4.63,
+   "name": "De Beer Audit B.V.",
+   "city": "Tilburg",
+   "lat": 51.56,
+   "lng": 5.09,
    "klasse": "Buiten AV-Top 50",
    "fte": null,
    "omzet": null,
    "netwerk": "Onbekend",
    "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.asina.nl",
+   "eigenaar": "Tom",
+   "website": "https://www.debeer.nl",
    "fit": 60,
-   "intent": 50,
+   "intent": 49,
    "score": 54,
    "score_out": 54,
    "score_nl": 60,
    "delta_out": 2,
    "delta_nl": 0,
-   "vacatures": 3,
+   "vacatures": 4,
    "vacatures_site": 5,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 3,
    "vacatures_lijst": [
     {
-     "titel": "Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als controleleider bij Asina geef je leiding aan auditteams en ben je het vaste aanspreekpunt voor klanten.",
-     "url": "https://asina.nl/vacatures/controleleider/"
+     "titel": "junior salarisspecialist",
+     "url": "https://www.debeer.nl/werken-bij/junior-salarisspecialist/"
     },
     {
-     "titel": "Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 – € 4.500 Als gevorderd assistent accountant werk je zelfstandig aan uitdagende controleopdrachten/-w",
-     "url": "https://asina.nl/vacatures/gevorderd-assistent-accountant/"
+     "titel": "gevorderd assistent accountant – audit",
+     "url": "https://www.debeer.nl/werken-bij/gevorderd-assistent-accountant-audit/"
     },
     {
-     "titel": "Voor vwo’ers: Nyenrode bij Asina Fulltime Zoetermeer Weet je nog niet wat je na het vwo gaat doen, maar ben je geboeid door de wereld van accountancy en audits?",
-     "url": "https://asina.nl/vacatures/voor-vwoers-nyenrode-bij-asina/"
+     "titel": "senior financieel administratief medewerker",
+     "url": "https://www.debeer.nl/werken-bij/senior-financieel-administratief-medewerker/"
+    },
+    {
+     "titel": "medior financieel administratief medewerker",
+     "url": "https://www.debeer.nl/werken-bij/medior-financieel-administratief-medewerker/"
     }
    ],
    "signalen": [],
    "agent_meldingen": [],
-   "carriere_url": "https://asina.nl/werken-bij/",
+   "carriere_url": "https://www.debeer.nl/werken-bij-ons/",
    "suggesties": [],
-   "email_algemeen": "info@asina.nl",
+   "email_algemeen": "info@debeer.nl",
    "tel_algemeen": "",
    "website_gewijzigd": true,
-   "anomalie": "💼 3 open vacature(s): Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als con, Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 –",
+   "anomalie": "💼 4 open vacature(s): junior salarisspecialist, gevorderd assistent accountant – audit",
    "waarom": [
-    "💼 3 open vacature(s): Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als con, Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 –",
-    "🧲 al 6 scans vacatures open",
+    "💼 4 open vacature(s): junior salarisspecialist, gevorderd assistent accountant – audit",
+    "🧲 al 3 scans vacatures open",
     "🌐 website is veranderd"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Joore N.V.",
+   "city": "Tilburg",
+   "lat": 51.56,
+   "lng": 5.09,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "Mo",
+   "website": "https://www.joore.nl",
+   "fit": 60,
+   "intent": 50,
+   "score": 54,
+   "score_out": 54,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 4,
+   "vacatures_site": 5,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 7,
+   "vacatures_lijst": [
+    {
+     "titel": "HBO vacatures",
+     "url": "https://joore.nl/careers/vacatures/?education_level=14"
+    },
+    {
+     "titel": "MBO vacatures",
+     "url": "https://joore.nl/careers/vacatures/?education_level=16"
+    },
+    {
+     "titel": "WO vacatures",
+     "url": "https://joore.nl/careers/vacatures/?education_level=17"
+    },
+    {
+     "titel": "Alle 7 vacatures",
+     "url": "https://joore.nl/careers/vacatures/"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://joore.nl/careers/",
+   "suggesties": [],
+   "email_algemeen": "info@joore.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": "💼 4 open vacature(s): HBO vacatures, MBO vacatures",
+   "waarom": [
+    "💼 4 open vacature(s): HBO vacatures, MBO vacatures",
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2348,7 +2418,7 @@
    "vacatures": 10,
    "vacatures_site": 11,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Urgent gezocht: Assistent-accountant",
@@ -2408,7 +2478,7 @@
    "anomalie": "💼 10 open vacature(s): Urgent gezocht: Assistent-accountant, Vacatures 0",
    "waarom": [
     "💼 10 open vacature(s): Urgent gezocht: Assistent-accountant, Vacatures 0",
-    "🧲 al 6 scans vacatures open"
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2436,7 +2506,7 @@
    "vacatures": 6,
    "vacatures_site": 11,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Werken bij 10 (10 vacatures)",
@@ -2473,7 +2543,7 @@
    "anomalie": "💼 6 open vacature(s): Werken bij 10 (10 vacatures), Kwaliteits­medewerker Werk je nauwkeurig en heb je ervaring ",
    "waarom": [
     "💼 6 open vacature(s): Werken bij 10 (10 vacatures), Kwaliteits­medewerker Werk je nauwkeurig en heb je ervaring ",
-    "🧲 al 6 scans vacatures open"
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2501,7 +2571,7 @@
    "vacatures": 4,
    "vacatures_site": 6,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -2530,7 +2600,7 @@
    "anomalie": "💼 4 open vacature(s): Bekijk onze vacatures, Senior-Trainee Een accountant in opleiding. Je bent energiek",
    "waarom": [
     "💼 4 open vacature(s): Bekijk onze vacatures, Senior-Trainee Een accountant in opleiding. Je bent energiek",
-    "🧲 al 6 scans vacatures open"
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2558,7 +2628,7 @@
    "vacatures": 4,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Controleleider Audit",
@@ -2587,64 +2657,7 @@
    "anomalie": "💼 4 open vacature(s): Controleleider Audit, Assistent-accountant samenstelpraktijk",
    "waarom": [
     "💼 4 open vacature(s): Controleleider Audit, Assistent-accountant samenstelpraktijk",
-    "🧲 al 6 scans vacatures open"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Swart & co Accountants",
-   "city": "Amstelveen",
-   "lat": 52.3,
-   "lng": 4.86,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.swart.nl",
-   "fit": 60,
-   "intent": 50,
-   "score": 54,
-   "score_out": 54,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 4,
-   "vacatures_site": 5,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 6,
-   "vacatures_lijst": [
-    {
-     "titel": "vacature",
-     "url": "https://www.swart.nl/vacatures/leerling-monteur-buitendienst"
-    },
-    {
-     "titel": "vacature",
-     "url": "https://www.swart.nl/vacatures/storingsmonteur"
-    },
-    {
-     "titel": "vacature",
-     "url": "https://www.swart.nl/vacatures/keur-en-onderhoudsspecialist"
-    },
-    {
-     "titel": "vacature",
-     "url": "https://www.swart.nl/vacatures/technisch-monteur-buitendienst"
-    }
-   ],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://www.swart.nl/nl/over-ons/vacatures/",
-   "suggesties": [],
-   "email_algemeen": "info@swart.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": false,
-   "anomalie": "💼 4 open vacature(s): vacature, vacature",
-   "waarom": [
-    "💼 4 open vacature(s): vacature, vacature",
-    "🧲 al 6 scans vacatures open"
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2672,7 +2685,7 @@
    "vacatures": 3,
    "vacatures_site": 3,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Gevorderd Assistent Audit Gevorderd Assistent Audit",
@@ -2697,7 +2710,7 @@
    "anomalie": "💼 3 open vacature(s): Gevorderd Assistent Audit Gevorderd Assistent Audit, Vacature Accountant RA Vacature Accountant RA",
    "waarom": [
     "💼 3 open vacature(s): Gevorderd Assistent Audit Gevorderd Assistent Audit, Vacature Accountant RA Vacature Accountant RA",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -2726,7 +2739,7 @@
    "vacatures": 3,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Vacatures 9",
@@ -2758,7 +2771,7 @@
    "anomalie": "💼 3 open vacature(s): Vacatures 9, Bouw je eigen vacature",
    "waarom": [
     "💼 3 open vacature(s): Vacatures 9, Bouw je eigen vacature",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
@@ -2788,7 +2801,7 @@
    "vacatures": 9,
    "vacatures_site": 9,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "vacature",
@@ -2837,7 +2850,7 @@
    "anomalie": "💼 9 open vacature(s): vacature, vacature",
    "waarom": [
     "💼 9 open vacature(s): vacature, vacature",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
@@ -2846,57 +2859,53 @@
    "site_delta": 0
   },
   {
-   "name": "De Beer Audit B.V.",
-   "city": "Tilburg",
-   "lat": 51.56,
-   "lng": 5.09,
+   "name": "Asina B.V.",
+   "city": "Zoetermeer",
+   "lat": 52.06,
+   "lng": 4.63,
    "klasse": "Buiten AV-Top 50",
    "fte": null,
    "omzet": null,
    "netwerk": "Onbekend",
    "internationaal": false,
-   "eigenaar": "Tom",
-   "website": "https://www.debeer.nl",
+   "eigenaar": "",
+   "website": "https://www.asina.nl",
    "fit": 60,
-   "intent": 46,
+   "intent": 45,
    "score": 52,
    "score_out": 52,
    "score_nl": 60,
-   "delta_out": 1,
+   "delta_out": -2,
    "delta_nl": 0,
-   "vacatures": 4,
+   "vacatures": 3,
    "vacatures_site": 5,
    "nieuwe_vacatures": 0,
-   "vac_streak": 2,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
-     "titel": "junior salarisspecialist",
-     "url": "https://www.debeer.nl/werken-bij/junior-salarisspecialist/"
+     "titel": "Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als controleleider bij Asina geef je leiding aan auditteams en ben je het vaste aanspreekpunt voor klanten.",
+     "url": "https://asina.nl/vacatures/controleleider/"
     },
     {
-     "titel": "gevorderd assistent accountant – audit",
-     "url": "https://www.debeer.nl/werken-bij/gevorderd-assistent-accountant-audit/"
+     "titel": "Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 – € 4.500 Als gevorderd assistent accountant werk je zelfstandig aan uitdagende controleopdrachten/-w",
+     "url": "https://asina.nl/vacatures/gevorderd-assistent-accountant/"
     },
     {
-     "titel": "senior financieel administratief medewerker",
-     "url": "https://www.debeer.nl/werken-bij/senior-financieel-administratief-medewerker/"
-    },
-    {
-     "titel": "medior financieel administratief medewerker",
-     "url": "https://www.debeer.nl/werken-bij/medior-financieel-administratief-medewerker/"
+     "titel": "Voor vwo’ers: Nyenrode bij Asina Fulltime Zoetermeer Weet je nog niet wat je na het vwo gaat doen, maar ben je geboeid door de wereld van accountancy en audits?",
+     "url": "https://asina.nl/vacatures/voor-vwoers-nyenrode-bij-asina/"
     }
    ],
    "signalen": [],
    "agent_meldingen": [],
-   "carriere_url": "https://www.debeer.nl/werken-bij-ons/",
+   "carriere_url": "https://asina.nl/werken-bij/",
    "suggesties": [],
-   "email_algemeen": "info@debeer.nl",
+   "email_algemeen": "info@asina.nl",
    "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "💼 4 open vacature(s): junior salarisspecialist, gevorderd assistent accountant – audit",
+   "website_gewijzigd": false,
+   "anomalie": "💼 3 open vacature(s): Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als con, Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 –",
    "waarom": [
-    "💼 4 open vacature(s): junior salarisspecialist, gevorderd assistent accountant – audit",
-    "🌐 website is veranderd"
+    "💼 3 open vacature(s): Controleleider Fulltime Zoetermeer € 3.500 – € 5.500 Als con, Gevorderd assistent Accountant Fulltime Zoetermeer € 2.750 –",
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -2969,7 +2978,7 @@
    "vacatures": 2,
    "vacatures_site": 3,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Lees meer over Vacature: Monteur technische Dienst (Zaandam) 10aug2026",
@@ -2997,57 +3006,7 @@
    "anomalie": "💼 2 open vacature(s): Lees meer over Vacature: Monteur technische Dienst (Zaandam), Lees meer over Vacature Monteur Technische Dienst",
    "waarom": [
     "💼 2 open vacature(s): Lees meer over Vacature: Monteur technische Dienst (Zaandam), Lees meer over Vacature Monteur Technische Dienst",
-    "🧲 al 6 scans vacatures open",
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "RA12 Registeraccountants B.V.",
-   "city": "Veenendaal",
-   "lat": 52.03,
-   "lng": 5.55,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.ra12.nl",
-   "fit": 60,
-   "intent": 40,
-   "score": 49,
-   "score_out": 49,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 2,
-   "vacatures_site": 4,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 6,
-   "vacatures_lijst": [
-    {
-     "titel": "Bekijk onze vacatures Bekijk onze vacatures",
-     "url": "https://www.ra12.nl/vacatures"
-    },
-    {
-     "titel": "Extern Accountant (RA)",
-     "url": "https://www.ra12.nl/vacatures.asp?Id=11&job_Id=9"
-    }
-   ],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://www.ra12.nl/werkenbij",
-   "suggesties": [],
-   "email_algemeen": "info@ra12.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "💼 2 open vacature(s): Bekijk onze vacatures Bekijk onze vacatures, Extern Accountant (RA)",
-   "waarom": [
-    "💼 2 open vacature(s): Bekijk onze vacatures Bekijk onze vacatures, Extern Accountant (RA)",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -3076,7 +3035,7 @@
    "vacatures": 2,
    "vacatures_site": 2,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "openstaande vacatures",
@@ -3097,68 +3056,11 @@
    "anomalie": "💼 2 open vacature(s): openstaande vacatures, vacature",
    "waarom": [
     "💼 2 open vacature(s): openstaande vacatures, vacature",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
    "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Mijn Overheidsaccountants B.V.",
-   "city": "Katwijk",
-   "lat": 52.2,
-   "lng": 4.4,
-   "klasse": "Overheidsgericht",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.mijnoverheidsaccountants.nl",
-   "fit": 60,
-   "intent": 39,
-   "score": 48,
-   "score_out": 48,
-   "score_nl": 60,
-   "delta_out": -1,
-   "delta_nl": 0,
-   "vacatures": 2,
-   "vacatures_site": 3,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 6,
-   "vacatures_lijst": [
-    {
-     "titel": "Controleleider",
-     "url": "https://mijnoverheidsaccountants.nl/vacatures/controleleider/"
-    },
-    {
-     "titel": "Assistent accountant",
-     "url": "https://mijnoverheidsaccountants.nl/vacatures/assistent-accountant-starter/"
-    }
-   ],
-   "signalen": [
-    {
-     "titel": "Groei rond N206 zet bereikbaarheid onder druk: investeringen noodzakelijk - Allesoverkatwijk.nl",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWU0xRUp6Mjl6QjUySDJMZ01NNmpwWkVmOTQycl91c2dSd3JDSHVOOEMwelhxRXVWblNDY2c1Q2Rfalpsdkg4aHh3Xzcya0hpUUNCODBvVV82QTNhSlpSMFFXWFhoa0lLUDNKOHVpZ0xOdVJlSWMtYTc2elF5RjU1aWV2ekVCOUZFRHViOGM4S0ZkOXo1YzBWQndQTnFEaUFDcEZNWlRQSE5WaVUxNXBBZHZXTGtvRmc?oc=5",
-     "datum": "2026-11-13",
-     "gewicht": 2
-    }
-   ],
-   "agent_meldingen": [],
-   "carriere_url": "https://mijnoverheidsaccountants.nl/over-ons/werken-bij/",
-   "suggesties": [],
-   "email_algemeen": "info@mijnoverheidsaccountants.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": false,
-   "anomalie": "💼 2 open vacature(s): Controleleider, Assistent accountant",
-   "waarom": [
-    "💼 2 open vacature(s): Controleleider, Assistent accountant",
-    "🧲 al 6 scans vacatures open",
-    "📰 Groei rond N206 zet bereikbaarheid onder druk: investeringen noodzakelijk - Alle"
-   ],
-   "nieuwe_signalen": 1,
    "vac_delta": 0,
    "site_delta": 0
   },
@@ -3184,7 +3086,7 @@
    "vacatures": 6,
    "vacatures_site": 10,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -3221,7 +3123,96 @@
    "anomalie": "💼 6 open vacature(s): Bekijk onze vacatures, Onze Vacatures",
    "waarom": [
     "💼 6 open vacature(s): Bekijk onze vacatures, Onze Vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
+    "🌐 website is veranderd"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Moore MKW Audit B.V.",
+   "city": "Zwolle",
+   "lat": 52.51,
+   "lng": 6.09,
+   "klasse": "AV-Top 50",
+   "fte": 806.0,
+   "omzet": 105.4,
+   "netwerk": "Moore Global",
+   "internationaal": true,
+   "eigenaar": "Tom",
+   "website": "https://www.mooremkw.nl",
+   "fit": 45,
+   "intent": 46,
+   "score": 46,
+   "score_out": 46,
+   "score_nl": 45,
+   "delta_out": 2,
+   "delta_nl": 0,
+   "vacatures": 12,
+   "vacatures_site": 25,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 2,
+   "vacatures_lijst": [
+    {
+     "titel": "Bekijk onze vacatures",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures"
+    },
+    {
+     "titel": "Aanmelden vacature-alert",
+     "url": "https://werkenbijmoore-mkw.nl/aanmelden-werken-bij-mailing"
+    },
+    {
+     "titel": "Personeels- en Salarisadvies",
+     "url": "https://werkenbijmoore-mkw.nl/vakgebieden/personeels-en-salarisadvies-vacatures"
+    },
+    {
+     "titel": "Belastingadvies Junior belastingadviseur - Amsterdam Amsterdam Wo Young professional 32 - 40 uur €3.372 – €5.457 3 maanden geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-belastingadviseur-amsterdam"
+    },
+    {
+     "titel": "Audit Controleleider audit - Groningen Groningen Wo Professional 32 - 40 uur Tot €6.000 30 dagen geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/controleleider-audit-groningen"
+    },
+    {
+     "titel": "Accountancy Senior assistent accountant accountancy - Bussum Bussum Hbo Professional 32 - 40 uur €3.372 – €5.457 3 maanden geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/senior-assistent-accountant-accountancy-bussum-2"
+    },
+    {
+     "titel": "Belastingadvies (Senior) medewerker tax compliance - Bussum Bussum Hbo Professional 32 - 40 uur €3.009 – €6.002 3 maanden geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/senior-medewerker-tax-compliance-bussum-1"
+    },
+    {
+     "titel": "Accountancy Assistent accountant accountancy - Enschede Enschede Hbo Young professional 32 - 40 uur €3.009 – €4.921 10 dagen geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/assistent-accountant-accountancy-enschede-3"
+    },
+    {
+     "titel": "Accountancy (Junior) assistent accountant accountancy - Doetinchem Doetinchem Hbo Young professional 32 - 40 uur €2.716 – €4.390 10 dagen geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-assistent-accountant-accountancy-doetinchem-4"
+    },
+    {
+     "titel": "Subsidieadvies Junior subsidieadviseur - Oldenzaal Oldenzaal Hbo Young professional 32 - 40 uur €2.716 – €4.390 26 dagen geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-subsidieadviseur-oldenzaal-3"
+    },
+    {
+     "titel": "Belastingadvies Junior belastingadviseur - Oldenzaal Oldenzaal Wo Young professional 32 - 40 uur €3.372 – €5.457 26 dagen geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-belastingadviseur-oldenzaal"
+    },
+    {
+     "titel": "Accountancy Assistent accountant accountancy - Oldenzaal Oldenzaal Hbo Young professional 32 - 40 uur €3.009 – €4.921 26 dagen geleden",
+     "url": "https://werkenbijmoore-mkw.nl/vacatures/assistent-accountant-accountancy-oldenzaal"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://werkenbijmoore-mkw.nl/",
+   "suggesties": [],
+   "email_algemeen": "",
+   "tel_algemeen": "",
+   "website_gewijzigd": true,
+   "anomalie": "💼 12 open vacature(s): Bekijk onze vacatures, Aanmelden vacature-alert",
+   "waarom": [
+    "💼 12 open vacature(s): Bekijk onze vacatures, Aanmelden vacature-alert",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -3250,7 +3241,7 @@
    "vacatures": 2,
    "vacatures_site": 2,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk de vacatures",
@@ -3271,7 +3262,56 @@
    "anomalie": "💼 2 open vacature(s): Bekijk de vacatures, vacature accountant in Utrecht",
    "waarom": [
     "💼 2 open vacature(s): Bekijk de vacatures, vacature accountant in Utrecht",
-    "🧲 al 6 scans vacatures open"
+    "🧲 al 7 scans vacatures open"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "RA12 Registeraccountants B.V.",
+   "city": "Veenendaal",
+   "lat": 52.03,
+   "lng": 5.55,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.ra12.nl",
+   "fit": 60,
+   "intent": 35,
+   "score": 46,
+   "score_out": 46,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 2,
+   "vacatures_site": 4,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 7,
+   "vacatures_lijst": [
+    {
+     "titel": "Bekijk onze vacatures Bekijk onze vacatures",
+     "url": "https://www.ra12.nl/vacatures"
+    },
+    {
+     "titel": "Extern Accountant (RA)",
+     "url": "https://www.ra12.nl/vacatures.asp?Id=11&job_Id=9"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://www.ra12.nl/werkenbij",
+   "suggesties": [],
+   "email_algemeen": "info@ra12.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": "💼 2 open vacature(s): Bekijk onze vacatures Bekijk onze vacatures, Extern Accountant (RA)",
+   "waarom": [
+    "💼 2 open vacature(s): Bekijk onze vacatures Bekijk onze vacatures, Extern Accountant (RA)",
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -3294,12 +3334,12 @@
    "score": 46,
    "score_out": 46,
    "score_nl": 60,
-   "delta_out": -3,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 2,
    "vacatures_site": 2,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Assistent Accountant: lees hier meer.",
@@ -3320,96 +3360,56 @@
    "anomalie": "💼 2 open vacature(s): Assistent Accountant: lees hier meer., (Junior) Belastingadviseur: lees hier meer.",
    "waarom": [
     "💼 2 open vacature(s): Assistent Accountant: lees hier meer., (Junior) Belastingadviseur: lees hier meer.",
-    "🧲 al 6 scans vacatures open"
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0
   },
   {
-   "name": "Moore MKW Audit B.V.",
-   "city": "Zwolle",
-   "lat": 52.51,
-   "lng": 6.09,
-   "klasse": "AV-Top 50",
-   "fte": 806.0,
-   "omzet": 105.4,
-   "netwerk": "Moore Global",
-   "internationaal": true,
-   "eigenaar": "Tom",
-   "website": "https://www.mooremkw.nl",
-   "fit": 45,
-   "intent": 43,
-   "score": 44,
-   "score_out": 44,
-   "score_nl": 45,
-   "delta_out": 24,
+   "name": "Mijn Overheidsaccountants B.V.",
+   "city": "Katwijk",
+   "lat": 52.2,
+   "lng": 4.4,
+   "klasse": "Overheidsgericht",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.mijnoverheidsaccountants.nl",
+   "fit": 60,
+   "intent": 35,
+   "score": 46,
+   "score_out": 46,
+   "score_nl": 60,
+   "delta_out": -2,
    "delta_nl": 0,
-   "vacatures": 12,
-   "vacatures_site": 25,
+   "vacatures": 2,
+   "vacatures_site": 3,
    "nieuwe_vacatures": 0,
-   "vac_streak": 1,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
-     "titel": "Bekijk onze vacatures",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures"
+     "titel": "Controleleider",
+     "url": "https://mijnoverheidsaccountants.nl/vacatures/controleleider/"
     },
     {
-     "titel": "Aanmelden vacature-alert",
-     "url": "https://werkenbijmoore-mkw.nl/aanmelden-werken-bij-mailing"
-    },
-    {
-     "titel": "Personeels- en Salarisadvies",
-     "url": "https://werkenbijmoore-mkw.nl/vakgebieden/personeels-en-salarisadvies-vacatures"
-    },
-    {
-     "titel": "Belastingadvies Junior belastingadviseur - Amsterdam Amsterdam Wo Young professional 32 - 40 uur €3.372 – €5.457 3 maanden geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-belastingadviseur-amsterdam"
-    },
-    {
-     "titel": "Audit Controleleider audit - Groningen Groningen Wo Professional 32 - 40 uur Tot €6.000 29 dagen geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/controleleider-audit-groningen"
-    },
-    {
-     "titel": "Accountancy Senior assistent accountant accountancy - Bussum Bussum Hbo Professional 32 - 40 uur €3.372 – €5.457 3 maanden geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/senior-assistent-accountant-accountancy-bussum-2"
-    },
-    {
-     "titel": "Belastingadvies (Senior) medewerker tax compliance - Bussum Bussum Hbo Professional 32 - 40 uur €3.009 – €6.002 3 maanden geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/senior-medewerker-tax-compliance-bussum-1"
-    },
-    {
-     "titel": "Accountancy Assistent accountant accountancy - Enschede Enschede Hbo Young professional 32 - 40 uur €3.009 – €4.921 9 dagen geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/assistent-accountant-accountancy-enschede-3"
-    },
-    {
-     "titel": "Accountancy (Junior) assistent accountant accountancy - Doetinchem Doetinchem Hbo Young professional 32 - 40 uur €2.716 – €4.390 9 dagen geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-assistent-accountant-accountancy-doetinchem-4"
-    },
-    {
-     "titel": "Subsidieadvies Junior subsidieadviseur - Oldenzaal Oldenzaal Hbo Young professional 32 - 40 uur €2.716 – €4.390 25 dagen geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-subsidieadviseur-oldenzaal-3"
-    },
-    {
-     "titel": "Belastingadvies Junior belastingadviseur - Oldenzaal Oldenzaal Wo Young professional 32 - 40 uur €3.372 – €5.457 25 dagen geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/junior-belastingadviseur-oldenzaal"
-    },
-    {
-     "titel": "Accountancy Assistent accountant accountancy - Oldenzaal Oldenzaal Hbo Young professional 32 - 40 uur €3.009 – €4.921 25 dagen geleden",
-     "url": "https://werkenbijmoore-mkw.nl/vacatures/assistent-accountant-accountancy-oldenzaal"
+     "titel": "Assistent accountant",
+     "url": "https://mijnoverheidsaccountants.nl/vacatures/assistent-accountant-starter/"
     }
    ],
    "signalen": [],
    "agent_meldingen": [],
-   "carriere_url": "https://werkenbijmoore-mkw.nl/",
+   "carriere_url": "https://mijnoverheidsaccountants.nl/over-ons/werken-bij/",
    "suggesties": [],
-   "email_algemeen": "",
+   "email_algemeen": "info@mijnoverheidsaccountants.nl",
    "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "💼 12 open vacature(s): Bekijk onze vacatures, Aanmelden vacature-alert",
+   "website_gewijzigd": false,
+   "anomalie": "💼 2 open vacature(s): Controleleider, Assistent accountant",
    "waarom": [
-    "💼 12 open vacature(s): Bekijk onze vacatures, Aanmelden vacature-alert",
-    "🌐 website is veranderd"
+    "💼 2 open vacature(s): Controleleider, Assistent accountant",
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -3510,12 +3510,12 @@
    "score": 40,
    "score_out": 40,
    "score_nl": 35,
-   "delta_out": -6,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 3,
    "vacatures_site": 11,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk onze vacatures",
@@ -3540,7 +3540,7 @@
    "anomalie": "💼 3 open vacature(s): Bekijk onze vacatures, Audit & Assurance (43)",
    "waarom": [
     "💼 3 open vacature(s): Bekijk onze vacatures, Audit & Assurance (43)",
-    "🧲 al 6 scans vacatures open"
+    "🧲 al 7 scans vacatures open"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -3675,51 +3675,6 @@
    "anomalie": "💼 1 open vacature(s): Bekijk al onze vacatures",
    "waarom": [
     "💼 1 open vacature(s): Bekijk al onze vacatures",
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "De Meerse Accountants Associatie B.V.",
-   "city": "Aalsmeer",
-   "lat": 52.27,
-   "lng": 4.76,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.demeerse.nl",
-   "fit": 60,
-   "intent": 15,
-   "score": 35,
-   "score_out": 35,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 1,
-   "vacatures_site": 3,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [
-    {
-     "titel": "Bekijk onze stagevacatures",
-     "url": "https://www.demeerse.nl/over-ons/werken-bij-cpunt/stage-lopen-bij-cpunt"
-    }
-   ],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://www.demeerse.nl/over-ons/werken-bij-c",
-   "suggesties": [],
-   "email_algemeen": "info@cre8ion.com",
-   "tel_algemeen": "023-5563700",
-   "website_gewijzigd": true,
-   "anomalie": "💼 1 open vacature(s): Bekijk onze stagevacatures",
-   "waarom": [
-    "💼 1 open vacature(s): Bekijk onze stagevacatures",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -4051,7 +4006,7 @@
    "vacatures": 2,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Salarisadministrateur",
@@ -4072,7 +4027,7 @@
    "anomalie": "💼 2 open vacature(s): Salarisadministrateur, Senior assistent mkb",
    "waarom": [
     "💼 2 open vacature(s): Salarisadministrateur, Senior assistent mkb",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
@@ -4303,6 +4258,50 @@
    "site_delta": 0
   },
   {
+   "name": "De Meerse Accountants Associatie B.V.",
+   "city": "Aalsmeer",
+   "lat": 52.27,
+   "lng": 4.76,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.demeerse.nl",
+   "fit": 60,
+   "intent": 10,
+   "score": 32,
+   "score_out": 32,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 1,
+   "vacatures_site": 3,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [
+    {
+     "titel": "Bekijk onze stagevacatures",
+     "url": "https://www.demeerse.nl/over-ons/werken-bij-cpunt/stage-lopen-bij-cpunt"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://www.demeerse.nl/over-ons/werken-bij-c",
+   "suggesties": [],
+   "email_algemeen": "info@cre8ion.com",
+   "tel_algemeen": "023-5563700",
+   "website_gewijzigd": false,
+   "anomalie": "💼 1 open vacature(s): Bekijk onze stagevacatures",
+   "waarom": [
+    "💼 1 open vacature(s): Bekijk onze stagevacatures"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
    "name": "VWG registeraccountants B.V.",
    "city": "Nijmegen",
    "lat": 51.84,
@@ -4319,7 +4318,7 @@
    "score": 32,
    "score_out": 32,
    "score_nl": 60,
-   "delta_out": -3,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 1,
    "vacatures_site": 5,
@@ -4347,51 +4346,6 @@
    "site_delta": 0
   },
   {
-   "name": "Kreston Van Herwijnen Accountants B.V.",
-   "city": "Tiel",
-   "lat": 52.2,
-   "lng": 5.3,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Kreston Global",
-   "internationaal": true,
-   "eigenaar": "",
-   "website": "https://kreston.nl",
-   "fit": 50,
-   "intent": 15,
-   "score": 31,
-   "score_out": 31,
-   "score_nl": 50,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 1,
-   "vacatures_site": 4,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [
-    {
-     "titel": "www.qwintess.nl/vacatures",
-     "url": "https://www.qwintess.nl/vacatures/"
-    }
-   ],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://kreston.nl/vacatures/",
-   "suggesties": [],
-   "email_algemeen": "j.versteegh@adaccountants.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "💼 1 open vacature(s): www.qwintess.nl/vacatures",
-   "waarom": [
-    "💼 1 open vacature(s): www.qwintess.nl/vacatures",
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
    "name": "EY Accountants B.V.",
    "city": "Rotterdam",
    "lat": 51.92,
@@ -4413,7 +4367,7 @@
    "vacatures": 10,
    "vacatures_site": 40,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Vacatures voor professionals",
@@ -4466,7 +4420,7 @@
    "anomalie": "💼 10 open vacature(s): Vacatures voor professionals, Vacatures voor studenten en starters",
    "waarom": [
     "💼 10 open vacature(s): Vacatures voor professionals, Vacatures voor studenten en starters",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -4495,7 +4449,7 @@
    "vacatures": 6,
    "vacatures_site": 16,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Bekijk de vacatures",
@@ -4532,7 +4486,7 @@
    "anomalie": "💼 6 open vacature(s): Bekijk de vacatures, Kies uit 478 vacatures",
    "waarom": [
     "💼 6 open vacature(s): Bekijk de vacatures, Kies uit 478 vacatures",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
@@ -4562,7 +4516,7 @@
    "vacatures": 7,
    "vacatures_site": 19,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Onze vacatures",
@@ -4603,7 +4557,7 @@
    "anomalie": "💼 7 open vacature(s): Onze vacatures, Senior Assistent Accountancy",
    "waarom": [
     "💼 7 open vacature(s): Onze vacatures, Senior Assistent Accountancy",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
    ],
@@ -4766,84 +4720,6 @@
    "suggesties": [],
    "email_algemeen": "info@aksos.nl",
    "tel_algemeen": "0503171140",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Archimedes Accountancy B.V.",
-   "city": "Breda",
-   "lat": 51.59,
-   "lng": 4.78,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.archimedes.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://www.archimedes.nl/carriere",
-   "suggesties": [],
-   "email_algemeen": "info@archimedes.nl",
-   "tel_algemeen": "040 7512345",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Audit en Co B.V.",
-   "city": "Alphen Aan Den Rijn",
-   "lat": 52.13,
-   "lng": 4.66,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.co.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "info@bwhontwerpers.nl",
-   "tel_algemeen": "",
    "website_gewijzigd": true,
    "anomalie": "🌐 website is veranderd",
    "waarom": [
@@ -5175,84 +5051,6 @@
    "site_delta": 0
   },
   {
-   "name": "Co Accountants B.V.",
-   "city": "Tilburg",
-   "lat": 51.56,
-   "lng": 5.09,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.co.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "info@bwhontwerpers.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Confinant Audit & Assurance B.V.",
-   "city": "Amsterdam",
-   "lat": 52.37,
-   "lng": 4.9,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.confinant.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 1,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://confinant.nl/werken-bij/",
-   "suggesties": [],
-   "email_algemeen": "",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
    "name": "Cooster Audit B.V.",
    "city": "Barneveld",
    "lat": 52.14,
@@ -5371,45 +5169,6 @@
    "site_delta": 0
   },
   {
-   "name": "Dijkstra & Brinks Audit B.V.",
-   "city": "Dokkum",
-   "lat": 53.33,
-   "lng": 6.0,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.dijkstrabrinks.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "leon@dijkstrabrinks.nl",
-   "tel_algemeen": "+31 6 20060710",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
    "name": "Dubois & Co. Registeraccountants",
    "city": "Amsterdam",
    "lat": 52.37,
@@ -5439,45 +5198,6 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Elevate Audit Partners B.V.",
-   "city": "Amsterdam",
-   "lat": 52.37,
-   "lng": 4.9,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.elevate.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "info@elevate.nl",
-   "tel_algemeen": "+31-20-6369977",
    "website_gewijzigd": true,
    "anomalie": "🌐 website is veranderd",
    "waarom": [
@@ -5582,7 +5302,7 @@
    "score": 30,
    "score_out": 30,
    "score_nl": 60,
-   "delta_out": 3,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 0,
    "vacatures_site": 0,
@@ -5722,45 +5442,6 @@
    "site_delta": 0
   },
   {
-   "name": "KUBUS Audit B.V.",
-   "city": "Dordrecht",
-   "lat": 51.81,
-   "lng": 4.67,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.kubus.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "info@cijferpartner.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
    "name": "Langedijk & Partners - Audit en Assurance B.V.",
    "city": "Obdam",
    "lat": 52.67,
@@ -5800,45 +5481,6 @@
    "site_delta": 0
   },
   {
-   "name": "Maatschap Assurance & Co",
-   "city": "Herten",
-   "lat": 51.05,
-   "lng": 5.89,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.co.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "info@bwhontwerpers.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
    "name": "New Vision Auditors B.V.",
    "city": "Zaltbommel",
    "lat": 51.81,
@@ -5866,6 +5508,52 @@
    "agent_meldingen": [],
    "carriere_url": "",
    "suggesties": [],
+   "email_algemeen": "",
+   "tel_algemeen": "",
+   "website_gewijzigd": true,
+   "anomalie": "🌐 website is veranderd",
+   "waarom": [
+    "🌐 website is veranderd"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Nexum Accountants B.V.",
+   "city": "Roermond",
+   "lat": 51.19,
+   "lng": 6.0,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.nexum.nl",
+   "fit": 60,
+   "intent": 5,
+   "score": 30,
+   "score_out": 30,
+   "score_nl": 60,
+   "delta_out": 3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://nexum.nl/afas-vacature/",
+   "suggesties": [
+    {
+     "naam": "HR Business",
+     "rol": "partner",
+     "email": "",
+     "tel": ""
+    }
+   ],
    "email_algemeen": "",
    "tel_algemeen": "",
    "website_gewijzigd": true,
@@ -6035,6 +5723,45 @@
    "site_delta": 0
   },
   {
+   "name": "SmitsVandenBroek Accountants B.V.",
+   "city": "Weert",
+   "lat": 51.25,
+   "lng": 5.71,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.smitsvandenbroek.nl",
+   "fit": 60,
+   "intent": 5,
+   "score": 30,
+   "score_out": 30,
+   "score_nl": 60,
+   "delta_out": 3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://facebook.com/166406246845917",
+   "suggesties": [],
+   "email_algemeen": "info@smitsvandenbroek.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": true,
+   "anomalie": "🌐 website is veranderd",
+   "waarom": [
+    "🌐 website is veranderd"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
    "name": "SMK Audit B.V.",
    "city": "Enschede",
    "lat": 52.22,
@@ -6108,6 +5835,45 @@
    "waarom": [
     "🌐 website is veranderd",
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Spiegel Accountants B.V.",
+   "city": "Zwolle",
+   "lat": 52.51,
+   "lng": 6.09,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.spiegel.nl",
+   "fit": 60,
+   "intent": 5,
+   "score": 30,
+   "score_out": 30,
+   "score_nl": 60,
+   "delta_out": 3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "info@spiegel.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": true,
+   "anomalie": "🌐 website is veranderd",
+   "waarom": [
+    "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -6205,45 +5971,6 @@
    "anomalie": "🌐 website noemt zelf offshoring/remote/Zuid-Afrika",
    "waarom": [
     "🌐 website noemt zelf offshoring/remote/Zuid-Afrika"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Van Hoesel/de Blaey Accountancy B.V.",
-   "city": "Sliedrecht",
-   "lat": 51.82,
-   "lng": 4.76,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "Mo",
-   "website": "https://www.vanhoesel.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
@@ -6356,84 +6083,6 @@
    "carriere_url": "",
    "suggesties": [],
    "email_algemeen": "wsh@wsh.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Coöperatie ConFirm U.A.",
-   "city": "Doetinchem",
-   "lat": 51.97,
-   "lng": 6.29,
-   "klasse": "Samenwerkingsverband",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "Mo",
-   "website": "https://www.co.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "info@bwhontwerpers.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Stichting Audit Only",
-   "city": "Deventer",
-   "lat": 52.25,
-   "lng": 6.16,
-   "klasse": "Samenwerkingsverband",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.only.nl",
-   "fit": 60,
-   "intent": 5,
-   "score": 30,
-   "score_out": 30,
-   "score_nl": 60,
-   "delta_out": 3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 1,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://fullframe.nl/cases/met-energie-kan-het/",
-   "suggesties": [],
-   "email_algemeen": "info@only.nl",
    "tel_algemeen": "",
    "website_gewijzigd": true,
    "anomalie": "🌐 website is veranderd",
@@ -6601,6 +6250,50 @@
    "site_delta": 0
   },
   {
+   "name": "Kreston Van Herwijnen Accountants B.V.",
+   "city": "Tiel",
+   "lat": 52.2,
+   "lng": 5.3,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Kreston Global",
+   "internationaal": true,
+   "eigenaar": "",
+   "website": "https://kreston.nl",
+   "fit": 50,
+   "intent": 10,
+   "score": 28,
+   "score_out": 28,
+   "score_nl": 50,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 1,
+   "vacatures_site": 4,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [
+    {
+     "titel": "www.qwintess.nl/vacatures",
+     "url": "https://www.qwintess.nl/vacatures/"
+    }
+   ],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://kreston.nl/vacatures/",
+   "suggesties": [],
+   "email_algemeen": "j.versteegh@adaccountants.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": "💼 1 open vacature(s): www.qwintess.nl/vacatures",
+   "waarom": [
+    "💼 1 open vacature(s): www.qwintess.nl/vacatures"
+   ],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
    "name": "Crowe Peak Audit & Assurance B.V.",
    "city": "Rotterdam",
    "lat": 51.92,
@@ -6749,6 +6442,80 @@
    "site_delta": 0
   },
   {
+   "name": "Archimedes Accountancy B.V.",
+   "city": "Breda",
+   "lat": 51.59,
+   "lng": 4.78,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.archimedes.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://www.archimedes.nl/carriere",
+   "suggesties": [],
+   "email_algemeen": "info@archimedes.nl",
+   "tel_algemeen": "040 7512345",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Audit en Co B.V.",
+   "city": "Alphen Aan Den Rijn",
+   "lat": 52.13,
+   "lng": 4.66,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.co.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
    "name": "AuditNL West B.V.",
    "city": "Zoetermeer",
    "lat": 52.06,
@@ -6823,6 +6590,80 @@
    "site_delta": 0
   },
   {
+   "name": "Co Accountants B.V.",
+   "city": "Tilburg",
+   "lat": 51.56,
+   "lng": 5.09,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.co.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Confinant Audit & Assurance B.V.",
+   "city": "Amsterdam",
+   "lat": 52.37,
+   "lng": 4.9,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.confinant.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 1,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "https://confinant.nl/werken-bij/",
+   "suggesties": [],
+   "email_algemeen": "",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
    "name": "CPAccountants B.V.",
    "city": "Zaandam",
    "lat": 52.44,
@@ -6839,7 +6680,7 @@
    "score": 27,
    "score_out": 27,
    "score_nl": 60,
-   "delta_out": -3,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 0,
    "vacatures_site": 0,
@@ -6897,6 +6738,80 @@
    "site_delta": 0
   },
   {
+   "name": "Dijkstra & Brinks Audit B.V.",
+   "city": "Dokkum",
+   "lat": 53.33,
+   "lng": 6.0,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.dijkstrabrinks.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "leon@dijkstrabrinks.nl",
+   "tel_algemeen": "+31 6 20060710",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Elevate Audit Partners B.V.",
+   "city": "Amsterdam",
+   "lat": 52.37,
+   "lng": 4.9,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.elevate.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "info@elevate.nl",
+   "tel_algemeen": "+31-20-6369977",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
    "name": "Finchtree B.V.",
    "city": "Vlaardingen",
    "lat": 51.91,
@@ -6913,7 +6828,7 @@
    "score": 27,
    "score_out": 27,
    "score_nl": 60,
-   "delta_out": -3,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 0,
    "vacatures_site": 0,
@@ -6962,6 +6877,80 @@
    "carriere_url": "",
    "suggesties": [],
    "email_algemeen": "info@hasko.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "KUBUS Audit B.V.",
+   "city": "Dordrecht",
+   "lat": 51.81,
+   "lng": 4.67,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.kubus.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "info@cijferpartner.nl",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "Maatschap Assurance & Co",
+   "city": "Herten",
+   "lat": 51.05,
+   "lng": 5.89,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.co.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "",
    "tel_algemeen": "",
    "website_gewijzigd": false,
    "anomalie": null,
@@ -7193,50 +7182,6 @@
    "site_delta": 0
   },
   {
-   "name": "Nexum Accountants B.V.",
-   "city": "Roermond",
-   "lat": 51.19,
-   "lng": 6.0,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.nexum.nl",
-   "fit": 60,
-   "intent": 0,
-   "score": 27,
-   "score_out": 27,
-   "score_nl": 60,
-   "delta_out": -3,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://nexum.nl/afas-vacature/",
-   "suggesties": [
-    {
-     "naam": "HR Business",
-     "rol": "partner",
-     "email": "",
-     "tel": ""
-    }
-   ],
-   "email_algemeen": "",
-   "tel_algemeen": "",
-   "website_gewijzigd": false,
-   "anomalie": null,
-   "waarom": [],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
    "name": "NOVA Accountants B.V.",
    "city": "S-Gravenhage",
    "lat": 52.08,
@@ -7385,80 +7330,6 @@
    "site_delta": 0
   },
   {
-   "name": "SmitsVandenBroek Accountants B.V.",
-   "city": "Weert",
-   "lat": 51.25,
-   "lng": 5.71,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.smitsvandenbroek.nl",
-   "fit": 60,
-   "intent": 0,
-   "score": 27,
-   "score_out": 27,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "https://facebook.com/166406246845917",
-   "suggesties": [],
-   "email_algemeen": "info@smitsvandenbroek.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": false,
-   "anomalie": null,
-   "waarom": [],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
-   "name": "Spiegel Accountants B.V.",
-   "city": "Zwolle",
-   "lat": 52.51,
-   "lng": 6.09,
-   "klasse": "Buiten AV-Top 50",
-   "fte": null,
-   "omzet": null,
-   "netwerk": "Onbekend",
-   "internationaal": false,
-   "eigenaar": "",
-   "website": "https://www.spiegel.nl",
-   "fit": 60,
-   "intent": 0,
-   "score": 27,
-   "score_out": 27,
-   "score_nl": 60,
-   "delta_out": 0,
-   "delta_nl": 0,
-   "vacatures": 0,
-   "vacatures_site": 0,
-   "nieuwe_vacatures": 0,
-   "vac_streak": 0,
-   "vacatures_lijst": [],
-   "signalen": [],
-   "agent_meldingen": [],
-   "carriere_url": "",
-   "suggesties": [],
-   "email_algemeen": "info@spiegel.nl",
-   "tel_algemeen": "",
-   "website_gewijzigd": false,
-   "anomalie": null,
-   "waarom": [],
-   "nieuwe_signalen": 0,
-   "vac_delta": 0,
-   "site_delta": 0
-  },
-  {
    "name": "Statements Assurance & Advisory B.V.",
    "city": "S-Gravenhage",
    "lat": 52.08,
@@ -7475,7 +7346,7 @@
    "score": 27,
    "score_out": 27,
    "score_nl": 60,
-   "delta_out": -5,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 0,
    "vacatures_site": 1,
@@ -7607,6 +7478,43 @@
    "site_delta": 0
   },
   {
+   "name": "Van Hoesel/de Blaey Accountancy B.V.",
+   "city": "Sliedrecht",
+   "lat": 51.82,
+   "lng": 4.76,
+   "klasse": "Buiten AV-Top 50",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "Mo",
+   "website": "https://www.vanhoesel.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
    "name": "Van Velzen Audit B.V.",
    "city": "Warmond",
    "lat": 52.2,
@@ -7623,7 +7531,7 @@
    "score": 27,
    "score_out": 27,
    "score_nl": 60,
-   "delta_out": -3,
+   "delta_out": 0,
    "delta_nl": 0,
    "vacatures": 0,
    "vacatures_site": 0,
@@ -7792,23 +7700,23 @@
    "site_delta": 0
   },
   {
-   "name": "RSM Netherlands Accountants N.V.",
-   "city": "Hoofddorp",
-   "lat": 52.3,
-   "lng": 4.69,
-   "klasse": "AV-Top 50",
-   "fte": 562.0,
-   "omzet": 94.2,
-   "netwerk": "RSM International",
-   "internationaal": true,
+   "name": "Coöperatie ConFirm U.A.",
+   "city": "Doetinchem",
+   "lat": 51.97,
+   "lng": 6.29,
+   "klasse": "Samenwerkingsverband",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
    "eigenaar": "Mo",
-   "website": "https://www.rsm.nl",
-   "fit": 45,
-   "intent": 5,
-   "score": 23,
-   "score_out": 23,
-   "score_nl": 45,
-   "delta_out": 0,
+   "website": "https://www.co.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
    "delta_nl": 0,
    "vacatures": 0,
    "vacatures_site": 0,
@@ -7821,50 +7729,46 @@
    "suggesties": [],
    "email_algemeen": "",
    "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0
   },
   {
-   "name": "RSM Netherlands Audit B.V.",
-   "city": "Hoofddorp",
-   "lat": 52.3,
-   "lng": 4.69,
-   "klasse": "AV-Top 50",
-   "fte": 562.0,
-   "omzet": 94.2,
-   "netwerk": "RSM International",
-   "internationaal": true,
-   "eigenaar": "Mo",
-   "website": "https://www.rsm.nl",
-   "fit": 45,
-   "intent": 5,
-   "score": 23,
-   "score_out": 23,
-   "score_nl": 45,
-   "delta_out": 0,
+   "name": "Stichting Audit Only",
+   "city": "Deventer",
+   "lat": 52.25,
+   "lng": 6.16,
+   "klasse": "Samenwerkingsverband",
+   "fte": null,
+   "omzet": null,
+   "netwerk": "Onbekend",
+   "internationaal": false,
+   "eigenaar": "",
+   "website": "https://www.only.nl",
+   "fit": 60,
+   "intent": 0,
+   "score": 27,
+   "score_out": 27,
+   "score_nl": 60,
+   "delta_out": -3,
    "delta_nl": 0,
    "vacatures": 0,
-   "vacatures_site": 0,
+   "vacatures_site": 1,
    "nieuwe_vacatures": 0,
    "vac_streak": 0,
    "vacatures_lijst": [],
    "signalen": [],
    "agent_meldingen": [],
-   "carriere_url": "",
+   "carriere_url": "https://fullframe.nl/cases/met-energie-kan-het/",
    "suggesties": [],
-   "email_algemeen": "",
+   "email_algemeen": "info@only.nl",
    "tel_algemeen": "",
-   "website_gewijzigd": true,
-   "anomalie": "🌐 website is veranderd",
-   "waarom": [
-    "🌐 website is veranderd"
-   ],
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
    "nieuwe_signalen": 0,
    "vac_delta": 0,
    "site_delta": 0
@@ -7891,7 +7795,7 @@
    "vacatures": 2,
    "vacatures_site": 4,
    "nieuwe_vacatures": 0,
-   "vac_streak": 6,
+   "vac_streak": 7,
    "vacatures_lijst": [
     {
      "titel": "Onze vacatures",
@@ -7912,7 +7816,7 @@
    "anomalie": "💼 2 open vacature(s): Onze vacatures, Bekijk vacature",
    "waarom": [
     "💼 2 open vacature(s): Onze vacatures, Bekijk vacature",
-    "🧲 al 6 scans vacatures open",
+    "🧲 al 7 scans vacatures open",
     "🌐 website is veranderd"
    ],
    "nieuwe_signalen": 0,
@@ -8022,6 +7926,80 @@
    "carriere_url": "",
    "suggesties": [],
    "email_algemeen": "info@aurenamsterdam.com",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "RSM Netherlands Accountants N.V.",
+   "city": "Hoofddorp",
+   "lat": 52.3,
+   "lng": 4.69,
+   "klasse": "AV-Top 50",
+   "fte": 562.0,
+   "omzet": 94.2,
+   "netwerk": "RSM International",
+   "internationaal": true,
+   "eigenaar": "Mo",
+   "website": "https://www.rsm.nl",
+   "fit": 45,
+   "intent": 0,
+   "score": 20,
+   "score_out": 20,
+   "score_nl": 45,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "",
+   "tel_algemeen": "",
+   "website_gewijzigd": false,
+   "anomalie": null,
+   "waarom": [],
+   "nieuwe_signalen": 0,
+   "vac_delta": 0,
+   "site_delta": 0
+  },
+  {
+   "name": "RSM Netherlands Audit B.V.",
+   "city": "Hoofddorp",
+   "lat": 52.3,
+   "lng": 4.69,
+   "klasse": "AV-Top 50",
+   "fte": 562.0,
+   "omzet": 94.2,
+   "netwerk": "RSM International",
+   "internationaal": true,
+   "eigenaar": "Mo",
+   "website": "https://www.rsm.nl",
+   "fit": 45,
+   "intent": 0,
+   "score": 20,
+   "score_out": 20,
+   "score_nl": 45,
+   "delta_out": -3,
+   "delta_nl": 0,
+   "vacatures": 0,
+   "vacatures_site": 0,
+   "nieuwe_vacatures": 0,
+   "vac_streak": 0,
+   "vacatures_lijst": [],
+   "signalen": [],
+   "agent_meldingen": [],
+   "carriere_url": "",
+   "suggesties": [],
+   "email_algemeen": "",
    "tel_algemeen": "",
    "website_gewijzigd": false,
    "anomalie": null,
